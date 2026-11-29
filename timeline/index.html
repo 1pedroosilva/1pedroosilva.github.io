@@ -193,8 +193,9 @@
         <span class="tl-legend-item"><span class="tl-legend-pip"></span>avaliação</span>
       </div>
 
+      <p class="tl-nota">O histórico é sincronizado automaticamente a cada 15 minutos. Cada ponto representa um dia de atividade; passe o cursor para ver os commits e clique para abri-los no GitHub.</p>
       <div class="tl-outer wide">
-        <div id="tl-wrap" class="tl-status">buscando commits na GitHub API…</div>
+        <div id="tl-wrap" class="tl-status">buscando dados da cronologia…</div>
       </div>
       <p class="tl-nota" id="tl-nota"></p>
     </section>
@@ -223,42 +224,12 @@
 /* ═══════════════════════════════════════════════════════════
    CONFIG — edite aqui para adicionar ou ajustar marcos
    ═══════════════════════════════════════════════════════════ */
-const REPOS = [
-  { label: 'pipeline cvm', repo: '1pedroosilva/projeto-cvm-dados-financeiros' },
-  { label: 'skills',       repo: '1pedroosilva/databricks-genie-skills'       },
-  { label: 'avaliação',    repo: '1pedroosilva/genie-skills-eval'              },
-];
-
-// sha: prefixo de 7+ chars do commit  OU  date: 'YYYY-MM-DD'
-// above: true = rótulo acima da barra | false = abaixo
-const MILESTONES = [
-  { track: 0, date: '2025-08-01', label: 'primeiro commit\nbronze e silver',       above: true  },
-  { track: 0, date: '2025-08-14', label: 'bundles, ruff\ne pytest no CI',           above: false },
-  { track: 0, date: '2025-09-19', label: 'invariante da bronze\nescala monetária',  above: true  },
-  { track: 1, date: '2025-08-22', label: '3 hipóteses de acionamento\n3 refutadas', above: false },
-  { track: 1, sha:  '6c7933e',   label: '6c7933e congela\na versão avaliada',       above: true  },
-  { track: 2, date: '2025-09-12', label: '12 sessões com skills',                   above: true  },
-  { track: 2, date: '2025-09-16', label: '12 sessões sem',                          above: false },
-  { track: 2, date: '2025-09-21', label: 'achados publicados',                      above: true  },
-];
+let REPOS = [];
+let MILESTONES = [];
 
 /* ═══════════════════════════════════════════════════════════
    API
    ═══════════════════════════════════════════════════════════ */
-async function fetchCommits(repo) {
-  const out = [];
-  for (let p = 1; p <= 3; p++) {
-    const r = await fetch(
-      `https://api.github.com/repos/${repo}/commits?per_page=100&page=${p}`
-    );
-    if (!r.ok) throw new Error(`${repo}: HTTP ${r.status}`);
-    const d = await r.json();
-    out.push(...d);
-    if (d.length < 100) break;
-  }
-  return out;
-}
-
 /* ═══════════════════════════════════════════════════════════
    DATAS
    ═══════════════════════════════════════════════════════════ */
@@ -464,10 +435,10 @@ function buildSVG(allCommits) {
     });
 
     /* anel clicável no ponto do marco */
-    s += `<circle class="tl-mil" data-sha="${esc(sha)}" data-repo="${esc(repo)}"`;
+    s += `<circle class="tl-mil" data-sha="${esc(sha)}" data-repo="${esc(repo)}" data-url="${esc(m.url ?? '')}"`;
     s += ` tabindex="0" cx="${mx}" cy="${bcy}" r="${DOT_R+2}"`;
     s += ` fill="${C.panel}" stroke="${C.accent}" stroke-width="1.5"`;
-    s += ` aria-label="${esc(lines.join(', '))}"/>`;
+    s += ` role="button" aria-label="${esc(lines.join(' '))}"/>`;
   });
 
   s += '</svg>';
@@ -516,9 +487,11 @@ function setupInteractivity() {
     el.addEventListener('click', () => {
       const commits = commitMap[el.dataset.key];
       if (!commits?.length) return;
+      const [track, day] = el.dataset.key.split('|');
+      const nextDay = isoDay(addDays(new Date(day + 'T00:00:00Z'), 1));
       const url = commits.length === 1
         ? commits[0].url
-        : `https://github.com/${REPOS[+el.dataset.key.split('|')[0]].repo}/commits`;
+        : `https://github.com/${REPOS[+track].repo}/commits?since=${day}T00:00:00Z&until=${nextDay}T00:00:00Z`;
       window.open(url, '_blank', 'noopener noreferrer');
     });
 
@@ -535,9 +508,9 @@ function setupInteractivity() {
   document.querySelectorAll('.tl-mil').forEach(el => {
     const sha  = el.dataset.sha;
     const repo = el.dataset.repo;
-    const url  = sha && sha !== 'null'
+    const url  = el.dataset.url || (sha && sha !== 'null'
       ? `https://github.com/${repo}/commit/${sha}`
-      : `https://github.com/${repo}/commits`;
+      : `https://github.com/${repo}/commits`);
 
     el.addEventListener('click', () => window.open(url, '_blank', 'noopener noreferrer'));
     el.addEventListener('keydown', e => {
@@ -554,13 +527,33 @@ async function main() {
   const nota = document.getElementById('tl-nota');
 
   try {
-    const all = await Promise.all(REPOS.map(r => fetchCommits(r.repo)));
+    const response = await fetch('/timeline/data.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error(`dados da cronologia: HTTP ${response.status}`);
+    const data = await response.json();
+    REPOS = data.repositories;
+    MILESTONES = data.milestones.map(milestone => ({
+      ...milestone,
+      track: REPOS.findIndex(repo => repo.repo === milestone.repo),
+      above: milestone.side === 'above',
+    }));
+    if (MILESTONES.some(milestone => milestone.track < 0)) {
+      throw new Error('marco referencia um projeto ausente dos dados');
+    }
+    const all = REPOS.map(repo => repo.commits.map(commit => ({
+      sha: commit.sha,
+      commit: {
+        author: { date: commit.date },
+        message: commit.message,
+      },
+      html_url: commit.url,
+    })));
     const svg = buildSVG(all);
     if (svg) {
       wrap.className = '';
       wrap.innerHTML = svg;
       setupInteractivity();
-      nota.textContent = `github api · ${fmtFull(new Date())}`;
+      const total = REPOS.reduce((sum, repo) => sum + repo.commits.length, 0);
+      nota.textContent = `${total} commits · último commit em ${fmtFull(new Date(data.updated_at))}`;
     } else {
       wrap.textContent = 'sem commits encontrados.';
     }

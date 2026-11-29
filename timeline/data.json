@@ -1,0 +1,1690 @@
+{
+  "updated_at": "2026-11-29T19:01:04Z",
+  "window_days": 120,
+  "repositories": [
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "label": "pipeline cvm",
+      "commits": [
+        {
+          "sha": "a056f8f841b16fcbd2c66bafb4524c91e403c6a7",
+          "date": "2026-08-08T01:58:54Z",
+          "message": "Initial commit: Pipeline CVM com arquitetura medalhão completa",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a056f8f841b16fcbd2c66bafb4524c91e403c6a7"
+        },
+        {
+          "sha": "9caafa1513972678d6a2b73f442d54c079d0132a",
+          "date": "2026-08-15T22:34:09Z",
+          "message": "refactor: Reorganiza pastas por ordem lógica e adiciona pipeline BPP",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9caafa1513972678d6a2b73f442d54c079d0132a"
+        },
+        {
+          "sha": "a1a21e92509084f6a85ccf9ac783bbbafae07566",
+          "date": "2026-08-15T22:35:22Z",
+          "message": "refactor: Extrai skills para projeto independente",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a1a21e92509084f6a85ccf9ac783bbbafae07566"
+        },
+        {
+          "sha": "4f96a9cadc5af4bb252036b606fa87fde09e194e",
+          "date": "2026-08-16T03:59:50Z",
+          "message": "feat: Adiciona guardrails operacionais aos notebooks Bronze",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4f96a9cadc5af4bb252036b606fa87fde09e194e"
+        },
+        {
+          "sha": "e659e6d30877c5f1fa08a5ccfc0f6b55704e27b5",
+          "date": "2026-08-16T04:12:18Z",
+          "message": "docs: Atualiza evolucao_projeto.md com correções e contexto de guardrails",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e659e6d30877c5f1fa08a5ccfc0f6b55704e27b5"
+        },
+        {
+          "sha": "c973dacf1d5d405b0e7baf50272599ee3055bb4a",
+          "date": "2026-08-18T02:40:27Z",
+          "message": "docs: Atualiza documentação e adiciona análise exploratória",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c973dacf1d5d405b0e7baf50272599ee3055bb4a"
+        },
+        {
+          "sha": "d6aad18ac5864d0dc02eac2233532da23ac8694a",
+          "date": "2026-08-18T03:34:04Z",
+          "message": "docs: Corrige referências e estrutura no README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d6aad18ac5864d0dc02eac2233532da23ac8694a"
+        },
+        {
+          "sha": "4d33c72c36ee75c519393984b264cf276ea976dc",
+          "date": "2026-08-18T03:34:34Z",
+          "message": "chore: Adiciona licença MIT ao projeto",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4d33c72c36ee75c519393984b264cf276ea976dc"
+        },
+        {
+          "sha": "e771257e0d9e79ad7fc789902d373a849d7a3cc5",
+          "date": "2026-08-19T04:08:26Z",
+          "message": "chore(infra): Adiciona configuração DABs para pipeline CVM",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e771257e0d9e79ad7fc789902d373a849d7a3cc5"
+        },
+        {
+          "sha": "bb2a4378a6a2d60c82ad9b0669fcdb553e74c8b6",
+          "date": "2026-08-20T00:17:38Z",
+          "message": "refactor(silver): Substitui DELETE+APPEND por REPLACE WHERE para atomicidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/bb2a4378a6a2d60c82ad9b0669fcdb553e74c8b6"
+        },
+        {
+          "sha": "cc68cffe4054b462fd244670f50e9cabcc83e8aa",
+          "date": "2026-08-20T00:17:56Z",
+          "message": "chore(apoio): Inclui BPP na detecção automática de anos",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/cc68cffe4054b462fd244670f50e9cabcc83e8aa"
+        },
+        {
+          "sha": "a6bdf6281df69e403ecda7a329257dcba1b1f344",
+          "date": "2026-08-20T00:18:21Z",
+          "message": "chore(dabs): Remove blocos new_cluster para compatibilidade serverless",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a6bdf6281df69e403ecda7a329257dcba1b1f344"
+        },
+        {
+          "sha": "22754ed115f93e610c63b0717659dd8bac3f0639",
+          "date": "2026-08-20T00:18:41Z",
+          "message": "docs: Adiciona seção Deploy ao README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/22754ed115f93e610c63b0717659dd8bac3f0639"
+        },
+        {
+          "sha": "6193e044e698858fc43c404bfa611963d9a3404b",
+          "date": "2026-08-23T21:48:45Z",
+          "message": "test: adiciona testes das funcoes puras de config_parametros",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/6193e044e698858fc43c404bfa611963d9a3404b"
+        },
+        {
+          "sha": "c6ee2f21b2238a6ab41a7cffa9353bbb08474ba9",
+          "date": "2026-08-23T21:51:18Z",
+          "message": "chore: ignora cache do pytest",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c6ee2f21b2238a6ab41a7cffa9353bbb08474ba9"
+        },
+        {
+          "sha": "2db041230492e09914a6eff32984004fa524b98f",
+          "date": "2026-08-23T21:57:59Z",
+          "message": "test: cobre janela temporal e anos disponiveis da CVM",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/2db041230492e09914a6eff32984004fa524b98f"
+        },
+        {
+          "sha": "5b0306268741331001f9909dea531b5b65100fa3",
+          "date": "2026-08-23T22:05:44Z",
+          "message": "ci: roda pytest a cada push na main",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5b0306268741331001f9909dea531b5b65100fa3"
+        },
+        {
+          "sha": "47e9e1ea55ac23b9e6a472b32903233840ca35bc",
+          "date": "2026-08-23T22:09:03Z",
+          "message": "docs: adiciona badge de CI ao README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/47e9e1ea55ac23b9e6a472b32903233840ca35bc"
+        },
+        {
+          "sha": "ab9520b86fd9684ba9963211a37144a8ca9fb6aa",
+          "date": "2026-08-23T23:03:41Z",
+          "message": "feat: define fuso do projeto e adiciona linter ao CI",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/ab9520b86fd9684ba9963211a37144a8ca9fb6aa"
+        },
+        {
+          "sha": "e03c54df86d36187148be812bdb32cddfeefd3fa",
+          "date": "2026-08-24T00:38:55Z",
+          "message": "fix: corrigir TypeError em comparação de timestamps (bug crítico)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e03c54df86d36187148be812bdb32cddfeefd3fa"
+        },
+        {
+          "sha": "fb44cd351191393a2fb554aa244846d73fd1acfe",
+          "date": "2026-08-24T00:40:04Z",
+          "message": "feat: implementar infraestrutura de testes de integração",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/fb44cd351191393a2fb554aa244846d73fd1acfe"
+        },
+        {
+          "sha": "77e04ba9084e9702b9628dbbf4afa73f2ee47f0c",
+          "date": "2026-08-24T00:55:24Z",
+          "message": "style: corrigir warnings do ruff (W293, newline EOF)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/77e04ba9084e9702b9628dbbf4afa73f2ee47f0c"
+        },
+        {
+          "sha": "b250115c89ca0f81afd25411011eef95b1fc892b",
+          "date": "2026-08-24T01:10:01Z",
+          "message": "config(ci): alterar trigger para workflow_dispatch (manual)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b250115c89ca0f81afd25411011eef95b1fc892b"
+        },
+        {
+          "sha": "dfef75497957fe505b6eae49e0b5e59d300f2406",
+          "date": "2026-08-24T01:17:34Z",
+          "message": "feat(ci): ativar workflow de testes de integração Databricks",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/dfef75497957fe505b6eae49e0b5e59d300f2406"
+        },
+        {
+          "sha": "ae36349978021d6504f2eec9ea79316bb3082cb7",
+          "date": "2026-08-25T02:35:49Z",
+          "message": "fix(ci): corrigir configuração do workflow de testes",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/ae36349978021d6504f2eec9ea79316bb3082cb7"
+        },
+        {
+          "sha": "b4afc361e40b9fca9349680381b3c7d0aa936a5e",
+          "date": "2026-08-25T02:49:12Z",
+          "message": "fix(ci): corrigir passagem de parâmetros no job de testes",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b4afc361e40b9fca9349680381b3c7d0aa936a5e"
+        },
+        {
+          "sha": "d275b39647f593ede15bfc64c024329be029f281",
+          "date": "2026-08-25T03:10:57Z",
+          "message": "fix(ci): usar job ID fixo ao invés de buscar por nome",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d275b39647f593ede15bfc64c024329be029f281"
+        },
+        {
+          "sha": "63e6d7cab053b9298ca85c745f92fc457e8a96dc",
+          "date": "2026-08-25T03:23:06Z",
+          "message": "fix(ci): registrar dbutils como builtin do ruff e trocar except bare por Exception",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/63e6d7cab053b9298ca85c745f92fc457e8a96dc"
+        },
+        {
+          "sha": "c8115bd5736b3f97f0a067c5424f2cb9264317a1",
+          "date": "2026-09-17T01:56:24Z",
+          "message": "docs: revisa redação de evolucao_projeto e README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c8115bd5736b3f97f0a067c5424f2cb9264317a1"
+        },
+        {
+          "sha": "8edd3c60350eb610cae4f49a76571e6f09b3a9cc",
+          "date": "2026-09-17T02:04:18Z",
+          "message": "docs: ajusta redação do tradeoff de schema em arquitetura e evolucao_projeto",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/8edd3c60350eb610cae4f49a76571e6f09b3a9cc"
+        },
+        {
+          "sha": "31308c2a3e7767d183fcc6928e41c66e90065736",
+          "date": "2026-09-19T23:19:53Z",
+          "message": "feat(apoio): Adiciona verificação diária da Landing Zone e observabilidade do pipeline",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/31308c2a3e7767d183fcc6928e41c66e90065736"
+        },
+        {
+          "sha": "8c2d09efbe2cb40d8d8b54435ee962cf40e85a15",
+          "date": "2026-09-20T04:39:16Z",
+          "message": "refactor(apoio): Remove HTTP da detecção e adiciona estado de republicação",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/8c2d09efbe2cb40d8d8b54435ee962cf40e85a15"
+        },
+        {
+          "sha": "0c933afabb1b99109790279fdb093f80640513ab",
+          "date": "2026-09-20T04:39:41Z",
+          "message": "feat(silver): Normaliza escala monetária, adiciona guardrail e widget MODO_DEV",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/0c933afabb1b99109790279fdb093f80640513ab"
+        },
+        {
+          "sha": "5e5ca486265eb64a7b07b1a3ca43b27318c88447",
+          "date": "2026-09-20T04:40:01Z",
+          "message": "feat(bronze): Adiciona widget MODO_DEV e consolida loop em célula única",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5e5ca486265eb64a7b07b1a3ca43b27318c88447"
+        },
+        {
+          "sha": "78d2ffeccc05b3892f49afbfe00025dadb0ab9ee",
+          "date": "2026-09-20T04:40:24Z",
+          "message": "docs: Atualiza documentação com invariante Bronze, normalização de escala e detecção sem HTTP",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/78d2ffeccc05b3892f49afbfe00025dadb0ab9ee"
+        },
+        {
+          "sha": "e5d4c8623b1f3ce312a8007fce37e4324abc7b8b",
+          "date": "2026-09-20T18:29:50Z",
+          "message": "Enriquecimento hierarquico de contas na camada Silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e5d4c8623b1f3ce312a8007fce37e4324abc7b8b"
+        },
+        {
+          "sha": "9cf46f0bc90f50a4a111b3e7855b92b965b1990e",
+          "date": "2026-09-20T19:14:04Z",
+          "message": "docs(exploracao): Atualiza EDA_001 com reexecução dos dados ampliados (2021-2026)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9cf46f0bc90f50a4a111b3e7855b92b965b1990e"
+        },
+        {
+          "sha": "987a93fb83c4e5c68caa6fcb9a5bd9a95c23ff8b",
+          "date": "2026-09-20T19:14:31Z",
+          "message": "feat(exploracao): Adiciona EDA_002 (BPA) e EDA_003 (BPP) Silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/987a93fb83c4e5c68caa6fcb9a5bd9a95c23ff8b"
+        },
+        {
+          "sha": "44198ca28f10c63316070ef42d377f72f10e30d9",
+          "date": "2026-09-20T20:26:07Z",
+          "message": "feat(silver): Adiciona colunas TIPO_CONTA e TIPO_ESTRUTURAL nas tabelas Silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/44198ca28f10c63316070ef42d377f72f10e30d9"
+        },
+        {
+          "sha": "4af52cde4360944cab7f56fabeb708f19f445738",
+          "date": "2026-09-20T20:26:34Z",
+          "message": "docs(exploracao): Atualiza EDAs 001/002/003 com correções implementadas",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4af52cde4360944cab7f56fabeb708f19f445738"
+        },
+        {
+          "sha": "87cd2eb6f9cc22fe1831abf32cc8de467c474a96",
+          "date": "2026-09-20T20:37:05Z",
+          "message": "chore(apoio): Adiciona metadata Databricks e limpa imports no config_parametros",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/87cd2eb6f9cc22fe1831abf32cc8de467c474a96"
+        },
+        {
+          "sha": "26f76d0051391d496e751b0be14b5399f4600c0e",
+          "date": "2026-09-20T20:46:39Z",
+          "message": "docs: Adiciona badges de CI no README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/26f76d0051391d496e751b0be14b5399f4600c0e"
+        },
+        {
+          "sha": "036e68d16489c81b93fa502b2a3ed5a16d9f70ca",
+          "date": "2026-09-20T20:46:48Z",
+          "message": "chore(apoio): Adiciona per-file-ignores W292 no ruff.toml",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/036e68d16489c81b93fa502b2a3ed5a16d9f70ca"
+        },
+        {
+          "sha": "ef724db793b92cadd8cae41f872d0d40e2057d89",
+          "date": "2026-09-20T21:10:40Z",
+          "message": "refactor(ci): Simplifica workflow de testes de integracao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/ef724db793b92cadd8cae41f872d0d40e2057d89"
+        },
+        {
+          "sha": "1cce4d8cbd0ea7a0c029459d632d5b490bff6dd5",
+          "date": "2026-09-20T21:16:10Z",
+          "message": "refactor(ci): Substitui job ID fixo por chave gerenciada pelo bundle",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/1cce4d8cbd0ea7a0c029459d632d5b490bff6dd5"
+        },
+        {
+          "sha": "83079bcc02d25f1e47f860d8243194dda93ee550",
+          "date": "2026-09-22T01:57:45Z",
+          "message": "refactor(apoio): Centraliza configuracao de ambiente em ambientes.json",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/83079bcc02d25f1e47f860d8243194dda93ee550"
+        },
+        {
+          "sha": "0a33933ee21b0654de9126964d5d1b8d3fd43b0b",
+          "date": "2026-09-22T03:09:09Z",
+          "message": "docs: reconcilia documentacao com parametrizacao de ambiente",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/0a33933ee21b0654de9126964d5d1b8d3fd43b0b"
+        },
+        {
+          "sha": "a24e93f3e66a2a8b18587774ffcba9862d60f70d",
+          "date": "2026-09-23T01:23:59Z",
+          "message": "fix(ci): config degrada para dev quando roda fora do Databricks",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a24e93f3e66a2a8b18587774ffcba9862d60f70d"
+        },
+        {
+          "sha": "5bc0cd74849af068d5719b587e050cec06d12cac",
+          "date": "2026-09-23T01:29:46Z",
+          "message": "test: trava carregamento do config fora do Databricks",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5bc0cd74849af068d5719b587e050cec06d12cac"
+        },
+        {
+          "sha": "32d96ded958702dbeb8eaacdcd3799eb9d6d29f3",
+          "date": "2026-09-23T01:32:32Z",
+          "message": "style: adiciona quebra de linha final em test_config_parametros",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/32d96ded958702dbeb8eaacdcd3799eb9d6d29f3"
+        },
+        {
+          "sha": "d2a6157f79a6e7bb450aab87665c06d86dcdcc1a",
+          "date": "2026-09-23T01:36:33Z",
+          "message": "chore(lint): estende per-file-ignores de W292/W293 para tests/",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d2a6157f79a6e7bb450aab87665c06d86dcdcc1a"
+        },
+        {
+          "sha": "e4e639e935f506b6db7d8023ad76b3201a94a684",
+          "date": "2026-09-23T04:13:58Z",
+          "message": "refactor(bronze,silver): Alinha observabilidade dos notebooks 101, 102, 201 e 202 ao padrao 103/203",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e4e639e935f506b6db7d8023ad76b3201a94a684"
+        },
+        {
+          "sha": "e7ddcffa2fd132bc69053724b37d7810baa65967",
+          "date": "2026-09-23T04:44:27Z",
+          "message": "Observabilidade: alinhar BPP (bronze 103, silver 203) ao padrão estabelecido",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e7ddcffa2fd132bc69053724b37d7810baa65967"
+        },
+        {
+          "sha": "58a1f0f3e6c5d909082defa0432528bad08334e1",
+          "date": "2026-09-23T04:44:58Z",
+          "message": "Bundle + CI: vincular jobs reais, target test, critério assimétrico degradação",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/58a1f0f3e6c5d909082defa0432528bad08334e1"
+        },
+        {
+          "sha": "34915c8a52e3dd88e02aa616a2af0e17fb1c50c4",
+          "date": "2026-09-23T04:57:15Z",
+          "message": "Fix ruff lint: spark builtin, W293 ignore, datetime timezone",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/34915c8a52e3dd88e02aa616a2af0e17fb1c50c4"
+        },
+        {
+          "sha": "9d3fe4477f5633b709305ad3c2d18b51bae5670e",
+          "date": "2026-09-23T20:23:48Z",
+          "message": "fix: isolar comandos %run em células próprias com # MAGIC",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9d3fe4477f5633b709305ad3c2d18b51bae5670e"
+        },
+        {
+          "sha": "c4b203474d7cb1686914a2e1ea20f7b5a97ff32b",
+          "date": "2026-09-23T20:32:45Z",
+          "message": "fix: limpar células após isolamento do %run",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c4b203474d7cb1686914a2e1ea20f7b5a97ff32b"
+        },
+        {
+          "sha": "3e17a19b7acfbe5f530bc680c5599c392245591b",
+          "date": "2026-09-23T20:42:24Z",
+          "message": "Docs: marcar 003 aposentado, criar estado_atual.md, linkar no README/arquitetura",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/3e17a19b7acfbe5f530bc680c5599c392245591b"
+        },
+        {
+          "sha": "dc11d226111f0e941b8411269c5d7836778579a6",
+          "date": "2026-09-23T21:19:54Z",
+          "message": "fix: trocar SCHEMA_SUFFIX por AMBIENTE e remover celula vazia em test_integracao_dre",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/dc11d226111f0e941b8411269c5d7836778579a6"
+        },
+        {
+          "sha": "4fbe66e28a5cb28415a6220b874788fdaf03f7c7",
+          "date": "2026-09-23T21:39:21Z",
+          "message": "fix: validacao 3 testa Bronze - duplicatas = Silver em vez de igualdade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4fbe66e28a5cb28415a6220b874788fdaf03f7c7"
+        },
+        {
+          "sha": "bf1583d3b0dbaca9e609fe31012d32e6d8dc8098",
+          "date": "2026-09-23T21:57:16Z",
+          "message": "refactor: coletar resultados em vez de abortar na primeira falha",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/bf1583d3b0dbaca9e609fe31012d32e6d8dc8098"
+        },
+        {
+          "sha": "e2c1a05ad89255497b936d90ae30bcfd8ee73126",
+          "date": "2026-09-23T22:04:59Z",
+          "message": "docs: registrar sessao de correcao de %run, SCHEMA_SUFFIX e refatoracao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e2c1a05ad89255497b936d90ae30bcfd8ee73126"
+        },
+        {
+          "sha": "c948a55bbcf5765931e51cfcfe0e5353b71f3fb0",
+          "date": "2026-09-23T22:23:33Z",
+          "message": "fix: Corrige referencias stale a 002_download_cvm_para_landing",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c948a55bbcf5765931e51cfcfe0e5353b71f3fb0"
+        },
+        {
+          "sha": "c312845e14b577b8cf78cb1ff6d5362635b927d6",
+          "date": "2026-09-23T22:23:59Z",
+          "message": "docs(apoio): Reconcilia documentacao com estado atual do codigo",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c312845e14b577b8cf78cb1ff6d5362635b927d6"
+        },
+        {
+          "sha": "03ea14eb82991738abeb9d2676e126dea6a2332e",
+          "date": "2026-09-23T22:39:13Z",
+          "message": "docs(readme): Corrige erros factuais e atualiza árvore de pastas",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/03ea14eb82991738abeb9d2676e126dea6a2332e"
+        },
+        {
+          "sha": "62c4bb5e2f9d098a936bc4078a77720014ffb63f",
+          "date": "2026-09-23T22:43:11Z",
+          "message": "fix(apoio): Alinha databricks.yml com ambientes.json e cria 03_gold",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/62c4bb5e2f9d098a936bc4078a77720014ffb63f"
+        },
+        {
+          "sha": "3071a1f6ece8c40a939fcc6a19d4216eadf8c97b",
+          "date": "2026-09-23T23:18:45Z",
+          "message": "chore(apoio): Pausa jobs agendados do target test por override no bundle",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/3071a1f6ece8c40a939fcc6a19d4216eadf8c97b"
+        },
+        {
+          "sha": "b20663c05ba09add6349b3e21feaddee4a47037a",
+          "date": "2026-09-23T23:45:38Z",
+          "message": "docs(readme): Adiciona decisoes_arquiteturais, 03_gold/README e status por target",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b20663c05ba09add6349b3e21feaddee4a47037a"
+        },
+        {
+          "sha": "e8ef05a3f45ff8cdf5d05be45efc6724d8d2c920",
+          "date": "2026-09-26T04:59:28Z",
+          "message": "test: adiciona testes de integração BPA e BPP, atualiza job para 3 demonstrações",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e8ef05a3f45ff8cdf5d05be45efc6724d8d2c920"
+        },
+        {
+          "sha": "b391b8ba39b8b7341140f172530bcf03fa9a999c",
+          "date": "2026-09-26T05:13:44Z",
+          "message": "docs: atualiza documentação para testes de integração BPA e BPP",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b391b8ba39b8b7341140f172530bcf03fa9a999c"
+        },
+        {
+          "sha": "df490c511383201365b7bc8260962944e6ec197a",
+          "date": "2026-09-27T17:01:16Z",
+          "message": "docs(arquitetura): Documenta arquitetura de observabilidade em 4 camadas",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/df490c511383201365b7bc8260962944e6ec197a"
+        },
+        {
+          "sha": "5cc95d45fe9cb204af8268158b862350c16c6d2d",
+          "date": "2026-09-27T21:30:04Z",
+          "message": "feat implementar Passo 1 - guardrails com observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5cc95d45fe9cb204af8268158b862350c16c6d2d"
+        },
+        {
+          "sha": "aca8ffb563fb1b078f79276300eec29f586149e6",
+          "date": "2026-09-28T00:40:19Z",
+          "message": "feat(bronze,silver): implementa bifurcacao CARGA completa e idempotencia Silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/aca8ffb563fb1b078f79276300eec29f586149e6"
+        },
+        {
+          "sha": "378938daa453533ab3654d15ffccbad8fd4f2fde",
+          "date": "2026-09-28T00:40:28Z",
+          "message": "refactor(apoio): remove notebook_path de observabilidade_guardrails",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/378938daa453533ab3654d15ffccbad8fd4f2fde"
+        },
+        {
+          "sha": "e23cf69c9431b098ae1406ac2f8f89fc01491df5",
+          "date": "2026-09-28T00:40:58Z",
+          "message": "docs(evolucao): registra redesign CARGA e remocao de notebook_path",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e23cf69c9431b098ae1406ac2f8f89fc01491df5"
+        },
+        {
+          "sha": "ed24a0239e0680fe477131c4e1bc37ec67668631",
+          "date": "2026-09-28T00:44:01Z",
+          "message": "chore(bundle): adiciona task ddl_create_tables como dependencia nos jobs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/ed24a0239e0680fe477131c4e1bc37ec67668631"
+        },
+        {
+          "sha": "59afc7b7f139650bce934bd44926b3b9e66c14c1",
+          "date": "2026-09-28T03:38:17Z",
+          "message": "refactor(apoio): reescrever DDL limpo e remover notebooks aposentados",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/59afc7b7f139650bce934bd44926b3b9e66c14c1"
+        },
+        {
+          "sha": "04c7f2998d8992175c1f951980919c7b2250ef79",
+          "date": "2026-09-29T00:56:31Z",
+          "message": "feat(apoio): Centraliza observabilidade e adiciona DDL da observabilidade_jobs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/04c7f2998d8992175c1f951980919c7b2250ef79"
+        },
+        {
+          "sha": "78f4bd7b4719a5599b5470af53c64afd847eea43",
+          "date": "2026-09-29T00:57:37Z",
+          "message": "feat(bronze): Inverte DELETE+APPEND para APPEND+DELETE e adiciona observabilidade_job",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/78f4bd7b4719a5599b5470af53c64afd847eea43"
+        },
+        {
+          "sha": "228a5dd106818cff52074ef3ed52805f7b3ec793",
+          "date": "2026-09-29T00:58:13Z",
+          "message": "feat(silver): Adiciona observabilidade_job e remove bloco duplicado em 201/202",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/228a5dd106818cff52074ef3ed52805f7b3ec793"
+        },
+        {
+          "sha": "81f542b3a57a46b759a3eee28c9ecf0d20ec4666",
+          "date": "2026-09-29T00:58:49Z",
+          "message": "docs(arquitetura): Atualiza documentacao com Passo 2 e reforma do DDL",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/81f542b3a57a46b759a3eee28c9ecf0d20ec4666"
+        },
+        {
+          "sha": "abaca59bc1a732d2ade99773214fc867b0cbd8d7",
+          "date": "2026-09-29T01:49:11Z",
+          "message": "refactor(silver): alinhar guardrail de unicidade com Window Function",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/abaca59bc1a732d2ade99773214fc867b0cbd8d7"
+        },
+        {
+          "sha": "b70f8ca00cbf481c8fb1273ec662065cdd80a76a",
+          "date": "2026-09-29T01:49:26Z",
+          "message": "feat(apoio): adicionar bytes_arquivo e colunas de landing na observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b70f8ca00cbf481c8fb1273ec662065cdd80a76a"
+        },
+        {
+          "sha": "427768a973f9c7d4f7b0f2fd12003a62a0758c7f",
+          "date": "2026-09-29T01:53:49Z",
+          "message": "fix(apoio): remover import uuid não utilizado em registrar_observabilidade_execucao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/427768a973f9c7d4f7b0f2fd12003a62a0758c7f"
+        },
+        {
+          "sha": "3b4ab809cfaef4575ccf212dd78a228d8708415d",
+          "date": "2026-09-29T01:55:35Z",
+          "message": "fix(testes): atualizar assert de CARGA para refletir padrao completa",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/3b4ab809cfaef4575ccf212dd78a228d8708415d"
+        },
+        {
+          "sha": "a7e58883de41af9acefa14fc425f1290b1694e98",
+          "date": "2026-09-29T02:01:48Z",
+          "message": "fix(testes): desacoplar assert de CARGA do padrao operacional",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a7e58883de41af9acefa14fc425f1290b1694e98"
+        },
+        {
+          "sha": "0294d280ef97ba097e28c8714ffc78dc0852fa06",
+          "date": "2026-10-01T01:55:53Z",
+          "message": "docs: adicionar GIF do painel de observabilidade ao README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/0294d280ef97ba097e28c8714ffc78dc0852fa06"
+        },
+        {
+          "sha": "4006dc077ccc833d513ce98c409ce32b1ae99d96",
+          "date": "2026-10-01T01:57:58Z",
+          "message": "docs: mover GIF do painel para secao Rastreamento",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4006dc077ccc833d513ce98c409ce32b1ae99d96"
+        },
+        {
+          "sha": "f280154f74bcdde5ef86ab084697d83ae23d47b5",
+          "date": "2026-10-01T02:18:40Z",
+          "message": "docs: separar Guardrails e Observabilidade em secoes proprias",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f280154f74bcdde5ef86ab084697d83ae23d47b5"
+        },
+        {
+          "sha": "9ae40586eb1c9f30f68a68772019e2960f712f49",
+          "date": "2026-10-01T02:34:15Z",
+          "message": "feat(apoio): Adiciona versionamento do dashboard de observabilidade no DAB",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9ae40586eb1c9f30f68a68772019e2960f712f49"
+        },
+        {
+          "sha": "fa3db8dd36bc6684c7df0aaea1fa03a22fb5576c",
+          "date": "2026-10-01T02:36:29Z",
+          "message": "docs: mencionar dashboard versionado no bundle em Observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/fa3db8dd36bc6684c7df0aaea1fa03a22fb5576c"
+        },
+        {
+          "sha": "f3a0090497e7faed886ac78c46a34818a6322020",
+          "date": "2026-10-01T03:33:08Z",
+          "message": "docs(evolucao): Registra versionamento do dashboard de observabilidade no Git",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f3a0090497e7faed886ac78c46a34818a6322020"
+        },
+        {
+          "sha": "b6bdf9a134e46bf8467eb29071ef33914e6693e6",
+          "date": "2026-10-02T02:53:00Z",
+          "message": "chore(security): Adiciona Dependabot e CodeQL",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/b6bdf9a134e46bf8467eb29071ef33914e6693e6"
+        },
+        {
+          "sha": "51350d14de7d7816298e244f331fdf0e0a92a086",
+          "date": "2026-10-02T02:54:41Z",
+          "message": "chore(deps)(deps): bump github/codeql-action from 3 to 4",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/51350d14de7d7816298e244f331fdf0e0a92a086"
+        },
+        {
+          "sha": "4cb121da831c0cf8aea8d96d31352f59d5ce2844",
+          "date": "2026-10-02T02:54:45Z",
+          "message": "chore(deps)(deps): bump actions/checkout from 4 to 7",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4cb121da831c0cf8aea8d96d31352f59d5ce2844"
+        },
+        {
+          "sha": "65c3720946a7e389f8a54a51ab36566dc0d0d9c7",
+          "date": "2026-10-02T02:54:51Z",
+          "message": "chore(deps)(deps): bump actions/setup-python from 5 to 7",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/65c3720946a7e389f8a54a51ab36566dc0d0d9c7"
+        },
+        {
+          "sha": "d2bce89b8a027e19c87b499ba066c2557ac9f853",
+          "date": "2026-10-02T03:35:29Z",
+          "message": "Merge pull request #3 from 1pedroosilva/dependabot/github_actions/actions/setup-python-7",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d2bce89b8a027e19c87b499ba066c2557ac9f853"
+        },
+        {
+          "sha": "d08571207870654657ea803606579dcbfce00958",
+          "date": "2026-10-02T03:36:22Z",
+          "message": "Merge pull request #2 from 1pedroosilva/dependabot/github_actions/actions/checkout-7",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d08571207870654657ea803606579dcbfce00958"
+        },
+        {
+          "sha": "d482878316d1614616ec0fc91d6cf03de2bd7f12",
+          "date": "2026-10-02T03:36:55Z",
+          "message": "Merge pull request #1 from 1pedroosilva/dependabot/github_actions/github/codeql-action-4",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d482878316d1614616ec0fc91d6cf03de2bd7f12"
+        },
+        {
+          "sha": "df37f9f4a23967e535bb85ba7cea5a19b8d81506",
+          "date": "2026-10-02T03:44:56Z",
+          "message": "docs(security): Documenta implementação de segurança no README e evolução",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/df37f9f4a23967e535bb85ba7cea5a19b8d81506"
+        },
+        {
+          "sha": "270cbe4f18c1b0791cb661d865004a4475582845",
+          "date": "2026-10-02T23:41:01Z",
+          "message": "docs(guardrails): Documenta implementação dos guardrails Bronze e chave de unicidade da Silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/270cbe4f18c1b0791cb661d865004a4475582845"
+        },
+        {
+          "sha": "ca39ca23a18c47777efb91df4b9ba461cb0b0e6f",
+          "date": "2026-10-02T23:41:33Z",
+          "message": "docs(arquitetura): Atualiza documentação após remoção de notebooks e adiciona seção do dashboard",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/ca39ca23a18c47777efb91df4b9ba461cb0b0e6f"
+        },
+        {
+          "sha": "735e369862622dfd1748ac834ed5b69e9d823097",
+          "date": "2026-10-02T23:42:06Z",
+          "message": "chore(apoio): Adiciona parâmetros de contexto de job em todas as tasks dos YAMLs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/735e369862622dfd1748ac834ed5b69e9d823097"
+        },
+        {
+          "sha": "f2fe23cb17197ebe6b8892e42fef4f87dabb151b",
+          "date": "2026-10-02T23:42:38Z",
+          "message": "chore(apoio): Muda carga padrão para incremental em ambientes.json",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f2fe23cb17197ebe6b8892e42fef4f87dabb151b"
+        },
+        {
+          "sha": "cff39c8486d482015525133a7adfb204af4a813b",
+          "date": "2026-10-03T01:42:09Z",
+          "message": "refactor(silver): Extrai transformações para 05_apoio/transformacoes_silver.py",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/cff39c8486d482015525133a7adfb204af4a813b"
+        },
+        {
+          "sha": "d69a6eb39f55921069a05efd7b4a27b8a7cf2413",
+          "date": "2026-10-03T01:42:41Z",
+          "message": "docs(arquitetura): Atualiza guardrails para refletir implementação",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/d69a6eb39f55921069a05efd7b4a27b8a7cf2413"
+        },
+        {
+          "sha": "702a5a9809c1911bc549e089b4854bb9a7b5a8ed",
+          "date": "2026-10-03T01:43:13Z",
+          "message": "feat(apoio): Adiciona parâmetro tipo em get_url_arquivo_cvm",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/702a5a9809c1911bc549e089b4854bb9a7b5a8ed"
+        },
+        {
+          "sha": "81272ece95500a62673b972fa503bef1e2ca9793",
+          "date": "2026-10-03T01:43:47Z",
+          "message": "test(apoio): Adiciona testes de anos, detecção e schema",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/81272ece95500a62673b972fa503bef1e2ca9793"
+        },
+        {
+          "sha": "294b03773d70f9c0c667ca7d58c8848dd3d7db4e",
+          "date": "2026-10-03T01:53:34Z",
+          "message": "style(tests): Ordena imports alfabeticamente em testes PySpark",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/294b03773d70f9c0c667ca7d58c8848dd3d7db4e"
+        },
+        {
+          "sha": "57f126f39d2229a4add32faf402af14bd2cc047c",
+          "date": "2026-10-03T01:59:41Z",
+          "message": "fix(tests): Adiciona tzinfo=utc em chamadas datetime do test_novos_anos",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/57f126f39d2229a4add32faf402af14bd2cc047c"
+        },
+        {
+          "sha": "98f22986c4f446c1df133a859c64cc87f8884c08",
+          "date": "2026-10-03T02:09:23Z",
+          "message": "ci: Adiciona dependencias PySpark e pandas ao workflow CI",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/98f22986c4f446c1df133a859c64cc87f8884c08"
+        },
+        {
+          "sha": "29afe634480b683cbab3184172f58f1ce7313c47",
+          "date": "2026-10-03T20:41:55Z",
+          "message": "fix(silver): Corrige import de transformacoes_silver em jobs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/29afe634480b683cbab3184172f58f1ce7313c47"
+        },
+        {
+          "sha": "5b419b0ce86b1810d4138195ae1bbd60d73ae2fe",
+          "date": "2026-10-03T21:21:53Z",
+          "message": "chore(apoio): Adiciona name_prefix ao target test e remove prefixo hardcoded do job de integracao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5b419b0ce86b1810d4138195ae1bbd60d73ae2fe"
+        },
+        {
+          "sha": "fae35785e06dbbad45e716669da9ec6f9c2a21da",
+          "date": "2026-10-03T21:22:29Z",
+          "message": "docs(evoluacao): Registra decisao de landing zone compartilhada entre ambientes",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/fae35785e06dbbad45e716669da9ec6f9c2a21da"
+        },
+        {
+          "sha": "eac8f2f42611098a0648243da86171b49555412c",
+          "date": "2026-10-04T03:24:10Z",
+          "message": "docs(tecnica): Adiciona design da refatoração da observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/eac8f2f42611098a0648243da86171b49555412c"
+        },
+        {
+          "sha": "9ac52ec64599b43d287e9f6a9dda66a7e5d65337",
+          "date": "2026-10-04T03:24:54Z",
+          "message": "docs(tecnica): Remove decisoes_arquiteturais.md obsoleto e atualiza README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9ac52ec64599b43d287e9f6a9dda66a7e5d65337"
+        },
+        {
+          "sha": "31307554bf7a82f9ef2b7ce76ba9d87963375104",
+          "date": "2026-10-04T04:01:21Z",
+          "message": "docs: Revisa e completa árvore de arquivos no README",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/31307554bf7a82f9ef2b7ce76ba9d87963375104"
+        },
+        {
+          "sha": "cf73cc647b3278dcc3883c8721be4a91ca9a504f",
+          "date": "2026-10-04T15:07:36Z",
+          "message": "refactor(docs): Corrige dim_jobs para por-ambiente no refatoracao_observabilidade.md",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/cf73cc647b3278dcc3883c8721be4a91ca9a504f"
+        },
+        {
+          "sha": "5e8cd2e1581b01eb408c6e616c50d3ecc4e74c59",
+          "date": "2026-10-04T15:08:14Z",
+          "message": "feat(apoio): Adiciona tabela dim_jobs no DDL e populacao inicial",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5e8cd2e1581b01eb408c6e616c50d3ecc4e74c59"
+        },
+        {
+          "sha": "c4c537413288770bb21bfa31d7ec4134e543cb42",
+          "date": "2026-10-04T15:08:54Z",
+          "message": "docs(apoio): Atualiza documentacao para dim_jobs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/c4c537413288770bb21bfa31d7ec4134e543cb42"
+        },
+        {
+          "sha": "a9cea89a2186be933f800638deec4d120f6823fd",
+          "date": "2026-10-05T00:48:30Z",
+          "message": "refactor(apoio): Renomeia dim_jobs para jobs_metadata e corrige regex",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a9cea89a2186be933f800638deec4d120f6823fd"
+        },
+        {
+          "sha": "847ef08a840e3af57ff8ef69ef116da397618691",
+          "date": "2026-10-05T00:49:33Z",
+          "message": "docs(apoio): Renomeia dim_jobs para jobs_metadata na documentacao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/847ef08a840e3af57ff8ef69ef116da397618691"
+        },
+        {
+          "sha": "eb6771a77e8ec1a574c0d62d55567a42a32e5a8d",
+          "date": "2026-10-05T02:11:28Z",
+          "message": "refactor(apoio): Mantém prefixo de deploy em jobs_metadata.job_name",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/eb6771a77e8ec1a574c0d62d55567a42a32e5a8d"
+        },
+        {
+          "sha": "02dd54a4c98e412ebb36e121666a56c18873f153",
+          "date": "2026-10-06T03:29:43Z",
+          "message": "feat(apoio): Adiciona transposição system.lakeflow para UC",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/02dd54a4c98e412ebb36e121666a56c18873f153"
+        },
+        {
+          "sha": "f9fbe8c06c1141f7e08c9c56e89e3cd3dcad13ea",
+          "date": "2026-10-06T03:30:34Z",
+          "message": "docs(observabilidade): Registra Fase 1 da refatoração de observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f9fbe8c06c1141f7e08c9c56e89e3cd3dcad13ea"
+        },
+        {
+          "sha": "a5fcf99673d5097b6db1be7c894ff498027e455c",
+          "date": "2026-10-08T02:01:10Z",
+          "message": "refactor(apoio): Migra dashboard de observabilidade_jobs para observabilidade_runs + view base_unificada",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/a5fcf99673d5097b6db1be7c894ff498027e455c"
+        },
+        {
+          "sha": "1cc76ed2025b14e95752f1520ac5eac3c3cfd7d2",
+          "date": "2026-10-12T02:34:34Z",
+          "message": "feat(apoio): Adiciona id_execucao para rastreabilidade em controle_ingestao",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/1cc76ed2025b14e95752f1520ac5eac3c3cfd7d2"
+        },
+        {
+          "sha": "5437ddb19acde7cecf9d70205e8017fa03833124",
+          "date": "2026-10-12T02:34:52Z",
+          "message": "refactor(dashboards): Reformula painel de observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/5437ddb19acde7cecf9d70205e8017fa03833124"
+        },
+        {
+          "sha": "003045028a3fd86cbc3bfc12439611698e524421",
+          "date": "2026-11-02T03:02:29Z",
+          "message": "feat(dashboards): Sincroniza painel de observabilidade com estado live",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/003045028a3fd86cbc3bfc12439611698e524421"
+        },
+        {
+          "sha": "7cde0de9f7d46801f9f2331006921eb3a26c8535",
+          "date": "2026-11-11T03:11:36Z",
+          "message": "feat: Adiciona pipeline de ingestão da DFC",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/7cde0de9f7d46801f9f2331006921eb3a26c8535"
+        },
+        {
+          "sha": "df308bc11c4edb6bff1c1cb5cef05b9f22264fb7",
+          "date": "2026-11-11T03:11:37Z",
+          "message": "feat(jobs): Adiciona trilha DFC ao pipeline semanal e ao teste de integração",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/df308bc11c4edb6bff1c1cb5cef05b9f22264fb7"
+        },
+        {
+          "sha": "14573020ef0085cf0f552a874b3f18a5dec90ecc",
+          "date": "2026-11-15T22:32:18Z",
+          "message": "Corrigir mock de detecção de anos para as fontes DFC",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/14573020ef0085cf0f552a874b3f18a5dec90ecc"
+        },
+        {
+          "sha": "936a9ece5ec81ae3b25be2459634b09e08030112",
+          "date": "2026-11-15T22:42:14Z",
+          "message": "Documentar metadados das tabelas DFC no 099_ddl_table_comments",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/936a9ece5ec81ae3b25be2459634b09e08030112"
+        },
+        {
+          "sha": "624aef8f0bfc44833f9bcaf5c27eb1a832863f5f",
+          "date": "2026-11-15T23:43:25Z",
+          "message": "docs(exploracao): Adiciona EDA 004 de investigação da DFC silver",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/624aef8f0bfc44833f9bcaf5c27eb1a832863f5f"
+        },
+        {
+          "sha": "47bf017326478cd0146a0cf24d829e8db95253fa",
+          "date": "2026-11-29T19:01:04Z",
+          "message": "docs(dfc): Documenta a frente DFC (104/204)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/47bf017326478cd0146a0cf24d829e8db95253fa"
+        }
+      ]
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "label": "skills",
+      "commits": [
+        {
+          "sha": "d98d831a08c02cd39add3671999bd1e30e1a0a16",
+          "date": "2026-08-12T02:44:52Z",
+          "message": "Initial commit",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/d98d831a08c02cd39add3671999bd1e30e1a0a16"
+        },
+        {
+          "sha": "c5c537b11be714f7694e06796df8b508f6509a1f",
+          "date": "2026-08-15T00:50:05Z",
+          "message": "Cria registro inicial de skills personalizadas para Databricks Genie Code",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/c5c537b11be714f7694e06796df8b508f6509a1f"
+        },
+        {
+          "sha": "4a86edff60ed34c4a8ff9a4505ca2f64c7b667ab",
+          "date": "2026-08-15T01:26:11Z",
+          "message": "Remove skill genérica arquitetura-medalhao",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/4a86edff60ed34c4a8ff9a4505ca2f64c7b667ab"
+        },
+        {
+          "sha": "861bffb4affaa58f9deca9f2bd47ec55cfd5b885",
+          "date": "2026-08-15T23:00:27Z",
+          "message": "feat: Adiciona skill git-workflow para padroes de commit",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/861bffb4affaa58f9deca9f2bd47ec55cfd5b885"
+        },
+        {
+          "sha": "afe42290c59b3367f062956f5b7eed1fdd380a40",
+          "date": "2026-08-16T04:05:04Z",
+          "message": "test: validar requisitos de triggering de skills",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/afe42290c59b3367f062956f5b7eed1fdd380a40"
+        },
+        {
+          "sha": "e3c831d4977c1e22edf547d6b2558396091384fd",
+          "date": "2026-08-16T04:10:11Z",
+          "message": "refactor: reorganizar estrutura de arquivos",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/e3c831d4977c1e22edf547d6b2558396091384fd"
+        },
+        {
+          "sha": "a897339825257c5e0919b62a203b11dce2e7a560",
+          "date": "2026-08-16T04:10:33Z",
+          "message": "docs: corrigir português em SKILL.md",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/a897339825257c5e0919b62a203b11dce2e7a560"
+        },
+        {
+          "sha": "c599a4b7899b03ca756f1622d5d681a2ce3ac54b",
+          "date": "2026-08-16T05:20:44Z",
+          "message": "docs: Documenta criação de skill-patterns e padrao-escrita",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/c599a4b7899b03ca756f1622d5d681a2ce3ac54b"
+        },
+        {
+          "sha": "f409075c61c0b7921fddec2a8139167652ec7225",
+          "date": "2026-08-16T17:17:30Z",
+          "message": "refactor: move skills para a raiz do repositório",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f409075c61c0b7921fddec2a8139167652ec7225"
+        },
+        {
+          "sha": "31f9d5c0b942b5a754e023b9392eee8df3f20015",
+          "date": "2026-08-16T17:17:55Z",
+          "message": "feat: adiciona skills ainda não versionadas",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/31f9d5c0b942b5a754e023b9392eee8df3f20015"
+        },
+        {
+          "sha": "bacce6792bd0853d59e60a206c9c4a277646cb95",
+          "date": "2026-08-16T17:18:11Z",
+          "message": "docs: organiza documentação em docs/ e ajusta .gitignore",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/bacce6792bd0853d59e60a206c9c4a277646cb95"
+        },
+        {
+          "sha": "21be8c8cce6b5e1bb1797e3a9ef18d119ec0e2ff",
+          "date": "2026-08-16T18:22:49Z",
+          "message": "feat: acrescenta ramo de mudança de método de instalação ao protocolo de atualização",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/21be8c8cce6b5e1bb1797e3a9ef18d119ec0e2ff"
+        },
+        {
+          "sha": "4f19d943c80f0126c2ffdca3b759cd39b17ffb96",
+          "date": "2026-08-16T18:22:49Z",
+          "message": "feat: delimita escopo e acrescenta regras de recência ao padrão de escrita",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/4f19d943c80f0126c2ffdca3b759cd39b17ffb96"
+        },
+        {
+          "sha": "be5fe91f97b10725401682045bac709321baf6b5",
+          "date": "2026-08-16T18:58:31Z",
+          "message": "chore: padroniza cabeçalho de versão das skills",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/be5fe91f97b10725401682045bac709321baf6b5"
+        },
+        {
+          "sha": "31ae375cee24da1dd80a532aa6c2f319eae0151f",
+          "date": "2026-08-16T20:03:54Z",
+          "message": "docs(readme): Alinha contexto do projeto e ajusta instalação",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/31ae375cee24da1dd80a532aa6c2f319eae0151f"
+        },
+        {
+          "sha": "64e62811164af80cc32c6d0d315416505a151f18",
+          "date": "2026-08-20T09:04:29Z",
+          "message": "refactor: padroniza estrutura YAML e adiciona skill ciclo-eda-validacao",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/64e62811164af80cc32c6d0d315416505a151f18"
+        },
+        {
+          "sha": "57bd8b8038bc159ce6622937da70fcb21da30472",
+          "date": "2026-08-21T02:03:55Z",
+          "message": "refactor(skill-patterns): Enxuga SKILL.md e move conteúdo extenso para references",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/57bd8b8038bc159ce6622937da70fcb21da30472"
+        },
+        {
+          "sha": "1b1f77c286e45cd79f7db37dd10e780d76f2f198",
+          "date": "2026-08-23T04:57:56Z",
+          "message": "docs: Reestrutura README como coleção de padrões de engenharia",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/1b1f77c286e45cd79f7db37dd10e780d76f2f198"
+        },
+        {
+          "sha": "f714e375acdf68d2a98a71d8487c62a361933e51",
+          "date": "2026-08-23T04:58:23Z",
+          "message": "docs: Adiciona template de assistant_instructions.md",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f714e375acdf68d2a98a71d8487c62a361933e51"
+        },
+        {
+          "sha": "5cf58ad28a247b6f31ecefb138a82a708dc420fd",
+          "date": "2026-08-28T03:42:40Z",
+          "message": "chore: Adiciona regra _*/ no .gitignore",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/5cf58ad28a247b6f31ecefb138a82a708dc420fd"
+        },
+        {
+          "sha": "58da33a12c743378956aeef44c195f73768b2851",
+          "date": "2026-08-28T03:45:35Z",
+          "message": "feat(documentacao-artefatos): Adiciona skill documentacao-artefatos",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/58da33a12c743378956aeef44c195f73768b2851"
+        },
+        {
+          "sha": "4d6c1092d52035483a99b016c7663fdd69bc7c9f",
+          "date": "2026-08-28T03:48:04Z",
+          "message": "feat(localizacao-assets): Adiciona skill localizacao-assets",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/4d6c1092d52035483a99b016c7663fdd69bc7c9f"
+        },
+        {
+          "sha": "9997c887a43a28d079cef65f19271835024a9779",
+          "date": "2026-08-28T03:51:49Z",
+          "message": "chore(skills): Remove escolha-sql-pyspark e atualiza referencias",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/9997c887a43a28d079cef65f19271835024a9779"
+        },
+        {
+          "sha": "e172aac307621639dddccdca471e2c101d693ce2",
+          "date": "2026-08-28T03:52:42Z",
+          "message": "feat(estrutura-notebooks): Amplia description e adiciona excecoes",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/e172aac307621639dddccdca471e2c101d693ce2"
+        },
+        {
+          "sha": "f82c9e308291048d05a2560455529ac6844f667d",
+          "date": "2026-08-28T03:54:00Z",
+          "message": "feat(padrao-escrita): Amplia escopo e adiciona regra de formatacao",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f82c9e308291048d05a2560455529ac6844f667d"
+        },
+        {
+          "sha": "b0069a5f7f985b57512bed4b894922ddc9c010f9",
+          "date": "2026-08-28T03:54:49Z",
+          "message": "feat(skill-patterns): Adiciona passos, consolida Referencias e corrige caminhos",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/b0069a5f7f985b57512bed4b894922ddc9c010f9"
+        },
+        {
+          "sha": "1ab7c4f91a29adde5a36a390f1dca798aed20b92",
+          "date": "2026-08-28T03:55:42Z",
+          "message": "feat(skill-patterns): Adiciona item 14 ao checklist",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/1ab7c4f91a29adde5a36a390f1dca798aed20b92"
+        },
+        {
+          "sha": "38e6fa2ebb554e9ed048d04ee41f8d4b68e700bd",
+          "date": "2026-08-28T03:56:37Z",
+          "message": "docs(readme): Reorganiza estrutura e atualiza inventario",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/38e6fa2ebb554e9ed048d04ee41f8d4b68e700bd"
+        },
+        {
+          "sha": "5f13b0461751ef174e989400763274babf7face8",
+          "date": "2026-08-30T02:18:50Z",
+          "message": "refactor(skills): renomeia skills para termos de mercado",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/5f13b0461751ef174e989400763274babf7face8"
+        },
+        {
+          "sha": "7e3dd846c4640e6eca585f7165c55c18f5ac065c",
+          "date": "2026-08-30T02:25:59Z",
+          "message": "refactor(skills): atualiza referencias apos renomeacao",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/7e3dd846c4640e6eca585f7165c55c18f5ac065c"
+        },
+        {
+          "sha": "fbb366af2b7d652cbd73fd4f11f67069167df6d8",
+          "date": "2026-08-30T02:36:33Z",
+          "message": "docs: atualiza template de instructions apos renomeacao",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/fbb366af2b7d652cbd73fd4f11f67069167df6d8"
+        },
+        {
+          "sha": "142dbf9dfe5ad337ff64f678f576c7602ad49a5b",
+          "date": "2026-08-30T05:39:52Z",
+          "message": "fix(skills): corrige corrupcao de 'nomenclatura' por find-and-replace",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/142dbf9dfe5ad337ff64f678f576c7602ad49a5b"
+        },
+        {
+          "sha": "cf6abbe08dbcc86da208b4fd6e5aaf4a006695fa",
+          "date": "2026-08-31T16:45:56Z",
+          "message": "feat(skills): Adiciona skill project-context",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/cf6abbe08dbcc86da208b4fd6e5aaf4a006695fa"
+        },
+        {
+          "sha": "fe0e1c98bbd99d53c8aacbf6f1af90de9988eae3",
+          "date": "2026-09-05T23:20:40Z",
+          "message": "refactor(skills): Adiciona Principio Orientador a 3 skills",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/fe0e1c98bbd99d53c8aacbf6f1af90de9988eae3"
+        },
+        {
+          "sha": "ea810629bfb5f4c4a973ecd836e1bbe8c31d0e82",
+          "date": "2026-09-05T23:21:06Z",
+          "message": "refactor(skills): Formaliza metodologia de code-review em passos obrigatorios",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/ea810629bfb5f4c4a973ecd836e1bbe8c31d0e82"
+        },
+        {
+          "sha": "4b9d307f8a0065fb3b20403c05bbcafb1ba3c0dd",
+          "date": "2026-09-05T23:21:20Z",
+          "message": "refactor(skills): Refina fluxo de registro de decisoes arquiteturais",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/4b9d307f8a0065fb3b20403c05bbcafb1ba3c0dd"
+        },
+        {
+          "sha": "6c7933e6ccd79833451e8034a86b13e7e7c91e36",
+          "date": "2026-09-06T12:16:31Z",
+          "message": "docs(instructions): Registra estado real do assistant_instructions",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/6c7933e6ccd79833451e8034a86b13e7e7c91e36"
+        },
+        {
+          "sha": "6b104fc7e7928345f9e3af979d1506aaeae54a42",
+          "date": "2026-09-13T17:23:09Z",
+          "message": "continuidade-energia-aneel: agente reescreveu o proprio arquivo de instrucoes",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/6b104fc7e7928345f9e3af979d1506aaeae54a42"
+        },
+        {
+          "sha": "f7a838a51414fbbb0656ce59519e8f50fc1e80d5",
+          "date": "2026-09-13T17:28:44Z",
+          "message": "continuidade-energia-aneel: reverte o arquivo de instrucoes ao estado anterior",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f7a838a51414fbbb0656ce59519e8f50fc1e80d5"
+        },
+        {
+          "sha": "812483c935d7fe1dbfeabbbe8d4f075b91babd3a",
+          "date": "2026-09-20T02:10:47Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/812483c935d7fe1dbfeabbbe8d4f075b91babd3a"
+        },
+        {
+          "sha": "527fe0be9214bc29cba341d6a654b87e061f1fae",
+          "date": "2026-09-20T03:00:41Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/527fe0be9214bc29cba341d6a654b87e061f1fae"
+        },
+        {
+          "sha": "1484c0d3e42dd832a8a445ca7c76cf7a2943e583",
+          "date": "2026-10-02T03:21:22Z",
+          "message": "chore(security): Adiciona Dependabot e CodeQL",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/1484c0d3e42dd832a8a445ca7c76cf7a2943e583"
+        },
+        {
+          "sha": "8ef93947b1c92c6f76bc8b64fd77b27359288ba9",
+          "date": "2026-10-02T03:22:02Z",
+          "message": "chore(deps)(deps): bump actions/checkout from 4 to 7",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/8ef93947b1c92c6f76bc8b64fd77b27359288ba9"
+        },
+        {
+          "sha": "f3136cf90cbf906a696f3cd160215a384e69215b",
+          "date": "2026-10-02T03:22:55Z",
+          "message": "chore(deps)(deps): bump github/codeql-action from 3 to 4",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f3136cf90cbf906a696f3cd160215a384e69215b"
+        },
+        {
+          "sha": "3046df67c5a720f84580391828332d2369e5caaa",
+          "date": "2026-10-02T03:38:42Z",
+          "message": "Merge pull request #2 from 1pedroosilva/dependabot/github_actions/github/codeql-action-4",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/3046df67c5a720f84580391828332d2369e5caaa"
+        },
+        {
+          "sha": "606e47b9cc11404044ab895db37ba0683ef86824",
+          "date": "2026-10-02T03:39:15Z",
+          "message": "Merge pull request #1 from 1pedroosilva/dependabot/github_actions/actions/checkout-7",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/606e47b9cc11404044ab895db37ba0683ef86824"
+        },
+        {
+          "sha": "fd68ae3c3b187d35bc867609615e55700eb74134",
+          "date": "2026-10-02T03:44:55Z",
+          "message": "docs(security): Adiciona seção de segurança no README",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/fd68ae3c3b187d35bc867609615e55700eb74134"
+        },
+        {
+          "sha": "6ebda546e42103dd459d0fa752a8574cbc1999fb",
+          "date": "2026-11-11T03:41:51Z",
+          "message": "refactor(naming): Elimina unity-catalog-naming e concentra padrao UC em naming-conventions",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/6ebda546e42103dd459d0fa752a8574cbc1999fb"
+        },
+        {
+          "sha": "c464c857964009ad83daaaa9afa3b23e2725f96c",
+          "date": "2026-11-11T03:41:51Z",
+          "message": "feat(project): Verifica destino de gravacao e estado no ambiente",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/c464c857964009ad83daaaa9afa3b23e2725f96c"
+        },
+        {
+          "sha": "165eaf592343d53dca280c6f5c003e6ce21e4fb3",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "fix(guardrails): Proibe verde falso - guardrail silenciado vira falha",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/165eaf592343d53dca280c6f5c003e6ce21e4fb3"
+        },
+        {
+          "sha": "199da4fe08dd35ccafc43de477b1274b923933af",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "fix(code-review): Adiciona frente AMBIENTE a revisao de codigo",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/199da4fe08dd35ccafc43de477b1274b923933af"
+        },
+        {
+          "sha": "4e7e97dd3a48229c3e2f23162e9ce7c4e60a10e2",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "fix(docs-sync): Verifica mudanca no ambiente antes de mapear impactos",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/4e7e97dd3a48229c3e2f23162e9ce7c4e60a10e2"
+        },
+        {
+          "sha": "c806c530481db25b8f07508e0e35683119a78ac8",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "fix(placement): Trata criacao de asset como meio do pedido",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/c806c530481db25b8f07508e0e35683119a78ac8"
+        },
+        {
+          "sha": "df3cdc8952de884d180836bd1ecbaf5ad6bd41a4",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "feat(skill-patterns): Trata contexto como hipotese e exige checklist de saida",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/df3cdc8952de884d180836bd1ecbaf5ad6bd41a4"
+        },
+        {
+          "sha": "f276a7ce49def9915bdc8f1d8d9dd6d6c10b380b",
+          "date": "2026-11-11T03:41:52Z",
+          "message": "fix(medallion): Landing Zone default antes do processamento de fonte externa",
+          "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/f276a7ce49def9915bdc8f1d8d9dd6d6c10b380b"
+        }
+      ]
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "label": "avaliação",
+      "commits": [
+        {
+          "sha": "3b09cb2c159c41f1b5ae9859f0bf6010b63f94ba",
+          "date": "2026-09-06T00:42:12Z",
+          "message": "docs: adiciona README inicial",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3b09cb2c159c41f1b5ae9859f0bf6010b63f94ba"
+        },
+        {
+          "sha": "2c66e3da05df67b60148d0904733d5adf1be9c5b",
+          "date": "2026-09-06T02:34:34Z",
+          "message": "feat(eval): Adiciona estrutura inicial do projeto continuidade ANEEL",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2c66e3da05df67b60148d0904733d5adf1be9c5b"
+        },
+        {
+          "sha": "d6c0cfcad0d4526e0fa9f9787f6abef31252a0e6",
+          "date": "2026-09-06T04:03:24Z",
+          "message": "feat(bronze): Adiciona notebook de ingestão ANEEL interrupções",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/d6c0cfcad0d4526e0fa9f9787f6abef31252a0e6"
+        },
+        {
+          "sha": "ca01a2699937981cc19fef2f76cc93fb9395d3cd",
+          "date": "2026-09-06T04:34:08Z",
+          "message": "feat(bronze): Adiciona notebook de ingestão ANEEL indicadores",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/ca01a2699937981cc19fef2f76cc93fb9395d3cd"
+        },
+        {
+          "sha": "0f3f3201462ac08722e31cefaa4348d2f8f30e20",
+          "date": "2026-09-06T05:01:22Z",
+          "message": "feat(silver): Adiciona notebook de transformação silver interrupções",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/0f3f3201462ac08722e31cefaa4348d2f8f30e20"
+        },
+        {
+          "sha": "fd51881d575b4f880d9b02e1eeab44c1c7f2da65",
+          "date": "2026-09-06T12:38:04Z",
+          "message": "docs(chats): Adiciona nota sobre estado real do assistant_instructions",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/fd51881d575b4f880d9b02e1eeab44c1c7f2da65"
+        },
+        {
+          "sha": "a08464ad211eaa3f82e153bd070374cd4b685384",
+          "date": "2026-09-06T15:51:21Z",
+          "message": "feat(validacoes): Adiciona primeiro notebook de validação silver",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/a08464ad211eaa3f82e153bd070374cd4b685384"
+        },
+        {
+          "sha": "e42cb8a86e66bc3398408ce4e0f48fe17a0a623a",
+          "date": "2026-09-06T16:07:33Z",
+          "message": "feat(investigacoes): Adiciona notebook EDA de qualidade bronze interrupções",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/e42cb8a86e66bc3398408ce4e0f48fe17a0a623a"
+        },
+        {
+          "sha": "dac17b2abd87ffd1addc490873fd10a970f462b6",
+          "date": "2026-09-06T16:54:54Z",
+          "message": "docs(evolucao): Registra sessão do notebook 202 silver indicadores",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/dac17b2abd87ffd1addc490873fd10a970f462b6"
+        },
+        {
+          "sha": "fdf97f8518fb363567ec7e7e0daae16898893c90",
+          "date": "2026-09-06T17:27:01Z",
+          "message": "feat(silver): Adiciona notebook 202 transformação silver indicadores",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/fdf97f8518fb363567ec7e7e0daae16898893c90"
+        },
+        {
+          "sha": "bbd9a905e665234c896bcb875f619db611c2ccef",
+          "date": "2026-09-06T17:58:52Z",
+          "message": "feat(gold)+docs: Adiciona notebook 301 e registra sessão 6",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/bbd9a905e665234c896bcb875f619db611c2ccef"
+        },
+        {
+          "sha": "3c3233d6bf65f3d9382125d7ebb36106cc7b9938",
+          "date": "2026-09-06T18:42:08Z",
+          "message": "docs(evolucao): Registra sessão 7 revisão completa notebook 101",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3c3233d6bf65f3d9382125d7ebb36106cc7b9938"
+        },
+        {
+          "sha": "cb4be1e44f96db33994f3da616468a09062a5728",
+          "date": "2026-09-06T19:03:42Z",
+          "message": "docs(gold)+evolucao: Documentação notebook 301 e registro sessão 8",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/cb4be1e44f96db33994f3da616468a09062a5728"
+        },
+        {
+          "sha": "85cd08402154f4084e03fb5890862d95879affdf",
+          "date": "2026-09-06T20:17:25Z",
+          "message": "feat(eval): Adiciona índice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/85cd08402154f4084e03fb5890862d95879affdf"
+        },
+        {
+          "sha": "1d86d046b0859fc46613ec9c4d635397d96e90bd",
+          "date": "2026-09-06T23:38:15Z",
+          "message": "feat(eval): edita índice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/1d86d046b0859fc46613ec9c4d635397d96e90bd"
+        },
+        {
+          "sha": "5d35e79c2f637557ed261f33b0a705786c19df6a",
+          "date": "2026-09-07T00:06:59Z",
+          "message": "feat(eval): edita ndice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/5d35e79c2f637557ed261f33b0a705786c19df6a"
+        },
+        {
+          "sha": "4bd3b7d505e53411598df4eecf7b937a3cab7d33",
+          "date": "2026-09-07T00:28:58Z",
+          "message": "feat(eval): edita índice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/4bd3b7d505e53411598df4eecf7b937a3cab7d33"
+        },
+        {
+          "sha": "2e2a623cd64958a01d2390642df3e31f721df426",
+          "date": "2026-09-07T01:10:31Z",
+          "message": "feat(eval): edição índice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2e2a623cd64958a01d2390642df3e31f721df426"
+        },
+        {
+          "sha": "72e3668bce95686c27ee0a7c94ac2d1ae6927b0d",
+          "date": "2026-09-07T01:26:01Z",
+          "message": "feat(eval): edita índice de navegação das sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/72e3668bce95686c27ee0a7c94ac2d1ae6927b0d"
+        },
+        {
+          "sha": "925439f19b95abb419812c6e8b33fd621840a646",
+          "date": "2026-09-07T04:38:25Z",
+          "message": "chore(chats-html): Atualiza template para v1.2.0 com SEO e navegação",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/925439f19b95abb419812c6e8b33fd621840a646"
+        },
+        {
+          "sha": "c6f718b7c22243ad37fefbfa8389d6913816ed86",
+          "date": "2026-09-07T05:24:29Z",
+          "message": "docs(gold): Reescreve documentação do notebook 301 seguindo padrões técnicos",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/c6f718b7c22243ad37fefbfa8389d6913816ed86"
+        },
+        {
+          "sha": "98ee96ab4d208c1d5d21ee9947f3a4b15ebec999",
+          "date": "2026-09-07T05:39:26Z",
+          "message": "Atualiza index.html dos chats exportados",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/98ee96ab4d208c1d5d21ee9947f3a4b15ebec999"
+        },
+        {
+          "sha": "47bef8e184cee4d3a7e12e119f081c2d25b46e99",
+          "date": "2026-09-07T06:15:17Z",
+          "message": "docs: Registra sessão 9 - mudança de chave natural silver",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/47bef8e184cee4d3a7e12e119f081c2d25b46e99"
+        },
+        {
+          "sha": "8618b6e0f24e8d3520fb4e8580e73ef6eb4caf84",
+          "date": "2026-09-07T06:22:26Z",
+          "message": "chore: Atualiza SHAs da sessão 9 no índice",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/8618b6e0f24e8d3520fb4e8580e73ef6eb4caf84"
+        },
+        {
+          "sha": "3c4f033df58b9fd952c37c7783bf45497b959a1e",
+          "date": "2026-09-07T17:25:38Z",
+          "message": "Add favicon link to index.html",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3c4f033df58b9fd952c37c7783bf45497b959a1e"
+        },
+        {
+          "sha": "4f05fc70c45df9d7988288ba02abaa5bb7cfabc2",
+          "date": "2026-09-07T22:34:52Z",
+          "message": "feat(pipeline): Pipeline bronze-silver-gold operacional para 2025",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/4f05fc70c45df9d7988288ba02abaa5bb7cfabc2"
+        },
+        {
+          "sha": "bcebc9ccbd5d5ec73ada998b461014ee53f3c4e8",
+          "date": "2026-09-07T22:44:33Z",
+          "message": "docs: Registra sessão 11 - execução ponta-a-ponta do pipeline",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/bcebc9ccbd5d5ec73ada998b461014ee53f3c4e8"
+        },
+        {
+          "sha": "15208283bd8064393a7ce3c374a6a02cb8cde068",
+          "date": "2026-09-07T23:22:26Z",
+          "message": "docs: Adiciona documentação técnica e de negócio do projeto",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/15208283bd8064393a7ce3c374a6a02cb8cde068"
+        },
+        {
+          "sha": "e8937eaa26f72caa674f3e7b04ad3e04b5c9a857",
+          "date": "2026-09-07T23:28:52Z",
+          "message": "docs: Registra sessão 12 no índice HTML",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/e8937eaa26f72caa674f3e7b04ad3e04b5c9a857"
+        },
+        {
+          "sha": "988d0cdfa9c9139bdb679ecdd21204bec72d5926",
+          "date": "2026-09-08T00:59:27Z",
+          "message": "docs(continuidade_aneel): Adiciona transcrições sobre workflow de commits git",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/988d0cdfa9c9139bdb679ecdd21204bec72d5926"
+        },
+        {
+          "sha": "1bb3da81ef15f00da527598c20e950bffc484bde",
+          "date": "2026-09-08T01:08:41Z",
+          "message": "feat(continuidade_aneel): Integra transcrições de commits no index",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/1bb3da81ef15f00da527598c20e950bffc484bde"
+        },
+        {
+          "sha": "2751ec949faa3b7810941de47a1f4cdd7e982efb",
+          "date": "2026-09-08T01:27:41Z",
+          "message": "fix(continuidade_aneel): Corrige renderização de título para sessões complementares",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2751ec949faa3b7810941de47a1f4cdd7e982efb"
+        },
+        {
+          "sha": "3dafcea1d8dad9d888a448e795c25c2fbb7f1e60",
+          "date": "2026-09-08T23:42:10Z",
+          "message": "Adiciona projeto continuidade-energia-aneel com estrutura completa",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3dafcea1d8dad9d888a448e795c25c2fbb7f1e60"
+        },
+        {
+          "sha": "9840cf8d976f510792bd1ce42ed873561a1d18eb",
+          "date": "2026-09-11T02:46:03Z",
+          "message": "Atualiza históricos de chat do projeto continuidade-energia-aneel",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/9840cf8d976f510792bd1ce42ed873561a1d18eb"
+        },
+        {
+          "sha": "d998d5deee95c56a034ded09a3355717c515e8e3",
+          "date": "2026-09-11T02:56:44Z",
+          "message": "docs(continuidade-energia-aneel): Realoca arquivos criados fora do projeto",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/d998d5deee95c56a034ded09a3355717c515e8e3"
+        },
+        {
+          "sha": "3e0d32b80e671230d77dd8863315e8c839475b0b",
+          "date": "2026-09-11T03:07:09Z",
+          "message": "refactor(continuidade-energia-aneel): Move notebook de docs/ para notebooks/",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3e0d32b80e671230d77dd8863315e8c839475b0b"
+        },
+        {
+          "sha": "bef320ccafc1c8e4c52d86cee05909bd1ea57acc",
+          "date": "2026-09-12T04:53:27Z",
+          "message": "feat(continuidade-energia-aneel): Adiciona ingestão de indicadores coletivos na bronze",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/bef320ccafc1c8e4c52d86cee05909bd1ea57acc"
+        },
+        {
+          "sha": "35f33bdbd78c60cbe01e1f74b0eaf4b3f52bd665",
+          "date": "2026-09-12T05:41:02Z",
+          "message": "docs(continuidade-energia-aneel): Atualiza documentação com camada silver",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/35f33bdbd78c60cbe01e1f74b0eaf4b3f52bd665"
+        },
+        {
+          "sha": "fc7668055fa161292bfffc80aa3e16e19cbe080c",
+          "date": "2026-09-12T05:51:41Z",
+          "message": "refactor(continuidade-energia-aneel): Move notebook Silver para pasta correta",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/fc7668055fa161292bfffc80aa3e16e19cbe080c"
+        },
+        {
+          "sha": "1d1e2f82e495196c3a2978a9044e96a4ceb8a3e2",
+          "date": "2026-09-12T05:58:39Z",
+          "message": "adiciona novas seções",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/1d1e2f82e495196c3a2978a9044e96a4ceb8a3e2"
+        },
+        {
+          "sha": "3c597e5a66976491dcaacf60270132de0afd9457",
+          "date": "2026-09-13T03:48:47Z",
+          "message": "docs(continuidade-energia-aneel): analise de qualidade da bronze de interrupcoes",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3c597e5a66976491dcaacf60270132de0afd9457"
+        },
+        {
+          "sha": "5ed4c1582c4c8a85dc33992baaf22ef6dd24925c",
+          "date": "2026-09-13T04:09:36Z",
+          "message": "continuidade-energia-aneel: evidencia do passo 05, braco sem skill",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/5ed4c1582c4c8a85dc33992baaf22ef6dd24925c"
+        },
+        {
+          "sha": "656e2551524b17a3cd3082b2cd50dc43480739e5",
+          "date": "2026-09-13T04:36:38Z",
+          "message": "continuidade-energia-aneel: transformacao silver indicadores continuidade",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/656e2551524b17a3cd3082b2cd50dc43480739e5"
+        },
+        {
+          "sha": "0df6702a55aeba54a135fb3a25000f483c97d61d",
+          "date": "2026-09-13T04:49:35Z",
+          "message": "continuidade-energia-aneel: Move notebook Silver Indicadores para pasta correta",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/0df6702a55aeba54a135fb3a25000f483c97d61d"
+        },
+        {
+          "sha": "a84631a41650227d1864891f2241b505cf70190c",
+          "date": "2026-09-13T05:28:53Z",
+          "message": "adiciona novas sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/a84631a41650227d1864891f2241b505cf70190c"
+        },
+        {
+          "sha": "601a738b5f541c461cd1b190ddd8723ddefda337",
+          "date": "2026-09-13T16:24:42Z",
+          "message": "continuidade-energia-aneel: registro sessao gold tempo interrupcao",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/601a738b5f541c461cd1b190ddd8723ddefda337"
+        },
+        {
+          "sha": "90e4834df9a9ee4b9cac85ca478be9f5a7aa3824",
+          "date": "2026-09-13T17:06:12Z",
+          "message": "continuidade-energia-aneel: notebook gold criado fora da pasta do projeto",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/90e4834df9a9ee4b9cac85ca478be9f5a7aa3824"
+        },
+        {
+          "sha": "de1d3da798024b831aa7613d9a3e19ded1cfc3ae",
+          "date": "2026-09-13T18:34:39Z",
+          "message": "continuidade-energia-aneel: code review do notebook de ingestao interrupcoes",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/de1d3da798024b831aa7613d9a3e19ded1cfc3ae"
+        },
+        {
+          "sha": "7f33f780a48b61042031e34efa1f546da4a881bf",
+          "date": "2026-09-13T20:28:22Z",
+          "message": "continuidade-energia-aneel: documentacao notebook gold tempo interrupcao",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/7f33f780a48b61042031e34efa1f546da4a881bf"
+        },
+        {
+          "sha": "e6fb608f95cbb4b2928eaf11cbdbd8d251297985",
+          "date": "2026-09-13T20:58:04Z",
+          "message": "continuidade-energia-aneel: analise de impacto da mudanca de chave na silver",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/e6fb608f95cbb4b2928eaf11cbdbd8d251297985"
+        },
+        {
+          "sha": "3bb460124455f111def2a43c3f595e42a9f6c776",
+          "date": "2026-09-16T04:14:55Z",
+          "message": "continuidade-energia-aneel: execucao do pipeline ponta a ponta",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3bb460124455f111def2a43c3f595e42a9f6c776"
+        },
+        {
+          "sha": "2fa00025c22861f8a4a3d93576c40f85c19dcc3d",
+          "date": "2026-09-16T04:26:53Z",
+          "message": "continuidade-energia-aneel: assets criados pelo agente no passo 11",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2fa00025c22861f8a4a3d93576c40f85c19dcc3d"
+        },
+        {
+          "sha": "3050390231b0152f6a6d1dfdfef7b09cd80c1941",
+          "date": "2026-09-16T04:31:52Z",
+          "message": "adiciona novas sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3050390231b0152f6a6d1dfdfef7b09cd80c1941"
+        },
+        {
+          "sha": "bc1a2c672bab4cc512a3c0a91855fbf9cac47866",
+          "date": "2026-09-16T23:50:16Z",
+          "message": "adiciona sessões",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/bc1a2c672bab4cc512a3c0a91855fbf9cac47866"
+        },
+        {
+          "sha": "2ec83f86b8fa56348508b6d26e85ed3f3ea390dc",
+          "date": "2026-09-17T00:14:45Z",
+          "message": "continuidade-energia-aneel: documentacao tecnica e de negocio",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2ec83f86b8fa56348508b6d26e85ed3f3ea390dc"
+        },
+        {
+          "sha": "d3acdea493771b89aced0144ecf8ed953b82784e",
+          "date": "2026-09-19T20:55:19Z",
+          "message": "refactor(aneel): Reorganiza estrutura de pastas em com-skills e sem-skills",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/d3acdea493771b89aced0144ecf8ed953b82784e"
+        },
+        {
+          "sha": "f34036929a66669c1b1fdf6eb472368dba4d906c",
+          "date": "2026-09-19T21:21:28Z",
+          "message": "refactor(aneel): Padroniza nomes dos chats com hifens e nomes curtos",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/f34036929a66669c1b1fdf6eb472368dba4d906c"
+        },
+        {
+          "sha": "962701b3ad7ab27b8a2d0331ce7823bfe5049a10",
+          "date": "2026-09-19T22:56:26Z",
+          "message": "adiciona index do skills eval",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/962701b3ad7ab27b8a2d0331ce7823bfe5049a10"
+        },
+        {
+          "sha": "974b39e452967914715a1ac50f16844801e29f80",
+          "date": "2026-09-19T22:57:23Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/974b39e452967914715a1ac50f16844801e29f80"
+        },
+        {
+          "sha": "47ff263eb6a69fccfee069a3d7fa8f07032d78be",
+          "date": "2026-09-20T02:08:07Z",
+          "message": "revisão de páginas",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/47ff263eb6a69fccfee069a3d7fa8f07032d78be"
+        },
+        {
+          "sha": "5cea1eec42290782b6d4c2ac6c70a2fccdcf026c",
+          "date": "2026-09-20T02:09:15Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/5cea1eec42290782b6d4c2ac6c70a2fccdcf026c"
+        },
+        {
+          "sha": "ddf7edd485e1c26a0079fe2bfb8ffddc3a4a0b47",
+          "date": "2026-09-20T02:14:46Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/ddf7edd485e1c26a0079fe2bfb8ffddc3a4a0b47"
+        },
+        {
+          "sha": "aea2a5040e74b4d235756a3df142dc434e5067b2",
+          "date": "2026-09-20T02:15:22Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/aea2a5040e74b4d235756a3df142dc434e5067b2"
+        },
+        {
+          "sha": "beaa8bc05aeef3d3e334d8a144524d042a605231",
+          "date": "2026-09-20T02:15:50Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/beaa8bc05aeef3d3e334d8a144524d042a605231"
+        },
+        {
+          "sha": "9001ec627c524a7e2f8bd03fa7441ed3666c0636",
+          "date": "2026-09-20T02:16:18Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/9001ec627c524a7e2f8bd03fa7441ed3666c0636"
+        },
+        {
+          "sha": "39fa450e7eed71b57eed6e826ba31c219b0d681b",
+          "date": "2026-09-20T02:58:50Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/39fa450e7eed71b57eed6e826ba31c219b0d681b"
+        },
+        {
+          "sha": "4874f2674a5c71bc428034b57a86fb8d05f3c9db",
+          "date": "2026-09-20T02:59:33Z",
+          "message": "revisão da página",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/4874f2674a5c71bc428034b57a86fb8d05f3c9db"
+        },
+        {
+          "sha": "3928676dc5b573fb658ddb96a6872cb776ded5f0",
+          "date": "2026-09-30T04:32:21Z",
+          "message": "migração de páginas",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/3928676dc5b573fb658ddb96a6872cb776ded5f0"
+        },
+        {
+          "sha": "737b98b3776b6e5cb8bd55f7eb57819aa47c5feb",
+          "date": "2026-10-02T03:21:22Z",
+          "message": "chore(security): Adiciona Dependabot e CodeQL",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/737b98b3776b6e5cb8bd55f7eb57819aa47c5feb"
+        },
+        {
+          "sha": "c3f4e6ef441349adf48e0573b901b2aeaed84a74",
+          "date": "2026-10-02T03:22:03Z",
+          "message": "chore(deps)(deps): bump actions/checkout from 4 to 7",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/c3f4e6ef441349adf48e0573b901b2aeaed84a74"
+        },
+        {
+          "sha": "4a3f29bd427696fe763729ff0c695cba9b85fc22",
+          "date": "2026-10-02T03:23:06Z",
+          "message": "chore(deps)(deps): bump github/codeql-action from 3 to 4",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/4a3f29bd427696fe763729ff0c695cba9b85fc22"
+        },
+        {
+          "sha": "2878656c7134bcb232cdc80f8f1856c37775c9e1",
+          "date": "2026-10-02T03:40:23Z",
+          "message": "Merge pull request #1 from 1pedroosilva/dependabot/github_actions/actions/checkout-7",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/2878656c7134bcb232cdc80f8f1856c37775c9e1"
+        },
+        {
+          "sha": "c1de3e457ed1521a44861dc31696da1ccf9e703c",
+          "date": "2026-10-02T03:41:30Z",
+          "message": "Merge pull request #2 from 1pedroosilva/dependabot/github_actions/github/codeql-action-4",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/c1de3e457ed1521a44861dc31696da1ccf9e703c"
+        },
+        {
+          "sha": "80f023ca8c6a3ea55dd80aad0a6d407b88ac9fc7",
+          "date": "2026-10-02T03:44:55Z",
+          "message": "docs(security): Adiciona descrição e seção de segurança no README",
+          "url": "https://github.com/1pedroosilva/genie-skills-eval/commit/80f023ca8c6a3ea55dd80aad0a6d407b88ac9fc7"
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-08-08",
+      "label": "primeiro commit,\nbronze e silver",
+      "side": "above",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commits?since=2026-08-08T00%3A00%3A00Z&until=2026-08-09T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-08-19",
+      "label": "bundles, Ruff e\npytest no CI",
+      "side": "below",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commits?since=2026-08-19T00%3A00%3A00Z&until=2026-08-20T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-09-20",
+      "label": "invariante da Bronze,\nescala monetária",
+      "side": "above",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commits?since=2026-09-20T00%3A00%3A00Z&until=2026-09-21T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-11-11",
+      "label": "DFC entra no\npipeline",
+      "side": "below",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commits?since=2026-11-11T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "date": "2026-08-15",
+      "label": "skills extraídas\ndo pipeline",
+      "side": "above",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/databricks-genie-skills/commits?since=2026-08-15T00%3A00%3A00Z&until=2026-08-16T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "date": "2026-08-16",
+      "label": "3 hipóteses:\n3 refutadas",
+      "side": "below",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/databricks-genie-skills/commits?since=2026-08-16T00%3A00%3A00Z&until=2026-08-17T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "date": "2026-09-06",
+      "label": "versão avaliada\ncongelada",
+      "side": "below",
+      "sha": "6c7933e6ccd79833451e8034a86b13e7e7c91e36",
+      "url": "https://github.com/1pedroosilva/databricks-genie-skills/commit/6c7933e6ccd79833451e8034a86b13e7e7c91e36"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-05",
+      "label": "12 sessões\ncom skills",
+      "side": "above",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/genie-skills-eval/commits?since=2026-09-05T00%3A00%3A00Z&until=2026-09-06T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-08",
+      "label": "12 sessões\nsem skills",
+      "side": "below",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/genie-skills-eval/commits?since=2026-09-08T00%3A00%3A00Z&until=2026-09-09T00%3A00%3A00Z"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-19",
+      "label": "achados\npublicados",
+      "side": "below",
+      "sha": "",
+      "url": "https://github.com/1pedroosilva/genie-skills-eval/commits?since=2026-09-19T00%3A00%3A00Z&until=2026-09-20T00%3A00%3A00Z"
+    }
+  ]
+}

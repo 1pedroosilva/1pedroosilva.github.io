@@ -46,6 +46,9 @@ https://github.com/1pedroosilva/projeto-cvm-dados-financeiros
 Perfil (linha do tempo):
 https://github.com/1pedroosilva/1pedroosilva
 
+Cronologia detalhada dos commits e marcos:
+https://1pedroosilva.github.io/timeline/
+
 Skills para o Genie Code:
 https://github.com/1pedroosilva/databricks-genie-skills
 

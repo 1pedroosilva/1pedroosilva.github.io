@@ -1,0 +1,44 @@
+name: Atualizar cronologia dos projetos
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/gerar_cronologia.py'
+      - 'timeline/config.json'
+      - '.github/workflows/cronologia.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cronologia
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar dados e imagens
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 .github/scripts/gerar_cronologia.py
+
+      - name: Publicar se houver mudanças
+        run: |
+          if git diff --quiet -- timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg; then
+            echo "A cronologia já está atualizada."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg
+          git commit -m "chore: atualiza cronologia dos projetos"
+          git push

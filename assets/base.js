@@ -9,6 +9,10 @@
   const btema = document.getElementById('tema');
   function pintaTema(t){
     document.documentElement.dataset.tema = t;
+    document.querySelectorAll('img[data-tema-claro][data-tema-escuro]').forEach(img => {
+      const src = t === 'escuro' ? img.dataset.temaEscuro : img.dataset.temaClaro;
+      if(img.getAttribute('src') !== src) img.setAttribute('src', src);
+    });
     if(btema){
       btema.textContent = t === 'escuro' ? 'claro' : 'escuro';
       btema.setAttribute('aria-pressed', String(t === 'escuro'));

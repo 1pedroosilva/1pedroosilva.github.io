@@ -1,0 +1,79 @@
+{
+  "window_days": 120,
+  "repositories": [
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "label": "pipeline cvm"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "label": "skills"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "label": "avaliação"
+    }
+  ],
+  "milestones": [
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-08-08",
+      "label": "primeiro commit,\nbronze e silver",
+      "side": "above"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-08-19",
+      "label": "bundles, Ruff e\npytest no CI",
+      "side": "below"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-09-20",
+      "label": "invariante da Bronze,\nescala monetária",
+      "side": "above"
+    },
+    {
+      "repo": "1pedroosilva/projeto-cvm-dados-financeiros",
+      "date": "2026-11-11",
+      "label": "DFC entra no\npipeline",
+      "side": "below"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "date": "2026-08-15",
+      "label": "skills extraídas\ndo pipeline",
+      "side": "above"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "date": "2026-08-16",
+      "label": "3 hipóteses:\n3 refutadas",
+      "side": "below"
+    },
+    {
+      "repo": "1pedroosilva/databricks-genie-skills",
+      "sha": "6c7933e",
+      "label": "versão avaliada\ncongelada",
+      "side": "below"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-05",
+      "label": "12 sessões\ncom skills",
+      "side": "above"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-08",
+      "label": "12 sessões\nsem skills",
+      "side": "below"
+    },
+    {
+      "repo": "1pedroosilva/genie-skills-eval",
+      "date": "2026-09-19",
+      "label": "achados\npublicados",
+      "side": "below"
+    }
+  ]
+}
