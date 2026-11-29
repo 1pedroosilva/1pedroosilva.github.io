@@ -19,8 +19,6 @@ CONFIG_PATH = ROOT / "timeline" / "config.json"
 DATA_PATH = ROOT / "timeline" / "data.json"
 LIGHT_SVG_PATH = ROOT / "assets" / "linha-do-tempo-light.svg"
 DARK_SVG_PATH = ROOT / "assets" / "linha-do-tempo-dark.svg"
-PANORAMA_LIGHT_SVG_PATH = ROOT / "assets" / "linha-do-tempo-panorama-light.svg"
-PANORAMA_DARK_SVG_PATH = ROOT / "assets" / "linha-do-tempo-panorama-dark.svg"
 API = "https://api.github.com"
 MONTHS = ("jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez")
 
@@ -164,23 +162,17 @@ def build_data(config: dict[str, object]) -> dict[str, object]:
     }
 
 
-def date_label(day: date, include_year: bool = False) -> str:
+def date_label(day: date) -> str:
     if day.day == 1:
-        label = f"1 {MONTHS[day.month - 1]}"
-    else:
-        label = f"{day.day} {MONTHS[day.month - 1]}"
-    return f"{label} {day.year}" if include_year else label
+        return f"1 {MONTHS[day.month - 1]}"
+    return f"{day.day} {MONTHS[day.month - 1]}"
 
 
 def build_svg(data: dict[str, object], dark: bool) -> str:
-    return _build_svg(data, dark, full_history=False)
+    return _build_svg(data, dark)
 
 
-def build_panorama_svg(data: dict[str, object], dark: bool) -> str:
-    return _build_svg(data, dark, full_history=True)
-
-
-def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
+def _build_svg(data: dict[str, object], dark: bool) -> str:
     repositories = data["repositories"]
     milestones = data["milestones"]
     window_days = data["window_days"]
@@ -190,26 +182,19 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
         for commit in repository["commits"]
     ]
     latest = max(all_dates)
-    earliest = min(all_dates) if full_history else max(
-        min(all_dates), latest - timedelta(days=window_days)
-    )
+    earliest = max(min(all_dates), latest - timedelta(days=window_days))
     end = latest + timedelta(days=2)
     span_days = max((end - earliest).days, 1)
 
-    label_width = 0 if full_history else 148
-    right_pad = 112 if full_history else 28
+    label_width = 148
+    right_pad = 96
     axis_y = 40
     track_height = 102
     center_offset = 53
     height = axis_y + len(repositories) * track_height + 24
-    chart_width = max(924, span_days * 12) if full_history else 1100 - label_width - right_pad
+    chart_width = 1100 - label_width - right_pad
     width = label_width + chart_width + right_pad
-    range_description = (
-        "em todo o histórico disponível"
-        if full_history
-        else f"nos últimos {window_days} dias"
-    )
-    include_year = full_history and span_days > 365
+    range_description = f"nos últimos {window_days} dias"
 
     def x_for(day: date) -> float:
         return label_width + (day - earliest).days / span_days * chart_width
@@ -260,11 +245,8 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
         f'<line class="g" x1="{label_width}" y1="{axis_y}" x2="{width-right_pad}" y2="{axis_y}"/>',
     ]
 
-    monthly_ticks = full_history and span_days > 180
-    tick = earliest.replace(day=1) if monthly_ticks else earliest
-    if monthly_ticks and tick < earliest:
-        tick = (tick.replace(day=28) + timedelta(days=4)).replace(day=1)
-    while not monthly_ticks and tick.weekday() != 0:
+    tick = earliest
+    while tick.weekday() != 0:
         tick += timedelta(days=1)
     while tick <= end:
         x = x_for(tick)
@@ -274,12 +256,9 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
         )
         svg.append(
             f'<text class="m" x="{x:.1f}" y="{axis_y-8}" text-anchor="middle">'
-            f"{html.escape(date_label(tick, include_year))}</text>"
+            f"{html.escape(date_label(tick))}</text>"
         )
-        if monthly_ticks:
-            tick = (tick.replace(day=28) + timedelta(days=4)).replace(day=1)
-        else:
-            tick += timedelta(days=14)
+        tick += timedelta(days=14)
 
     for index, (repository, commits) in enumerate(zip(repositories, visible_commits)):
         top = axis_y + index * track_height
@@ -289,11 +268,10 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
                 f'<line class="g" x1="0" y1="{top}" x2="{width}" y2="{top}"/>'
             )
 
-        if not full_history:
-            svg.append(
-                f'<text class="r" x="{label_width-10}" y="{center+4}" text-anchor="end">'
-                f'{html.escape(repository["label"])}</text>'
-            )
+        svg.append(
+            f'<text class="r" x="{label_width-10}" y="{center+4}" text-anchor="end">'
+            f'{html.escape(repository["label"])}</text>'
+        )
         if not commits:
             continue
 
@@ -361,7 +339,7 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
         x = x_for(tick)
         svg.append(
             f'<text class="m" x="{x:.1f}" y="{height-1}" text-anchor="middle">'
-            f"{html.escape(date_label(tick, include_year))}</text>"
+            f"{html.escape(date_label(tick))}</text>"
         )
     svg.append("</svg>")
     return "\n".join(svg) + "\n"
@@ -374,8 +352,6 @@ def write_outputs(data: dict[str, object]) -> None:
     )
     LIGHT_SVG_PATH.write_text(build_svg(data, dark=False), encoding="utf-8")
     DARK_SVG_PATH.write_text(build_svg(data, dark=True), encoding="utf-8")
-    PANORAMA_LIGHT_SVG_PATH.write_text(build_panorama_svg(data, dark=False), encoding="utf-8")
-    PANORAMA_DARK_SVG_PATH.write_text(build_panorama_svg(data, dark=True), encoding="utf-8")
 
 
 def main() -> None:

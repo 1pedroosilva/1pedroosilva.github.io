@@ -51,38 +51,14 @@ class BuildSvgTests(unittest.TestCase):
         ns = {"svg": "http://www.w3.org/2000/svg"}
 
         self.assertEqual(root.attrib["role"], "img")
+        self.assertEqual(root.attrib["width"], "1100")
         self.assertEqual(len(root.findall(".//svg:circle[@class='a']", ns)), 4)
         self.assertIn("pipeline &amp; dados", light)
         self.assertNotEqual(light, dark)
         self.assertIn("#151B19", dark)
-
-    def test_panorama_keeps_all_history_and_expands_horizontally(self):
-        data = {
-            "window_days": 120,
-            "repositories": [
-                {
-                    "repo": "owner/cvm",
-                    "label": "pipeline cvm",
-                    "commits": [
-                        {"date": "2024-01-01T10:00:00Z", "sha": "old"},
-                        {"date": "2026-11-29T10:00:00Z", "sha": "new"},
-                    ],
-                }
-            ],
-            "milestones": [],
-        }
-
-        panorama = gerar_cronologia.build_panorama_svg(data, dark=False)
-        root = ET.fromstring(panorama)
-        ns = {"svg": "http://www.w3.org/2000/svg"}
-
-        self.assertGreater(int(root.attrib["width"]), 9000)
-        self.assertEqual(len(root.findall(".//svg:circle[@class='a']", ns)), 2)
-        self.assertIn("em todo o histórico disponível", panorama)
-        self.assertIn(">1 jan 2024</text>", panorama)
         activity_lines = root.findall(".//svg:line[@class='a']", ns)
-        self.assertEqual(len(activity_lines), 1)
-        self.assertEqual(activity_lines[0].attrib["stroke-width"], "1.5")
+        self.assertEqual(len(activity_lines), 3)
+        self.assertTrue(all(line.attrib["stroke-width"] == "1.5" for line in activity_lines))
         count_label = next(
             element for element in root.findall(".//svg:text", ns)
             if element.text == "2 commits"

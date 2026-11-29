@@ -33,13 +33,13 @@ jobs:
 
       - name: Publicar se houver mudanças
         run: |
-          if git diff --quiet -- timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg assets/linha-do-tempo-panorama-light.svg assets/linha-do-tempo-panorama-dark.svg; then
+          if git diff --quiet -- timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg; then
             echo "A cronologia já está atualizada."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg assets/linha-do-tempo-panorama-light.svg assets/linha-do-tempo-panorama-dark.svg
+          git add timeline/data.json assets/linha-do-tempo-light.svg assets/linha-do-tempo-dark.svg
           git commit -m "chore: atualiza cronologia dos projetos"
           for attempt in 1 2 3; do
             git pull --rebase origin main
