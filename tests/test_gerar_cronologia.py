@@ -80,6 +80,17 @@ class BuildSvgTests(unittest.TestCase):
         self.assertEqual(len(root.findall(".//svg:circle[@class='a']", ns)), 2)
         self.assertIn("em todo o histórico disponível", panorama)
         self.assertIn(">1 jan 2024</text>", panorama)
+        activity_lines = root.findall(".//svg:line[@class='a']", ns)
+        self.assertEqual(len(activity_lines), 1)
+        self.assertEqual(activity_lines[0].attrib["stroke-width"], "1.5")
+        count_label = next(
+            element for element in root.findall(".//svg:text", ns)
+            if element.text == "2 commits"
+        )
+        self.assertGreater(
+            float(count_label.attrib["x"]),
+            float(activity_lines[0].attrib["x2"]),
+        )
 
     @patch("gerar_cronologia.api_get")
     def test_fetch_commits_sorts_by_instant_across_timezones(self, api_get):

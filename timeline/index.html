@@ -346,7 +346,7 @@ function buildSVG(allCommits) {
   const AXIS_H = 28;
   const TRK_H  = 100;
   const BAR_CY = 50;
-  const BAR_T  = 4;
+  const BAR_T  = 2;
   const DOT_R  = 2.5;
   const CALL   = 18;
   const FS     = 9;
@@ -433,8 +433,6 @@ function buildSVG(allCommits) {
     const x2     = toX(lastD);
 
     /* barra */
-    s += `<line x1="${x1}" y1="${bcy}" x2="${x2}" y2="${bcy}"`;
-    s += ` stroke="${C.accent}" stroke-width="${BAR_T+8}" stroke-linecap="round" opacity=".06"/>`;
     s += `<line x1="${x1}" y1="${bcy}" x2="${x2}" y2="${bcy}"`;
     s += ` stroke="${C.accent}" stroke-width="${BAR_T}" stroke-linecap="round"/>`;
 

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 370" width="1408" height="370" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1492 370" width="1492" height="370" role="img" aria-labelledby="title description">
 <title id="title">Atividade e marcos dos três projetos</title>
 <desc id="description">Commits agrupados por dia em todo o histórico disponível, com marcos selecionados. O histórico completo e os commits individuais estão na cronologia interativa do portfólio.</desc>
 <style>.m{font-family:JetBrains Mono,ui-monospace,monospace;font-size:11px;fill:#5A6560}.r{font-family:JetBrains Mono,ui-monospace,monospace;font-size:11px;fill:#16201C}.g{stroke:#BFC6C0;stroke-width:1}.a{stroke:#0F4C42;fill:#0F4C42}</style>
-<rect width="1408" height="370" fill="#E4E7E3"/>
+<rect width="1492" height="370" fill="#E4E7E3"/>
 <line class="g" x1="0" y1="40" x2="1380" y2="40"/>
 <line class="g" x1="24.0" y1="40" x2="24.0" y2="358" stroke-dasharray="3 4"/>
 <text class="m" x="24.0" y="32" text-anchor="middle">10 ago</text>
@@ -22,8 +22,7 @@
 <text class="m" x="1200.0" y="32" text-anchor="middle">16 nov</text>
 <line class="g" x1="1368.0" y1="40" x2="1368.0" y2="358" stroke-dasharray="3 4"/>
 <text class="m" x="1368.0" y="32" text-anchor="middle">30 nov</text>
-<line class="a" x1="0.0" y1="93" x2="1356.0" y2="93" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="0.0" y1="93" x2="1356.0" y2="93" stroke-width="3" stroke-linecap="round"/>
+<line class="a" x1="0.0" y1="93" x2="1356.0" y2="93" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="0.0" cy="93" r="2.5" aria-label="2026-08-08: 1 commit"/>
 <circle class="a" cx="84.0" cy="93" r="3.0" aria-label="2026-08-15: 2 commits"/>
 <circle class="a" cx="96.0" cy="93" r="3.0" aria-label="2026-08-16: 2 commits"/>
@@ -54,10 +53,9 @@
 <circle class="a" cx="1140.0" cy="93" r="3.0" aria-label="2026-11-11: 2 commits"/>
 <circle class="a" cx="1188.0" cy="93" r="3.4" aria-label="2026-11-15: 3 commits"/>
 <circle class="a" cx="1356.0" cy="93" r="4.3" aria-label="2026-11-29: 5 commits"/>
-<text class="m" x="1346.0" y="97" text-anchor="end">139 commits</text>
-<line class="g" x1="0" y1="142" x2="1408" y2="142"/>
-<line class="a" x1="48.0" y1="195" x2="1140.0" y2="195" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="48.0" y1="195" x2="1140.0" y2="195" stroke-width="3" stroke-linecap="round"/>
+<text class="m" x="1366.0" y="97" text-anchor="start">139 commits</text>
+<line class="g" x1="0" y1="142" x2="1492" y2="142"/>
+<line class="a" x1="48.0" y1="195" x2="1140.0" y2="195" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="48.0" cy="195" r="2.5" aria-label="2026-08-12: 1 commit"/>
 <circle class="a" cx="84.0" cy="195" r="3.4" aria-label="2026-08-15: 3 commits"/>
 <circle class="a" cx="96.0" cy="195" r="5.5" aria-label="2026-08-16: 11 commits"/>
@@ -74,9 +72,8 @@
 <circle class="a" cx="660.0" cy="195" r="4.8" aria-label="2026-10-02: 6 commits"/>
 <circle class="a" cx="1140.0" cy="195" r="5.5" aria-label="2026-11-11: 8 commits"/>
 <text class="m" x="1150.0" y="199" text-anchor="start">55 commits</text>
-<line class="g" x1="0" y1="244" x2="1408" y2="244"/>
-<line class="a" x1="348.0" y1="297" x2="660.0" y2="297" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="348.0" y1="297" x2="660.0" y2="297" stroke-width="3" stroke-linecap="round"/>
+<line class="g" x1="0" y1="244" x2="1492" y2="244"/>
+<line class="a" x1="348.0" y1="297" x2="660.0" y2="297" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="348.0" cy="297" r="5.5" aria-label="2026-09-06: 15 commits"/>
 <circle class="a" cx="360.0" cy="297" r="5.5" aria-label="2026-09-07: 14 commits"/>
 <circle class="a" cx="372.0" cy="297" r="3.9" aria-label="2026-09-08: 4 commits"/>

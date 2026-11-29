@@ -197,7 +197,7 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
     span_days = max((end - earliest).days, 1)
 
     label_width = 0 if full_history else 148
-    right_pad = 28
+    right_pad = 112 if full_history else 28
     axis_y = 40
     track_height = 102
     center_offset = 53
@@ -304,11 +304,7 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
         x_end = x_for(last_day)
         svg.append(
             f'<line class="a" x1="{x_start:.1f}" y1="{center}" x2="{x_end:.1f}" '
-            f'y2="{center}" stroke-width="8" stroke-linecap="round" opacity=".08"/>'
-        )
-        svg.append(
-            f'<line class="a" x1="{x_start:.1f}" y1="{center}" x2="{x_end:.1f}" '
-            f'y2="{center}" stroke-width="3" stroke-linecap="round"/>'
+            f'y2="{center}" stroke-width="1.5" stroke-linecap="round"/>'
         )
 
         for day, count in sorted(counts.items()):
@@ -321,7 +317,7 @@ def _build_svg(data: dict[str, object], dark: bool, full_history: bool) -> str:
 
         count_label = f"{len(commits)} commits"
         count_width = len(count_label) * 6.5
-        count_before = x_end + 10 + count_width > width - right_pad
+        count_before = x_end + 10 + count_width > width - 8
         count_x = x_end - 10 if count_before else x_end + 10
         svg.append(
             f'<text class="m" x="{count_x:.1f}" y="{center+4}" '

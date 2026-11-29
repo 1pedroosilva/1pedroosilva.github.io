@@ -23,8 +23,7 @@
 <line class="g" x1="1064.0" y1="40" x2="1064.0" y2="358" stroke-dasharray="3 4"/>
 <text class="m" x="1064.0" y="32" text-anchor="middle">30 nov</text>
 <text class="r" x="138" y="97" text-anchor="end">pipeline cvm</text>
-<line class="a" x1="148.0" y1="93" x2="1055.9" y2="93" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="148.0" y1="93" x2="1055.9" y2="93" stroke-width="3" stroke-linecap="round"/>
+<line class="a" x1="148.0" y1="93" x2="1055.9" y2="93" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="148.0" cy="93" r="2.5" aria-label="2026-08-08: 1 commit"/>
 <circle class="a" cx="204.2" cy="93" r="3.0" aria-label="2026-08-15: 2 commits"/>
 <circle class="a" cx="212.3" cy="93" r="3.0" aria-label="2026-08-16: 2 commits"/>
@@ -58,8 +57,7 @@
 <text class="m" x="1045.9" y="97" text-anchor="end">139 commits</text>
 <line class="g" x1="0" y1="142" x2="1100" y2="142"/>
 <text class="r" x="138" y="199" text-anchor="end">skills</text>
-<line class="a" x1="180.1" y1="195" x2="911.3" y2="195" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="180.1" y1="195" x2="911.3" y2="195" stroke-width="3" stroke-linecap="round"/>
+<line class="a" x1="180.1" y1="195" x2="911.3" y2="195" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="180.1" cy="195" r="2.5" aria-label="2026-08-12: 1 commit"/>
 <circle class="a" cx="204.2" cy="195" r="3.4" aria-label="2026-08-15: 3 commits"/>
 <circle class="a" cx="212.3" cy="195" r="5.5" aria-label="2026-08-16: 11 commits"/>
@@ -78,8 +76,7 @@
 <text class="m" x="921.3" y="199" text-anchor="start">55 commits</text>
 <line class="g" x1="0" y1="244" x2="1100" y2="244"/>
 <text class="r" x="138" y="301" text-anchor="end">avaliação</text>
-<line class="a" x1="381.0" y1="297" x2="589.9" y2="297" stroke-width="8" stroke-linecap="round" opacity=".08"/>
-<line class="a" x1="381.0" y1="297" x2="589.9" y2="297" stroke-width="3" stroke-linecap="round"/>
+<line class="a" x1="381.0" y1="297" x2="589.9" y2="297" stroke-width="1.5" stroke-linecap="round"/>
 <circle class="a" cx="381.0" cy="297" r="5.5" aria-label="2026-09-06: 15 commits"/>
 <circle class="a" cx="389.0" cy="297" r="5.5" aria-label="2026-09-07: 14 commits"/>
 <circle class="a" cx="397.1" cy="297" r="3.9" aria-label="2026-09-08: 4 commits"/>
