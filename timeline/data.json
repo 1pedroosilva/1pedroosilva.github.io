@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:00:13Z",
+  "updated_at": "2026-11-29T22:50:45Z",
   "window_days": 120,
   "repositories": [
     {
@@ -821,6 +821,24 @@
           "date": "2026-11-29T22:00:13Z",
           "message": "feat: Adiciona a quinta demonstração financeira ao pipeline: a DVA",
           "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/4000c4ff179bcc44b447ceac29da478a4811f19f"
+        },
+        {
+          "sha": "41eb7c5e2b9fa75934849386bb7cd408926b8d73",
+          "date": "2026-11-29T22:15:42Z",
+          "message": "fix: Corrige teste da detecção de anos esquecido na expansão da DVA",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/41eb7c5e2b9fa75934849386bb7cd408926b8d73"
+        },
+        {
+          "sha": "1c5336c8001bbb5793d26a3413c0a3fd01fc2bf9",
+          "date": "2026-11-29T22:42:11Z",
+          "message": "refactor(exploracao): Converte EDA_002/003/004 de .py para .ipynb",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/1c5336c8001bbb5793d26a3413c0a3fd01fc2bf9"
+        },
+        {
+          "sha": "e3e7d51d744b56ef71ad7a055e931c9069b1ebbc",
+          "date": "2026-11-29T22:50:45Z",
+          "message": "fix(exploracao): Adiciona execution_count e outputs às células convertidas",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e3e7d51d744b56ef71ad7a055e931c9069b1ebbc"
         }
       ]
     },

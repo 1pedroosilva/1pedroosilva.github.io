@@ -53,8 +53,8 @@
 <circle class="a" cx="1032.0" cy="93" r="2.5" aria-label="2026-11-02: 1 commit"/>
 <circle class="a" cx="1140.0" cy="93" r="3.0" aria-label="2026-11-11: 2 commits"/>
 <circle class="a" cx="1188.0" cy="93" r="3.4" aria-label="2026-11-15: 3 commits"/>
-<circle class="a" cx="1356.0" cy="93" r="3.0" aria-label="2026-11-29: 2 commits"/>
-<text class="m" x="1346.0" y="97" text-anchor="end">136 commits</text>
+<circle class="a" cx="1356.0" cy="93" r="4.3" aria-label="2026-11-29: 5 commits"/>
+<text class="m" x="1346.0" y="97" text-anchor="end">139 commits</text>
 <line class="g" x1="0" y1="142" x2="1408" y2="142"/>
 <line class="a" x1="48.0" y1="195" x2="1140.0" y2="195" stroke-width="8" stroke-linecap="round" opacity=".08"/>
 <line class="a" x1="48.0" y1="195" x2="1140.0" y2="195" stroke-width="3" stroke-linecap="round"/>

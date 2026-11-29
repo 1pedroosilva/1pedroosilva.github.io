@@ -54,8 +54,8 @@
 <circle class="a" cx="839.0" cy="93" r="2.5" aria-label="2026-11-02: 1 commit"/>
 <circle class="a" cx="911.3" cy="93" r="3.0" aria-label="2026-11-11: 2 commits"/>
 <circle class="a" cx="943.4" cy="93" r="3.4" aria-label="2026-11-15: 3 commits"/>
-<circle class="a" cx="1055.9" cy="93" r="3.0" aria-label="2026-11-29: 2 commits"/>
-<text class="m" x="1045.9" y="97" text-anchor="end">136 commits</text>
+<circle class="a" cx="1055.9" cy="93" r="4.3" aria-label="2026-11-29: 5 commits"/>
+<text class="m" x="1045.9" y="97" text-anchor="end">139 commits</text>
 <line class="g" x1="0" y1="142" x2="1100" y2="142"/>
 <text class="r" x="138" y="199" text-anchor="end">skills</text>
 <line class="a" x1="180.1" y1="195" x2="911.3" y2="195" stroke-width="8" stroke-linecap="round" opacity=".08"/>
