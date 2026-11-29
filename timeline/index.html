@@ -39,14 +39,42 @@
 <style>
 /* ── componentes locais da cronologia ── */
 
-.tl-outer {
+.tl-chart-shell {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
   border: 1px solid var(--rule);
   border-radius: 2px;
   background: var(--panel);
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
   margin-top: var(--space-block);
 }
+
+.tl-track-labels {
+  display: grid;
+  grid-template-rows: 28px repeat(3, 100px) 16px;
+  border-right: 1px solid var(--rule);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: var(--fs-mono-xs);
+  color: var(--ink-soft);
+}
+.tl-track-labels span {
+  align-self: center;
+  text-align: right;
+  padding-right: .55rem;
+}
+
+.tl-outer {
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-soft) var(--panel-deep);
+  -webkit-overflow-scrolling: touch;
+}
+.tl-outer:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tl-outer::-webkit-scrollbar { height: 8px; }
+.tl-outer::-webkit-scrollbar-track { background: var(--panel-deep); }
+.tl-outer::-webkit-scrollbar-thumb { background: var(--ink-soft); border-radius: var(--radius); }
 
 .tl-status {
   padding: 2.5rem 1.5rem;
@@ -63,27 +91,6 @@
   font-family: 'JetBrains Mono', monospace;
 }
 
-.tl-legend {
-  display: flex;
-  gap: 1.2rem;
-  flex-wrap: wrap;
-  margin-top: var(--space-block);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: var(--fs-mono-xs);
-  color: var(--ink-soft);
-}
-.tl-legend-item {
-  display: flex;
-  align-items: center;
-  gap: .45rem;
-}
-.tl-legend-pip {
-  width: 12px;
-  height: 2px;
-  border-radius: 1px;
-  background: var(--accent);
-}
-
 /* dots e marcos: interativos */
 .tl-dot, .tl-mil {
   cursor: pointer;
@@ -93,6 +100,9 @@
 }
 .tl-dot:hover  { transform: scale(2); }
 .tl-mil:hover  { opacity: .7; }
+.tl-dot.is-selected,
+.tl-mil.is-selected { stroke: var(--accent); stroke-width: 2; }
+.tl-dot-core { pointer-events: none; }
 .tl-dot:focus-visible,
 .tl-mil:focus-visible {
   outline: 2px solid var(--accent);
@@ -132,15 +142,41 @@
   text-overflow: ellipsis;
   max-width: 280px;
 }
-.tl-tip-list a {
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-.tl-tip-list a:hover { color: var(--accent); }
 .tl-tip-hint {
   margin-top: .35rem;
   font-size: var(--fs-mono-2xs);
   color: var(--rule);
+}
+
+.tl-selection{
+  display:grid;grid-template-columns:minmax(10rem,.35fr) minmax(0,1fr);
+  gap:1.2rem;margin-top:var(--space-block);padding:1rem 0;
+  border-top:var(--line);border-bottom:var(--line)
+}
+.tl-selection-meta{
+  margin:0 0 .35rem;font-family:var(--mono);font-size:var(--fs-mono-xs);
+  color:var(--ink-soft)
+}
+.tl-selection h2{margin:0;font-size:var(--fs-md);font-weight:500}
+.tl-selection-empty{margin:0;color:var(--ink-soft);font-size:var(--fs-sm)}
+.tl-selection-list{list-style:none;padding:0;margin:0}
+.tl-selection-list li{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;
+  gap:.5rem 1rem;padding:.7rem 0;border-top:var(--line)
+}
+.tl-selection-list li:first-child{border-top:0;padding-top:0}
+.tl-selection-list p{margin:0;font-size:var(--fs-sm);line-height:1.5}
+.tl-selection-list a{
+  display:inline-flex;align-items:center;white-space:nowrap;
+  padding:.3rem .5rem;border:var(--line);color:var(--accent);
+  font-family:var(--mono);font-size:var(--fs-mono-xs);text-decoration:none
+}
+.tl-selection-list a:hover{border-color:var(--accent);color:var(--ink)}
+@media(max-width:640px){
+  .tl-chart-shell{grid-template-columns:6rem minmax(0,1fr)}
+  .tl-track-labels{font-size:var(--fs-mono-2xs)}
+  .tl-selection{grid-template-columns:1fr;gap:.75rem}
+  .tl-selection-list li{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -187,15 +223,22 @@
     <section id="cronologia">
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
 
-      <div class="tl-legend">
-        <span class="tl-legend-item"><span class="tl-legend-pip"></span>pipeline cvm</span>
-        <span class="tl-legend-item"><span class="tl-legend-pip"></span>skills</span>
-        <span class="tl-legend-item"><span class="tl-legend-pip"></span>avaliação</span>
+      <p class="tl-nota">A linha cresce com o histórico, sincronizado a cada 15 minutos. Os commits mais recentes ficam à direita; navegue pela barra e clique em um ponto para ler os commits abaixo.</p>
+      <div class="tl-chart-shell wide">
+        <div class="tl-track-labels" id="tl-track-labels" aria-hidden="true"></div>
+        <div class="tl-outer" tabindex="0" role="region" aria-label="Linha do tempo; navegue horizontalmente.">
+          <div id="tl-wrap" class="tl-status">buscando dados da cronologia…</div>
+        </div>
       </div>
-
-      <p class="tl-nota">O histórico é sincronizado automaticamente a cada 15 minutos. Cada ponto representa um dia de atividade; passe o cursor para ver os commits e clique para abri-los no GitHub.</p>
-      <div class="tl-outer wide">
-        <div id="tl-wrap" class="tl-status">buscando dados da cronologia…</div>
+      <div class="tl-selection" id="tl-selection" role="region" aria-label="Detalhes da seleção" aria-live="polite">
+        <div>
+          <p class="tl-selection-meta" id="tl-selection-meta">leitura dos commits</p>
+          <h2 id="tl-selection-title">Selecione um ponto da cronologia</h2>
+        </div>
+        <div>
+          <p class="tl-selection-empty" id="tl-selection-empty">Os textos dos commits e os links individuais aparecerão aqui.</p>
+          <ol class="tl-selection-list" id="tl-selection-list" hidden></ol>
+        </div>
       </div>
       <p class="tl-nota" id="tl-nota"></p>
     </section>
@@ -216,7 +259,7 @@
 <div class="tl-tip" id="tl-tip" hidden>
   <p class="tl-tip-head" id="tl-tip-head"></p>
   <ul class="tl-tip-list" id="tl-tip-list"></ul>
-  <p class="tl-tip-hint">clique para abrir no GitHub</p>
+  <p class="tl-tip-hint">clique para ver os detalhes abaixo</p>
 </div>
 
 <script src="/assets/base.js"></script>
@@ -241,9 +284,12 @@ const diffDays = (a, b) => Math.round((+b - +a) / MS);
 const midnight = d => { const r = new Date(d); r.setUTCHours(0,0,0,0); return r; };
 const isoDay   = d => d.toISOString().slice(0,10);
 
-const dateLbl = d => d.getUTCDate() === 1
-  ? `1 ${MO[d.getUTCMonth()]}`
-  : String(d.getUTCDate());
+const dateLbl = (d, includeYear = false) => {
+  const label = d.getUTCDate() === 1
+    ? `1 ${MO[d.getUTCMonth()]}`
+    : String(d.getUTCDate());
+  return includeYear ? `${label} ${d.getUTCFullYear()}` : label;
+};
 
 const fmtFull = d =>
   `${d.getUTCDate()} ${MO[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
@@ -252,6 +298,11 @@ const esc = s => String(s)
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
 const trunc = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
+const commitPrefix = /^[^:]+:\s+/;
+const friendlyMessage = message => {
+  const subject = String(message).split(/\r?\n/, 1)[0].trim();
+  return subject.replace(commitPrefix, '').trim() || subject || 'Commit sem descrição';
+};
 
 /* ═══════════════════════════════════════════════════════════
    MAPA DE COMMITS (interatividade)
@@ -278,7 +329,7 @@ function buildSVG(allCommits) {
   const spanDays = diffDays(start, end);
 
   /* marcos */
-  const mils = MILESTONES.map(m => {
+  const mils = MILESTONES.map((m, index) => {
     let date;
     if (m.sha) {
       const c = (allCommits[m.track] ?? []).find(c => c.sha.startsWith(m.sha));
@@ -286,11 +337,11 @@ function buildSVG(allCommits) {
     } else {
       date = m.date ? new Date(m.date + 'T12:00:00Z') : null;
     }
-    return { ...m, date };
+    return { ...m, index, date };
   }).filter(m => m.date);
 
   /* dimensões */
-  const LBL_W  = 112;
+  const LBL_W  = 0;
   const PAD_R  = 24;
   const AXIS_H = 28;
   const TRK_H  = 100;
@@ -301,9 +352,8 @@ function buildSVG(allCommits) {
   const FS     = 9;
   const LH     = 12;
 
-  const outer  = document.querySelector('.tl-outer');
-  const W      = Math.max(600, (outer?.offsetWidth ?? 900) - 2);
-  const chartW = W - LBL_W - PAD_R;
+  const chartW = Math.max(1000, spanDays * 12);
+  const W      = LBL_W + chartW + PAD_R;
   const H      = AXIS_H + REPOS.length * TRK_H + 16;
 
   const toX = d => LBL_W + (diffDays(start, d) / spanDays) * chartW;
@@ -330,16 +380,25 @@ function buildSVG(allCommits) {
   ].join('');
 
   /* ticks semanais (domingos) */
-  const step = spanDays <= 70 ? 7 : spanDays <= 130 ? 14 : 28;
-  let tick = new Date(start);
-  while (tick.getUTCDay() !== 0) tick = addDays(tick, 1);
+  const monthlyTicks = spanDays > 180;
+  const includeYear = spanDays > 365;
+  const step = spanDays <= 70 ? 7 : 14;
+  let tick = monthlyTicks
+    ? new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), 1))
+    : new Date(start);
+  if (monthlyTicks && tick < start) {
+    tick = new Date(Date.UTC(tick.getUTCFullYear(), tick.getUTCMonth() + 1, 1));
+  }
+  while (!monthlyTicks && tick.getUTCDay() !== 0) tick = addDays(tick, 1);
   while (tick <= end) {
     const x = toX(tick);
     s += `<line x1="${x}" y1="${AXIS_H}" x2="${x}" y2="${H-8}"`;
     s += ` stroke="${C.rule}" stroke-width=".5" stroke-dasharray="3,4"/>`;
     s += `<text x="${x}" y="${AXIS_H-7}" fill="${C.soft}" font-size="9"`;
-    s += ` text-anchor="middle">${esc(dateLbl(tick))}</text>`;
-    tick = addDays(tick, step);
+    s += ` text-anchor="middle">${esc(dateLbl(tick, includeYear))}</text>`;
+    tick = monthlyTicks
+      ? new Date(Date.UTC(tick.getUTCFullYear(), tick.getUTCMonth() + 1, 1))
+      : addDays(tick, step);
   }
 
   /* faixas */
@@ -353,9 +412,6 @@ function buildSVG(allCommits) {
     }
 
     /* rótulo */
-    s += `<text x="${LBL_W-9}" y="${bcy+4}" fill="${C.ink}"`;
-    s += ` font-size="11" font-weight="500" text-anchor="end">${esc(REPOS[i].label)}</text>`;
-
     if (!commits.length) return;
 
     /* agrupa por dia */
@@ -365,7 +421,7 @@ function buildSVG(allCommits) {
       if (!dayMap[day]) dayMap[day] = [];
       dayMap[day].push({
         sha:     c.sha.slice(0, 7),
-        message: c.commit.message.split('\n')[0],
+        message: friendlyMessage(c.commit.message),
         url:     c.html_url,
       });
     });
@@ -391,10 +447,10 @@ function buildSVG(allCommits) {
       commitMap[key] = dayCommits;
 
       /* anel branco (fundo) + ponto */
-      s += `<circle class="tl-dot" data-key="${esc(key)}" tabindex="0"`;
+      s += `<circle class="tl-dot" data-key="${esc(key)}" tabindex="0" role="button"`;
       s += ` cx="${dx}" cy="${bcy}" r="${DOT_R+1.5}" fill="${C.panel}"`;
-      s += ` aria-label="${day}: ${dayCommits.length} commit${dayCommits.length>1?'s':''}"/>`;
-      s += `<circle class="tl-dot" data-key="${esc(key)}"`;
+      s += ` aria-label="${day}: ${dayCommits.length} commit${dayCommits.length>1?'s':''}; ver detalhes"/>`;
+      s += `<circle class="tl-dot-core"`;
       s += ` cx="${dx}" cy="${bcy}" r="${DOT_R}" fill="${C.accent}" aria-hidden="true"/>`;
     });
 
@@ -404,8 +460,11 @@ function buildSVG(allCommits) {
     });
 
     /* contagem */
-    const cntX = Math.min(x2 + 8, W - PAD_R - 20);
-    s += `<text x="${cntX}" y="${bcy+3.5}" fill="${C.soft}" font-size="9">${commits.length}</text>`;
+    const countLabel = String(commits.length);
+    const countBefore = x2 + 8 + countLabel.length * 6 > W - PAD_R;
+    const countX = countBefore ? x2 - 8 : x2 + 8;
+    s += `<text x="${countX}" y="${bcy+3.5}" fill="${C.soft}" font-size="9"`;
+    s += ` text-anchor="${countBefore ? 'end' : 'start'}">${countLabel}</text>`;
   });
 
   /* marcos editoriais */
@@ -413,8 +472,6 @@ function buildSVG(allCommits) {
     const bcy   = AXIS_H + m.track * TRK_H + BAR_CY;
     const mx    = toX(m.date);
     const lines = m.label.split('\n');
-    const sha   = m.sha ?? 'null';
-    const repo  = REPOS[m.track]?.repo ?? '';
 
     const y0 = m.above ? bcy - BAR_T/2 - 3 : bcy + BAR_T/2 + 3;
     const y1 = m.above ? y0 - CALL          : y0 + CALL;
@@ -435,7 +492,7 @@ function buildSVG(allCommits) {
     });
 
     /* anel clicável no ponto do marco */
-    s += `<circle class="tl-mil" data-sha="${esc(sha)}" data-repo="${esc(repo)}" data-url="${esc(m.url ?? '')}"`;
+    s += `<circle class="tl-mil" data-milestone="${m.index}"`;
     s += ` tabindex="0" cx="${mx}" cy="${bcy}" r="${DOT_R+2}"`;
     s += ` fill="${C.panel}" stroke="${C.accent}" stroke-width="1.5"`;
     s += ` role="button" aria-label="${esc(lines.join(' '))}"/>`;
@@ -452,6 +509,57 @@ function setupInteractivity() {
   const tip     = document.getElementById('tl-tip');
   const tipHead = document.getElementById('tl-tip-head');
   const tipList = document.getElementById('tl-tip-list');
+  const detail = document.getElementById('tl-selection');
+  const detailMeta = document.getElementById('tl-selection-meta');
+  const detailTitle = document.getElementById('tl-selection-title');
+  const detailEmpty = document.getElementById('tl-selection-empty');
+  const detailList = document.getElementById('tl-selection-list');
+
+  function showSelection(meta, title, commits, fallbackLink) {
+    detailMeta.textContent = meta;
+    detailTitle.textContent = title;
+    detailList.replaceChildren();
+
+    if (commits.length) {
+      commits.forEach(commit => {
+        const item = document.createElement('li');
+        const message = document.createElement('p');
+        const link = document.createElement('a');
+        message.textContent = friendlyMessage(commit.message);
+        link.href = commit.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Ver commit no GitHub \u2192';
+        item.append(message, link);
+        detailList.append(item);
+      });
+      detailList.hidden = false;
+      detailEmpty.hidden = true;
+    } else if (fallbackLink) {
+      const item = document.createElement('li');
+      const message = document.createElement('p');
+      const link = document.createElement('a');
+      message.textContent = 'Marco editorial do projeto.';
+      link.href = fallbackLink.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = fallbackLink.label;
+      item.append(message, link);
+      detailList.append(item);
+      detailList.hidden = false;
+      detailEmpty.hidden = true;
+    } else {
+      detailList.hidden = true;
+      detailEmpty.hidden = false;
+    }
+
+    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function clearSelection() {
+    document.querySelectorAll('.tl-dot.is-selected, .tl-mil.is-selected')
+      .forEach(el => el.classList.remove('is-selected'));
+  }
 
   /* segue o cursor */
   document.addEventListener('mousemove', e => {
@@ -471,8 +579,7 @@ function setupInteractivity() {
       `${day} · ${repoLabel} · ${commits.length} commit${commits.length > 1 ? 's' : ''}`;
     tipList.innerHTML = commits.slice(0, 6).map(c =>
       `<li title="${esc(c.message)}">` +
-      `<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">` +
-      `${esc(trunc(c.message, 52))}</a></li>`
+      `${esc(trunc(c.message, 52))}</li>`
     ).join('');
     tip.hidden = false;
   }
@@ -484,37 +591,61 @@ function setupInteractivity() {
     el.addEventListener('mouseenter', () => showTip(el.dataset.key));
     el.addEventListener('mouseleave', hideTip);
 
-    el.addEventListener('click', () => {
+    const selectDay = () => {
       const commits = commitMap[el.dataset.key];
       if (!commits?.length) return;
       const [track, day] = el.dataset.key.split('|');
-      const nextDay = isoDay(addDays(new Date(day + 'T00:00:00Z'), 1));
-      const url = commits.length === 1
-        ? commits[0].url
-        : `https://github.com/${REPOS[+track].repo}/commits?since=${day}T00:00:00Z&until=${nextDay}T00:00:00Z`;
-      window.open(url, '_blank', 'noopener noreferrer');
-    });
+      clearSelection();
+      el.classList.add('is-selected');
+      showSelection(
+        `${day} · ${REPOS[+track].label}`,
+        `${commits.length} commit${commits.length === 1 ? '' : 's'} nesse dia`,
+        commits,
+      );
+    };
+    el.addEventListener('click', selectDay);
 
     /* teclado */
     el.addEventListener('keydown', e => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        el.dispatchEvent(new MouseEvent('click'));
+        selectDay();
       }
     });
   });
 
-  /* marcos */
   document.querySelectorAll('.tl-mil').forEach(el => {
-    const sha  = el.dataset.sha;
-    const repo = el.dataset.repo;
-    const url  = el.dataset.url || (sha && sha !== 'null'
-      ? `https://github.com/${repo}/commit/${sha}`
-      : `https://github.com/${repo}/commits`);
-
-    el.addEventListener('click', () => window.open(url, '_blank', 'noopener noreferrer'));
+    const showMilestone = () => {
+      const milestone = MILESTONES[Number(el.dataset.milestone)];
+      const repository = REPOS[milestone.track];
+      const day = milestone.date;
+      const dayCommits = commitMap[`${milestone.track}|${day}`] ?? [];
+      const milestoneCommit = milestone.sha
+        ? repository.commits
+          .filter(commit => commit.sha.startsWith(milestone.sha))
+          .map(commit => ({ message: commit.message, url: commit.url }))
+        : [];
+      const commits = dayCommits.length ? dayCommits : milestoneCommit;
+      clearSelection();
+      el.classList.add('is-selected');
+      showSelection(
+        `${day} · ${repository.label} · marco`,
+        milestone.label.replace(/\n/g, ' '),
+        commits,
+        commits.length ? null : {
+          url: milestone.url,
+          label: milestone.sha
+            ? 'Ver commit no GitHub \u2192'
+            : 'Ver commits desse dia no GitHub \u2192',
+        },
+      );
+    };
+    el.addEventListener('click', showMilestone);
     el.addEventListener('keydown', e => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); window.open(url, '_blank', 'noopener noreferrer'); }
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        showMilestone();
+      }
     });
   });
 }
@@ -531,6 +662,12 @@ async function main() {
     if (!response.ok) throw new Error(`dados da cronologia: HTTP ${response.status}`);
     const data = await response.json();
     REPOS = data.repositories;
+    const trackLabels = document.getElementById('tl-track-labels');
+    trackLabels.replaceChildren(...REPOS.map(repo => {
+      const label = document.createElement('span');
+      label.textContent = repo.label;
+      return label;
+    }));
     MILESTONES = data.milestones.map(milestone => ({
       ...milestone,
       track: REPOS.findIndex(repo => repo.repo === milestone.repo),
@@ -552,6 +689,8 @@ async function main() {
       wrap.className = '';
       wrap.innerHTML = svg;
       setupInteractivity();
+      const outer = document.querySelector('.tl-outer');
+      requestAnimationFrame(() => { outer.scrollLeft = outer.scrollWidth; });
       const total = REPOS.reduce((sum, repo) => sum + repo.commits.length, 0);
       nota.textContent = `${total} commits · último commit em ${fmtFull(new Date(data.updated_at))}`;
     } else {

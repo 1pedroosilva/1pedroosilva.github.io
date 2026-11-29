@@ -56,6 +56,31 @@ class BuildSvgTests(unittest.TestCase):
         self.assertNotEqual(light, dark)
         self.assertIn("#151B19", dark)
 
+    def test_panorama_keeps_all_history_and_expands_horizontally(self):
+        data = {
+            "window_days": 120,
+            "repositories": [
+                {
+                    "repo": "owner/cvm",
+                    "label": "pipeline cvm",
+                    "commits": [
+                        {"date": "2024-01-01T10:00:00Z", "sha": "old"},
+                        {"date": "2026-11-29T10:00:00Z", "sha": "new"},
+                    ],
+                }
+            ],
+            "milestones": [],
+        }
+
+        panorama = gerar_cronologia.build_panorama_svg(data, dark=False)
+        root = ET.fromstring(panorama)
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+
+        self.assertGreater(int(root.attrib["width"]), 9000)
+        self.assertEqual(len(root.findall(".//svg:circle[@class='a']", ns)), 2)
+        self.assertIn("em todo o histórico disponível", panorama)
+        self.assertIn(">1 jan 2024</text>", panorama)
+
     @patch("gerar_cronologia.api_get")
     def test_fetch_commits_sorts_by_instant_across_timezones(self, api_get):
         api_get.return_value = [

@@ -172,20 +172,29 @@ Briefing completo: https://1pedroosilva.github.io/llms.txt
         </a>
       </nav>
 
-      <a class="timeline-preview reveal" href="/timeline/">
+      <div class="timeline-preview reveal">
         <span class="timeline-preview-head">
-          <span class="et">atividade e marcos · três projetos</span>
-          <span class="timeline-preview-link">abrir cronologia completa &#8594;</span>
+          <span class="et">três projetos, uma trajetória</span>
+          <a class="timeline-preview-link" href="/timeline/">explorar a cronologia &#8594;</a>
         </span>
-        <img
-          src="/assets/linha-do-tempo-light.svg"
-          data-tema-claro="/assets/linha-do-tempo-light.svg"
-          data-tema-escuro="/assets/linha-do-tempo-dark.svg"
-          alt="Linha do tempo com a atividade recente e os principais marcos do pipeline da CVM, das skills e da avaliação."
-          width="1100"
-          height="370"
-          loading="lazy">
-      </a>
+        <p class="timeline-preview-copy">Do pipeline da CVM às skills e à avaliação: veja como os projetos se conectam e evoluem ao longo do tempo.</p>
+        <div class="timeline-panorama-shell">
+          <div class="timeline-track-labels" aria-hidden="true">
+            <span>pipeline cvm</span>
+            <span>skills</span>
+            <span>avaliação</span>
+          </div>
+          <div class="timeline-panorama" data-scroll-to-end tabindex="0" role="region" aria-label="Linha do tempo panorâmica; os projetos mais recentes ficam à direita.">
+            <img
+              src="/assets/linha-do-tempo-panorama-light.svg"
+              data-tema-claro="/assets/linha-do-tempo-panorama-light.svg"
+              data-tema-escuro="/assets/linha-do-tempo-panorama-dark.svg"
+              alt="Linha do tempo completa dos commits e marcos dos três projetos. Navegue horizontalmente; os commits mais recentes ficam à direita."
+              loading="lazy">
+          </div>
+        </div>
+        <p class="timeline-scroll-hint">&#8592; mais antigo &nbsp;·&nbsp; arraste para navegar &nbsp;·&nbsp; mais recente &#8594;</p>
+      </div>
     </section>
 
     <section id="skills">

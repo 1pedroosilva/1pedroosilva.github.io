@@ -23,6 +23,13 @@
   if(btema) btema.addEventListener('click', () =>
     pintaTema(document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro'));
 
+  document.querySelectorAll('[data-scroll-to-end]').forEach(panorama => {
+    const imagem = panorama.querySelector('img');
+    const alinhaFim = () => { panorama.scrollLeft = panorama.scrollWidth; };
+    if(imagem && !imagem.complete) imagem.addEventListener('load', alinhaFim, {once:true});
+    else requestAnimationFrame(alinhaFim);
+  });
+
   /* botão de topo: .topo#topo, aparece depois de 700px de rolagem */
   const btopo = document.getElementById('topo');
   if(btopo) btopo.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));

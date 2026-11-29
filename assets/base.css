@@ -461,17 +461,44 @@ main[data-perfil="relatorio"]{--col:var(--col-wide)}
   border:var(--line);background:var(--panel);text-decoration:none;
   transition:border-color var(--step),background var(--step);
 }
-.timeline-preview:hover{border-color:var(--ink-soft);background:var(--panel-deep)}
 .timeline-preview-head{
   display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
   margin-bottom:.8rem;font-family:var(--mono);font-size:var(--fs-mono-xs);
 }
 .timeline-preview-head .et{color:var(--ink-soft);letter-spacing:.05em}
 .timeline-preview-link{color:var(--accent);white-space:nowrap}
-.timeline-preview img{display:block;width:100%;height:auto}
+.timeline-preview-link:hover{color:var(--ink)}
+.timeline-preview-copy{margin:.5rem 0 .8rem;color:var(--ink-soft);font-size:var(--fs-sm)}
+.timeline-panorama-shell{
+  display:grid;grid-template-columns:148px minmax(0,1fr);
+  overflow:hidden;border:var(--line);background:var(--paper)
+}
+.timeline-track-labels{
+  display:grid;grid-template-rows:42px repeat(3,102px) 22px;
+  border-right:var(--line);font-family:var(--mono);
+  font-size:var(--fs-mono-xs);color:var(--ink-soft)
+}
+.timeline-track-labels span{align-self:center;text-align:right;padding-right:.65rem}
+.timeline-panorama{
+  overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;
+  scrollbar-color:var(--ink-soft) var(--panel-deep);min-width:0;
+  background:var(--paper);-webkit-overflow-scrolling:touch;
+}
+.timeline-panorama:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.timeline-panorama img{display:block;width:auto;max-width:none;height:auto}
+.timeline-panorama::-webkit-scrollbar{height:8px}
+.timeline-panorama::-webkit-scrollbar-track{background:var(--panel-deep)}
+.timeline-panorama::-webkit-scrollbar-thumb{background:var(--ink-soft);border-radius:var(--radius)}
+.timeline-scroll-hint{
+  margin:.45rem 0 0;text-align:right;font-family:var(--mono);
+  font-size:var(--fs-mono-2xs);color:var(--ink-soft)
+}
 @media (max-width:520px){
   .timeline-preview{padding:.75rem}
   .timeline-preview-head{align-items:flex-start;flex-direction:column;gap:.3rem}
+  .timeline-scroll-hint{text-align:left}
+  .timeline-panorama-shell{grid-template-columns:6.5rem minmax(0,1fr)}
+  .timeline-track-labels{font-size:var(--fs-mono-2xs)}
 }
 
 /* barra de atalhos: navegação horizontal, some no desktop; vira abas no mobile via JS */
