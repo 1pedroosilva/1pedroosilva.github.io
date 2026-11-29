@@ -109,45 +109,6 @@
   outline-offset: 2px;
 }
 
-/* tooltip */
-.tl-tip {
-  position: fixed;
-  z-index: 200;
-  pointer-events: none;
-  background: var(--panel);
-  border: 1px solid var(--rule);
-  border-radius: 2px;
-  padding: .55rem .75rem;
-  max-width: 300px;
-  font-family: 'JetBrains Mono', monospace;
-  box-shadow: 0 4px 16px rgba(0,0,0,.12);
-}
-.tl-tip-head {
-  font-size: var(--fs-mono-xs);
-  color: var(--accent);
-  font-weight: 500;
-  margin-bottom: .35rem;
-}
-.tl-tip-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.tl-tip-list li {
-  font-size: var(--fs-mono-xs);
-  color: var(--ink-soft);
-  margin-top: .2rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 280px;
-}
-.tl-tip-hint {
-  margin-top: .35rem;
-  font-size: var(--fs-mono-2xs);
-  color: var(--rule);
-}
-
 .tl-selection{
   display:grid;grid-template-columns:minmax(10rem,.35fr) minmax(0,1fr);
   gap:1.2rem;margin-top:var(--space-block);padding:1rem 0;
@@ -223,7 +184,7 @@
     <section id="cronologia">
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
 
-      <p class="tl-nota">A linha cresce com o histórico, sincronizado a cada 15 minutos. Os commits mais recentes ficam à direita; navegue pela barra e clique em um ponto para ler os commits abaixo.</p>
+      <p class="tl-nota">Arraste a linha do tempo e selecione um ponto para ler os commits abaixo.</p>
       <div class="tl-chart-shell wide">
         <div class="tl-track-labels" id="tl-track-labels" aria-hidden="true"></div>
         <div class="tl-outer" tabindex="0" role="region" aria-label="Linha do tempo; navegue horizontalmente.">
@@ -253,13 +214,6 @@
     </footer>
 
   </main>
-</div>
-
-<!-- tooltip (desktop) -->
-<div class="tl-tip" id="tl-tip" hidden>
-  <p class="tl-tip-head" id="tl-tip-head"></p>
-  <ul class="tl-tip-list" id="tl-tip-list"></ul>
-  <p class="tl-tip-hint">clique para ver os detalhes abaixo</p>
 </div>
 
 <script src="/assets/base.js"></script>
@@ -297,7 +251,6 @@ const fmtFull = d =>
 const esc = s => String(s)
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
-const trunc = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 const commitPrefix = /^[^:]+:\s+/;
 const friendlyMessage = message => {
   const subject = String(message).split(/\r?\n/, 1)[0].trim();
@@ -504,9 +457,6 @@ function buildSVG(allCommits) {
    INTERATIVIDADE
    ═══════════════════════════════════════════════════════════ */
 function setupInteractivity() {
-  const tip     = document.getElementById('tl-tip');
-  const tipHead = document.getElementById('tl-tip-head');
-  const tipList = document.getElementById('tl-tip-list');
   const detailMeta = document.getElementById('tl-selection-meta');
   const detailTitle = document.getElementById('tl-selection-title');
   const detailEmpty = document.getElementById('tl-selection-empty');
@@ -557,36 +507,8 @@ function setupInteractivity() {
       .forEach(el => el.classList.remove('is-selected'));
   }
 
-  /* segue o cursor */
-  document.addEventListener('mousemove', e => {
-    if (tip.hidden) return;
-    const x = Math.min(e.clientX + 16, window.innerWidth - 316);
-    const y = Math.max(4, e.clientY - 8);
-    tip.style.left = x + 'px';
-    tip.style.top  = y + 'px';
-  });
-
-  function showTip(key) {
-    const commits = commitMap[key];
-    if (!commits?.length) return;
-    const [ti, day] = key.split('|');
-    const repoLabel = REPOS[+ti]?.label ?? '';
-    tipHead.textContent =
-      `${day} · ${repoLabel} · ${commits.length} commit${commits.length > 1 ? 's' : ''}`;
-    tipList.innerHTML = commits.slice(0, 6).map(c =>
-      `<li title="${esc(c.message)}">` +
-      `${esc(trunc(c.message, 52))}</li>`
-    ).join('');
-    tip.hidden = false;
-  }
-
-  function hideTip() { tip.hidden = true; }
-
   /* pontos de atividade */
   document.querySelectorAll('.tl-dot').forEach(el => {
-    el.addEventListener('mouseenter', () => showTip(el.dataset.key));
-    el.addEventListener('mouseleave', hideTip);
-
     const selectDay = () => {
       const commits = commitMap[el.dataset.key];
       if (!commits?.length) return;
