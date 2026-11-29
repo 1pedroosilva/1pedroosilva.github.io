@@ -507,7 +507,6 @@ function setupInteractivity() {
   const tip     = document.getElementById('tl-tip');
   const tipHead = document.getElementById('tl-tip-head');
   const tipList = document.getElementById('tl-tip-list');
-  const detail = document.getElementById('tl-selection');
   const detailMeta = document.getElementById('tl-selection-meta');
   const detailTitle = document.getElementById('tl-selection-title');
   const detailEmpty = document.getElementById('tl-selection-empty');
@@ -551,7 +550,6 @@ function setupInteractivity() {
       detailEmpty.hidden = false;
     }
 
-    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
   function clearSelection() {
