@@ -90,6 +90,7 @@
   color: var(--ink-soft);
   font-family: 'JetBrains Mono', monospace;
 }
+#tl-instruction { scroll-margin-top: 4rem; }
 
 /* dots e marcos: interativos */
 .tl-dot, .tl-mil {
@@ -184,7 +185,7 @@
     <section id="cronologia">
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
 
-      <p class="tl-nota">Arraste a linha do tempo e selecione um ponto para ler os commits abaixo.</p>
+      <p class="tl-nota" id="tl-instruction">Arraste a linha do tempo e selecione um ponto para ler os commits abaixo.</p>
       <div class="tl-chart-shell wide">
         <div class="tl-track-labels" id="tl-track-labels" aria-hidden="true"></div>
         <div class="tl-outer" tabindex="0" role="region" aria-label="Linha do tempo; navegue horizontalmente.">
@@ -457,6 +458,7 @@ function buildSVG(allCommits) {
    INTERATIVIDADE
    ═══════════════════════════════════════════════════════════ */
 function setupInteractivity() {
+  const instruction = document.getElementById('tl-instruction');
   const detailMeta = document.getElementById('tl-selection-meta');
   const detailTitle = document.getElementById('tl-selection-title');
   const detailEmpty = document.getElementById('tl-selection-empty');
@@ -500,6 +502,7 @@ function setupInteractivity() {
       detailEmpty.hidden = false;
     }
 
+    instruction.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function clearSelection() {
