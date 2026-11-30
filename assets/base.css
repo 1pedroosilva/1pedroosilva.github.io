@@ -174,9 +174,14 @@ section:first-of-type{border-top:0}
   transition:opacity var(--step),transform var(--step),color var(--step),border-color var(--step);
 }
 .tema:hover,.topo:hover{color:var(--ink);border-color:var(--ink-soft)}
-.tema{top:.5rem;z-index:60;padding:.34rem .6rem}
-@media (max-width:999px){.sitenav ul{gap:1rem;padding-right:4.5rem}}
-@media (max-width:520px){.sitenav ul{gap:.7rem}}
+.tema{top:.5rem;z-index:60;padding:.38rem .5rem;display:inline-flex;align-items:center;justify-content:center}
+@media (max-width:999px){
+  .sitenav{display:flex;align-items:center}
+  .sitenav ul{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;gap:.8rem}
+  .sitenav ul::-webkit-scrollbar{display:none}
+  .tema{position:static;flex-shrink:0;top:auto;right:auto;margin-right:var(--gutter)}
+}
+@media (min-width:1000px){.tema{position:fixed;top:.5rem;right:clamp(.8rem,3vw,1.6rem)}}
 .topo{
   bottom:1.1rem;z-index:55;display:flex;align-items:center;gap:.4rem;padding:.45rem .7rem;
   opacity:0;pointer-events:none;transform:translateY(6px);
