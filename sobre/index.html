@@ -153,8 +153,7 @@
       <details class="first">
         <summary><h4>Onde aparece</h4></summary>
         <p>
-          No projeto da CVM, organizei o processamento em
-          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">camadas Bronze, Silver e Gold</a>,
+          No projeto da CVM, organizei o processamento em camadas Bronze, Silver e Gold,
           separando a ingestão dos dados originais, seu tratamento e a preparação das informações para análise.
           Utilizo Databricks Jobs para organizar e automatizar a execução dos notebooks e etapas do pipeline.
         </p>
@@ -162,7 +161,7 @@
           Essa estrutura permite acompanhar o processamento como um fluxo integrado e evoluir suas etapas
           conforme surgem novas necessidades.
         </p>
-        <p class="onde-nota"><strong>No projeto:</strong> arquitetura medalhão, notebooks PySpark, Databricks Jobs e disponibilização dos dados para análise.</p>
+        <p><strong>No projeto:</strong> <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">notebooks e estrutura do pipeline CVM</a>.</p>
       </details>
     </section>
 
@@ -181,10 +180,13 @@
         <p>
           No projeto da CVM, a camada Bronze preserva o histórico dos arquivos recebidos, enquanto a Silver
           permite atualizar os dados por período de forma controlada. Também implementei verificações para
-          identificar condições inadequadas de processamento e proteger os dados existentes, registradas nos
-          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>.
+          identificar condições inadequadas de processamento e proteger os dados existentes.
         </p>
-        <p class="onde-nota"><strong>No projeto:</strong> estratégias de persistência, processamento por período, validações, guardrails e testes automatizados.</p>
+        <p><strong>No projeto:</strong>
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">notebooks Bronze e Silver</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/tree/main/tests" target="_blank" rel="noopener noreferrer">testes automatizados</a>.
+        </p>
       </details>
     </section>
 
@@ -203,11 +205,12 @@
         <p>
           Um exemplo está na landing zone do projeto CVM. Como os arquivos de origem são públicos e imutáveis,
           optei por compartilhar essa estrutura entre os ambientes, evitando cópias e downloads desnecessários.
-          Registrei a justificativa e as condições dessa decisão na
-          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">documentação de arquitetura</a>
-          e no <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">registro de evolução do projeto</a>.
+          Registrei a justificativa e as condições dessa decisão na documentação do projeto.
         </p>
-        <p class="onde-nota"><strong>No projeto:</strong> decisões arquiteturais, organização dos ambientes e justificativas técnicas versionadas.</p>
+        <p><strong>No projeto:</strong>
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">documentação de arquitetura</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">registro de decisões</a>.
+        </p>
       </details>
     </section>
 
@@ -225,13 +228,21 @@
         <summary><h4>Onde aparece</h4></summary>
         <p>
           No projeto de skills para Databricks Genie Code, organizei instruções especializadas, documentação e testes.
-          Desenvolvi também um <a href="/avaliacao/">experimento para avaliar seu comportamento em tarefas reais</a>,
-          comparando resultados com e sem as skills. O
-          <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/protocolo_teste_empirico.md" target="_blank" rel="noopener noreferrer">protocolo de testes</a>
-          e as <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/lessons_learned.md" target="_blank" rel="noopener noreferrer">lições aprendidas</a>
-          registrados permitem acompanhar os resultados, identificar limitações e orientar sua evolução.
+          Desenvolvi também um experimento para avaliar seu comportamento em tarefas reais,
+          comparando resultados com e sem as skills. Os registros permitem acompanhar os resultados,
+          identificar limitações e orientar sua evolução.
         </p>
-        <p class="onde-nota"><strong>Nos projetos:</strong> documentação técnica, histórico de decisões, skills versionadas, testes automatizados e <a href="https://github.com/1pedroosilva/genie-skills-eval" target="_blank" rel="noopener noreferrer">avaliação comparativa</a>.</p>
+        <p><strong>Nos projetos:</strong>
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/README.md" target="_blank" rel="noopener noreferrer">instruções de execução</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">arquitetura</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/.github/workflows/ci.yml" target="_blank" rel="noopener noreferrer">CI</a>,
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/tree/main/tests" target="_blank" rel="noopener noreferrer">testes unitários</a>,
+          <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/protocolo_teste_empirico.md" target="_blank" rel="noopener noreferrer">protocolo de testes</a>,
+          <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/lessons_learned.md" target="_blank" rel="noopener noreferrer">lições aprendidas</a>,
+          <a href="/avaliacao/">avaliação comparativa</a>,
+          <a href="https://github.com/1pedroosilva/genie-skills-eval" target="_blank" rel="noopener noreferrer">sessões registradas</a>.
+        </p>
       </details>
     </section>
 
