@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:50:45Z",
+  "updated_at": "2026-11-30T02:04:27Z",
   "window_days": 120,
   "repositories": [
     {
@@ -839,6 +839,42 @@
           "date": "2026-11-29T22:50:45Z",
           "message": "fix(exploracao): Adiciona execution_count e outputs às células convertidas",
           "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/e3e7d51d744b56ef71ad7a055e931c9069b1ebbc"
+        },
+        {
+          "sha": "f171b63e03c6b35346b806fdf0f45730a9f7fa0d",
+          "date": "2026-11-30T01:56:15Z",
+          "message": "feat(bronze): Adiciona ingestão da DRA",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f171b63e03c6b35346b806fdf0f45730a9f7fa0d"
+        },
+        {
+          "sha": "2f8d3038b4fc1dfaffe0c157858a92b332e5220a",
+          "date": "2026-11-30T01:56:34Z",
+          "message": "feat(silver): Adiciona silver 206 da DRA com desempate de versão em cascata",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/2f8d3038b4fc1dfaffe0c157858a92b332e5220a"
+        },
+        {
+          "sha": "6637ae42939a0b62dbfcd26503611cc4c791ec65",
+          "date": "2026-11-30T02:02:26Z",
+          "message": "feat(testes): Adiciona validação E2E da DRA e trilho DRA nos jobs",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/6637ae42939a0b62dbfcd26503611cc4c791ec65"
+        },
+        {
+          "sha": "85c8dd38b8ff84ab38ec3be05105fc2b4ca85379",
+          "date": "2026-11-30T02:03:33Z",
+          "message": "fix(testes): Corrige célula de documentação do test_integracao_dva",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/85c8dd38b8ff84ab38ec3be05105fc2b4ca85379"
+        },
+        {
+          "sha": "1b92b38530e2c8c0147426417d012877b331c72b",
+          "date": "2026-11-30T02:03:48Z",
+          "message": "feat(apoio): Adiciona comentários UC das tabelas DVA e DRA",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/1b92b38530e2c8c0147426417d012877b331c72b"
+        },
+        {
+          "sha": "6da6248ec7210b15d0e7d6f0ad92f08f066d2a80",
+          "date": "2026-11-30T02:04:27Z",
+          "message": "docs: Atualiza documentação da frente DRA",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/6da6248ec7210b15d0e7d6f0ad92f08f066d2a80"
         }
       ]
     },
