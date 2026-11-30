@@ -62,6 +62,15 @@
   .perfil-abertura{grid-template-columns:minmax(0,1fr) 5rem;gap:1rem}
 }
 .onde-nota{margin:.8rem 0 0;font-size:.88rem;color:var(--ink-soft)}
+@media (min-width:1000px){
+  .shell{grid-template-columns:var(--rail-w) minmax(0,1fr) clamp(5rem,14vw,8.5rem)}
+  .perfil-abertura{grid-template-columns:minmax(0,1fr)}
+  .foto-col{align-self:start;position:sticky;top:4rem}
+  .foto-mobile{display:none}
+}
+@media (max-width:999px){
+  .foto-col{display:none}
+}
 </style>
 </head>
 
@@ -120,7 +129,7 @@
             trabalhar com ela no futuro.
           </p>
         </div>
-        <img class="perfil-foto" src="https://github.com/1pedroosilva.png?size=320"
+        <img class="perfil-foto foto-mobile" src="https://github.com/1pedroosilva.png?size=320"
              width="160" height="160" alt="Foto de perfil de Pedro Oliveira no GitHub">
       </div>
     </section>
@@ -230,6 +239,10 @@
       <p class="nota">São Paulo, Brasil.</p>
     </footer>
   </main>
+  <aside class="foto-col">
+    <img class="perfil-foto" src="https://github.com/1pedroosilva.png?size=320"
+         width="160" height="160" alt="Foto de perfil de Pedro Oliveira no GitHub">
+  </aside>
 </div>
 
 <script src="/assets/base.js"></script>
