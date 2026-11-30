@@ -175,7 +175,8 @@ section:first-of-type{border-top:0}
 }
 .tema:hover,.topo:hover{color:var(--ink);border-color:var(--ink-soft)}
 .tema{top:.5rem;z-index:60;padding:.34rem .6rem}
-@media (max-width:999px){.tema{border-color:transparent;background:transparent;backdrop-filter:none}}
+@media (max-width:999px){.sitenav ul{gap:1rem;padding-right:4.5rem}}
+@media (max-width:520px){.sitenav ul{gap:.7rem}}
 .topo{
   bottom:1.1rem;z-index:55;display:flex;align-items:center;gap:.4rem;padding:.45rem .7rem;
   opacity:0;pointer-events:none;transform:translateY(6px);
