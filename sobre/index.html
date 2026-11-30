@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como penso e construo · Pedro Oliveira</title>
+<title>Como penso e como construo · Pedro Oliveira</title>
 
 <meta name="robots" content="index, follow">
 <meta name="author" content="Pedro Oliveira">
-<meta name="description" content="Como construo sistemas de dados de ponta a ponta, com automação, confiabilidade, documentação e evolução.">
+<meta name="description" content="Como organizo fluxos de dados de ponta a ponta, com automação, qualidade, decisões arquiteturais e documentação.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://1pedroosilva.github.io/sobre/">
-<meta property="og:title" content="Como penso e construo · Pedro Oliveira">
-<meta property="og:description" content="Como construo sistemas de dados de ponta a ponta, com automação, confiabilidade, documentação e evolução.">
+<meta property="og:title" content="Como penso e como construo · Pedro Oliveira">
+<meta property="og:description" content="Como organizo fluxos de dados de ponta a ponta, com automação, qualidade, decisões arquiteturais e documentação.">
 <meta property="og:image" content="https://1pedroosilva.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -61,6 +61,7 @@
 @media (max-width:520px){
   .perfil-abertura{grid-template-columns:minmax(0,1fr) 5rem;gap:1rem}
 }
+.onde-nota{margin:.8rem 0 0;font-size:.88rem;color:var(--ink-soft)}
 </style>
 </head>
 
@@ -86,11 +87,10 @@
 <div class="shell">
   <nav class="index" aria-label="Seções da página">
     <ol>
-      <li><a href="#investigacao"><span class="num">··</span> investigar</a></li>
-      <li><a href="#processamento"><span class="num">··</span> estruturar o processamento</a></li>
-      <li><a href="#arquitetura"><span class="num">··</span> tomar decisões</a></li>
-      <li><a href="#evolucao"><span class="num">··</span> preparar a evolução</a></li>
-      <li><a href="#resultados"><span class="num">··</span> avaliar resultados</a></li>
+      <li><a href="#fluxo"><span class="num">··</span> fluxo de dados</a></li>
+      <li><a href="#qualidade"><span class="num">··</span> qualidade</a></li>
+      <li><a href="#decisoes"><span class="num">··</span> decisões técnicas</a></li>
+      <li><a href="#documentacao"><span class="num">··</span> documentação</a></li>
     </ol>
   </nav>
 
@@ -104,30 +104,20 @@
 
       <div class="perfil-abertura reveal">
         <div>
-          <p class="marker">meus critérios de projeto</p>
-          <h1>Como penso e construo</h1>
-          <p class="intro"><em>Decisões técnicas, critérios de projeto e aprendizados que registro nos projetos.</em></p>
+          <p class="marker">como trabalho</p>
+          <h1>Como penso e como construo</h1>
+          <p class="intro"><em>Um pouco sobre minha maneira de trabalhar com dados, as decisões que tomo e o que procuro construir.</em></p>
           <p class="lede">
-            Antes de escolher uma solução, quero entender o problema: de onde vêm os dados,
-            o que pode comprometer sua integridade, quais decisões condicionam o processamento
-            e como o sistema poderá ser mantido e ampliado.
-            Meu interesse está em construir sistemas de dados de ponta a ponta: da obtenção nas
-            fontes à disponibilização para consumo, passando por ingestão, processamento,
-            tratamento e validação.
+            Gosto de pensar em dados como um sistema que precisa funcionar de ponta a ponta: os dados
+            chegam de diferentes fontes, são ingeridos, processados, tratados, validados e disponibilizados
+            para consumo. Procuro organizar esse fluxo para que as etapas funcionem de forma automatizada,
+            integrada, confiável e escalável, acompanhando o crescimento e as novas necessidades.
           </p>
           <p>
-            Essas perguntas orientam a implementação. Separo responsabilidades, defino critérios
-            de validação, registro limitações e testo o comportamento das soluções. Um resultado
-            esperado, por si só, não encerra o trabalho: quero entender por que funciona e o que
-            acontece quando as condições mudam.
-            Penso nessas etapas como partes coordenadas de um sistema que deve executar de forma
-            automatizada e recorrente, com o mínimo de intervenção manual. Quero que sua estrutura
-            possa crescer, ser mantida e evoluir sem perder confiabilidade.
-            Também valorizo a documentação: registro decisões, justificativas, premissas e limitações
-            durante o desenvolvimento e procuro manter esses registros coerentes com o código.
-          </p>
-          <p>
-            Em cada projeto, procuro tomar decisões que possam ser explicadas, verificadas e revistas.
+            Também gosto de entender e registrar o que acontece em cada etapa. Documentar decisões,
+            premissas, regras, limitações e resultados faz parte da minha forma de trabalhar. Quero que
+            uma solução possa ser compreendida, reproduzida, mantida e aprimorada por quem precisar
+            trabalhar com ela no futuro.
           </p>
         </div>
         <img class="perfil-foto" src="https://github.com/1pedroosilva.png?size=320"
@@ -135,128 +125,100 @@
       </div>
     </section>
 
-    <section id="investigacao">
-      <p class="marker"><b>01</b> &nbsp;ao investigar</p>
+    <section id="fluxo">
+      <p class="marker"><b>01</b> &nbsp;fluxo de dados</p>
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
-      <h2>Testo as hipóteses antes de transformá-las em regras</h2>
+      <h2>Como organizo o fluxo de dados</h2>
+      <p class="intro"><em>Do dado de origem ao consumo</em></p>
       <p class="lede">
-        Quando algo foge do esperado, procuro entender o que o provoca. Uma explicação plausível
-        pode orientar a investigação, mas só a transformo em requisito quando há evidência para sustentá-la.
+        Ao desenvolver um pipeline, penso no percurso completo dos dados. Cada etapa precisa ter uma
+        responsabilidade clara e entregar condições adequadas para a etapa seguinte. Também considero
+        como essas etapas serão executadas e acompanhadas, buscando automatizar o processamento e
+        reduzir a necessidade de intervenções manuais.
       </p>
-      <p>
-        Ao desenvolver as skills para o Databricks Genie Code, investiguei requisitos que pareciam
-        necessários para acionar corretamente as instruções. Formulei três hipóteses e testei cada
-        uma isoladamente. Os resultados refutaram as três explicações iniciais. Registrei os
-        experimentos, preservei as evidências e corrigi a documentação para separar requisitos
-        técnicos de boas práticas.
-      </p>
-      <p>
-        <strong>Evidências:</strong>
-        <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/protocolo_teste_empirico.md" target="_blank" rel="noopener noreferrer">protocolo de testes empíricos</a>
-        e <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/lessons_learned.md" target="_blank" rel="noopener noreferrer">lições aprendidas</a>
-        no repositório <a href="https://github.com/1pedroosilva/databricks-genie-skills" target="_blank" rel="noopener noreferrer">databricks-genie-skills</a>.
-      </p>
+      <details class="first">
+        <summary><h4>Onde aparece</h4></summary>
+        <p>
+          No projeto da CVM, organizei o processamento em
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">camadas Bronze, Silver e Gold</a>,
+          separando a ingestão dos dados originais, seu tratamento e a preparação das informações para análise.
+          Utilizo Databricks Jobs para organizar e automatizar a execução dos notebooks e etapas do pipeline.
+        </p>
+        <p>
+          Essa estrutura permite acompanhar o processamento como um fluxo integrado e evoluir suas etapas
+          conforme surgem novas necessidades.
+        </p>
+        <p class="onde-nota"><strong>No projeto:</strong> arquitetura medalhão, notebooks PySpark, Databricks Jobs e disponibilização dos dados para análise.</p>
+      </details>
     </section>
 
-    <section id="processamento">
-      <p class="marker"><b>02</b> &nbsp;ao estruturar o processamento</p>
+    <section id="qualidade">
+      <p class="marker"><b>02</b> &nbsp;qualidade dos dados</p>
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
-      <h2>Preservo o histórico e controlo o que pode ser substituído</h2>
+      <h2>Como cuido da qualidade dos dados</h2>
+      <p class="intro"><em>Integridade, validação e consistência</em></p>
       <p class="lede">
-        A forma como os dados são gravados determina o que poderá ser recuperado, reprocessado
-        e auditado. Por isso, trato a persistência como parte da arquitetura, não como detalhe
-        de implementação.
+        A qualidade dos dados depende dos cuidados ao longo de todo o processamento. Por isso, considero
+        importante preservar os dados de origem, estabelecer critérios de validação e controlar como cada
+        etapa grava e atualiza as informações.
       </p>
-      <p>
-        No pipeline da CVM, mantenho uma camada Bronze append-only, que preserva o histórico
-        dos dados recebidos. Na Silver, substituo os dados de um período de forma atômica para
-        atualizar esse intervalo sem comprometer os demais. Antes da gravação, confiro a
-        estrutura, verifico se há arquivos vazios e confirmo a disponibilidade dos dados de origem.
-      </p>
-      <p>
-        <strong>Evidências:</strong>
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">notebooks Bronze e Silver, estratégias de gravação e testes</a>,
-        além dos <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>.
-      </p>
+      <details class="first">
+        <summary><h4>Onde aparece</h4></summary>
+        <p>
+          No projeto da CVM, a camada Bronze preserva o histórico dos arquivos recebidos, enquanto a Silver
+          permite atualizar os dados por período de forma controlada. Também implementei verificações para
+          identificar condições inadequadas de processamento e proteger os dados existentes, registradas nos
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>.
+        </p>
+        <p class="onde-nota"><strong>No projeto:</strong> estratégias de persistência, processamento por período, validações, guardrails e testes automatizados.</p>
+      </details>
     </section>
 
-    <section id="arquitetura">
-      <p class="marker"><b>03</b> &nbsp;ao tomar decisões arquiteturais</p>
+    <section id="decisoes">
+      <p class="marker"><b>03</b> &nbsp;decisões técnicas</p>
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
-      <h2>Considero o que cada decisão protege e o que ela custa</h2>
+      <h2>Como tomo decisões técnicas</h2>
+      <p class="intro"><em>Arquitetura, eficiência e manutenção</em></p>
       <p class="lede">
-        Não escolho uma arquitetura apenas porque determinado padrão é recomendado. Procuro
-        entender qual problema ele resolve, que garantias oferece e quais custos ou limitações traz.
+        Gosto de entender as alternativas antes de definir uma solução. Considero as características dos
+        dados, as necessidades do processamento e as consequências de cada escolha, incluindo custos,
+        dependências e facilidade de manutenção.
       </p>
-      <p>
-        Na CVM, optei por compartilhar a landing zone entre ambientes. Como os arquivos de origem
-        são públicos e imutáveis, manter cópias idênticas acrescentaria armazenamento e downloads
-        sem oferecer um benefício proporcional de isolamento. Também registro as condições e os
-        limites da escolha para que sua justificativa possa ser compreendida e reavaliada.
-      </p>
-      <p>
-        <strong>Evidências:</strong>
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">documentação de arquitetura</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">registro da decisão</a>
-        e <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros" target="_blank" rel="noopener noreferrer">configuração dos ambientes</a>
-        no repositório da CVM.
-      </p>
+      <details class="first">
+        <summary><h4>Onde aparece</h4></summary>
+        <p>
+          Um exemplo está na landing zone do projeto CVM. Como os arquivos de origem são públicos e imutáveis,
+          optei por compartilhar essa estrutura entre os ambientes, evitando cópias e downloads desnecessários.
+          Registrei a justificativa e as condições dessa decisão na
+          <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">documentação de arquitetura</a>
+          e no <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">registro de evolução do projeto</a>.
+        </p>
+        <p class="onde-nota"><strong>No projeto:</strong> decisões arquiteturais, organização dos ambientes e justificativas técnicas versionadas.</p>
+      </details>
     </section>
 
-    <section id="evolucao">
-      <p class="marker"><b>04</b> &nbsp;ao preparar a evolução</p>
+    <section id="documentacao">
+      <p class="marker"><b>04</b> &nbsp;documentação</p>
       <nav class="navsec" aria-label="Navegação entre seções"></nav>
-      <h2>Organizo o trabalho para facilitar a manutenção e a evolução</h2>
+      <h2>Como documento e evoluo os projetos</h2>
+      <p class="intro"><em>Conhecimento registrado, testes e melhoria contínua</em></p>
       <p class="lede">
-        Para manter um projeto compreensível depois da primeira implementação, separo
-        responsabilidades, alinho a documentação ao código e preparo verificações para as mudanças.
+        Gosto de documentar o trabalho enquanto desenvolvo. Registro decisões, premissas, experimentos,
+        procedimentos e aprendizados. Também procuro testar as soluções e avaliar os resultados, usando
+        essas informações para orientar melhorias e novas versões.
       </p>
-      <p>
-        Nos meus projetos, centralizo configurações e versiono o código junto com as decisões
-        técnicas. Também registro justificativas, premissas, limitações, regras de processamento,
-        procedimentos de execução e resultados de testes. No pipeline da CVM, isso aparece na
-        separação entre camadas, na configuração dos ambientes, nos jobs declarados com Databricks
-        Asset Bundles e nas rotinas automatizadas de testes e análise de código. Nas skills do
-        Genie Code, cada instrução tem uma responsabilidade delimitada e pode evoluir sem depender
-        das demais.
-        Com esses registros, consigo explicar as escolhas, reproduzir procedimentos e dar
-        continuidade à manutenção e à evolução.
-      </p>
-      <p>
-        <strong>Evidências:</strong>
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/README.md" target="_blank" rel="noopener noreferrer">instruções de configuração e execução</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/arquitetura.md" target="_blank" rel="noopener noreferrer">documentação de arquitetura</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">registro de decisões e evolução</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">regras de validação</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/.github/workflows/ci.yml" target="_blank" rel="noopener noreferrer">verificações automatizadas</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/.github/workflows/testes_integracao.yml" target="_blank" rel="noopener noreferrer">testes de integração</a>,
-        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/tree/main/tests" target="_blank" rel="noopener noreferrer">testes unitários</a>
-        e <a href="https://github.com/1pedroosilva/databricks-genie-skills" target="_blank" rel="noopener noreferrer">organização modular das skills</a>.
-      </p>
-    </section>
-
-    <section id="resultados">
-      <p class="marker"><b>05</b> &nbsp;ao avaliar os resultados</p>
-      <nav class="navsec" aria-label="Navegação entre seções"></nav>
-      <h2>Verifico se uma decisão produziu o efeito esperado</h2>
-      <p class="lede">
-        Uma implementação pode parecer correta sem trazer a melhoria esperada. Por isso,
-        estabeleço condições de comparação e registro os resultados, inclusive quando contrariam
-        minhas expectativas.
-      </p>
-      <p>
-        No projeto de avaliação das skills, comparei tarefas realizadas com e sem as instruções
-        personalizadas, mantendo registros das sessões e dos resultados. Assim, posso observar
-        onde as skills ajudam, onde não fazem diferença e quais limitações permanecem. Uso esses
-        resultados para orientar a evolução das instruções: o que não demonstra utilidade precisa
-        ser revisto.
-      </p>
-      <p>
-        <strong>Evidências:</strong>
-        <a href="/avaliacao/">metodologia e resultados comparativos</a>,
-        <a href="https://github.com/1pedroosilva/genie-skills-eval" target="_blank" rel="noopener noreferrer">sessões registradas e transcrições</a>
-        no projeto Genie Skills Eval.
-      </p>
+      <details class="first">
+        <summary><h4>Onde aparece</h4></summary>
+        <p>
+          No projeto de skills para Databricks Genie Code, organizei instruções especializadas, documentação e testes.
+          Desenvolvi também um <a href="/avaliacao/">experimento para avaliar seu comportamento em tarefas reais</a>,
+          comparando resultados com e sem as skills. O
+          <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/protocolo_teste_empirico.md" target="_blank" rel="noopener noreferrer">protocolo de testes</a>
+          e as <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/lessons_learned.md" target="_blank" rel="noopener noreferrer">lições aprendidas</a>
+          registrados permitem acompanhar os resultados, identificar limitações e orientar sua evolução.
+        </p>
+        <p class="onde-nota"><strong>Nos projetos:</strong> documentação técnica, histórico de decisões, skills versionadas, testes automatizados e <a href="https://github.com/1pedroosilva/genie-skills-eval" target="_blank" rel="noopener noreferrer">avaliação comparativa</a>.</p>
+      </details>
     </section>
 
     <footer>
