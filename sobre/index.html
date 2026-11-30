@@ -69,7 +69,12 @@
   .foto-mobile{display:none}
 }
 @media (max-width:999px){
-  .foto-col{display:none}
+  .foto-col{
+    display:block;position:fixed;top:3.5rem;right:var(--gutter);
+    width:clamp(2.8rem,8vw,3.5rem);z-index:8;
+  }
+  .foto-col .perfil-foto{width:100%;height:auto}
+  .foto-mobile{display:none}
 }
 </style>
 </head>
