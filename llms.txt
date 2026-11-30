@@ -46,7 +46,7 @@ https://github.com/1pedroosilva/projeto-cvm-dados-financeiros
 Perfil (linha do tempo):
 https://github.com/1pedroosilva/1pedroosilva
 
-Como penso e construo: hipóteses, falhas, escolhas e resultados nos projetos:
+Como penso e construo: sistemas de dados de ponta a ponta, automação, documentação, confiabilidade e evolução:
 https://1pedroosilva.github.io/sobre/
 
 Cronologia detalhada dos commits e marcos:
