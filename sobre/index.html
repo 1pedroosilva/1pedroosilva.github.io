@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como penso e construo · Pedro Oliveira</title>
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Pedro Oliveira">
+<meta name="description" content="Como testo hipóteses, projeto para falhas, avalio custos e verifico resultados nos meus projetos de engenharia de dados.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://1pedroosilva.github.io/sobre/">
+
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://1pedroosilva.github.io/sobre/">
+<meta property="og:title" content="Como penso e construo · Pedro Oliveira">
+<meta property="og:description" content="Como testo hipóteses, projeto para falhas, avalio custos e verifico resultados nos meus projetos de engenharia de dados.">
+<meta property="og:image" content="https://1pedroosilva.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Pedro Oliveira da Silva",
+  "alternateName":"Pedro Oliveira",
+  "url":"https://1pedroosilva.github.io/sobre/",
+  "image":"https://github.com/1pedroosilva.png",
+  "jobTitle":"Engenharia de dados",
+  "sameAs":["https://github.com/1pedroosilva","https://www.linkedin.com/in/1pedroosilva/"]
+}
+</script>
+
+<meta name="color-scheme" content="light dark">
+<script>
+(function(){
+  var t=null;
+  try{t=localStorage.getItem('tema');}catch(e){}
+  if(!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+  document.documentElement.dataset.tema=t;
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/base.css">
+
+<style>
+.perfil-abertura{
+  display:grid;grid-template-columns:minmax(0,1fr) clamp(5rem,14vw,8.5rem);
+  gap:clamp(1rem,4vw,2.4rem);align-items:start;max-width:var(--col-wide);
+}
+.perfil-foto{
+  display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;
+  border:var(--line);border-radius:50%;
+}
+@media (max-width:520px){
+  .perfil-abertura{grid-template-columns:minmax(0,1fr) 5rem;gap:1rem}
+}
+</style>
+</head>
+
+<body data-atual="perfil">
+
+<nav class="sitenav" aria-label="Navegação do site">
+  <ul>
+    <li><a href="/" data-nav="inicio">início</a></li>
+    <li><a href="/projeto-databricks-skills/" data-nav="skills">genie code</a></li>
+    <li><a href="/projeto-cvm/" data-nav="cvm">CVM</a></li>
+    <li><a href="/avaliacao/" data-nav="avaliacao">avaliação</a></li>
+  </ul>
+</nav>
+
+<button class="tema" id="tema" type="button" aria-label="Alternar tema"></button>
+<button class="topo" id="topo" type="button"><span>&#8593;</span> topo</button>
+
+<div class="railbar">
+  <span id="railLabel" data-padrao="sobre">sobre</span>
+  <span class="bar"><i id="railFill"></i></span>
+</div>
+
+<div class="shell">
+  <nav class="index" aria-label="Seções da página">
+    <ol>
+      <li><a href="#hipoteses"><span class="num">··</span> testar hipóteses</a></li>
+      <li><a href="#falhas"><span class="num">··</span> proteger os dados</a></li>
+      <li><a href="#escolhas"><span class="num">··</span> avaliar escolhas</a></li>
+      <li><a href="#sistema"><span class="num">··</span> medir resultados</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section class="hero" id="topo-sec">
+      <nav class="trilha reveal" aria-label="Trilha">
+        <a href="/">início</a>
+        <span class="sep">/</span>
+        <span aria-current="page">sobre</span>
+      </nav>
+
+      <div class="perfil-abertura reveal">
+        <div>
+          <p class="marker">meu modo de decidir</p>
+          <h1>Como penso e construo</h1>
+          <p class="lede">
+            Eu me interesso pelo que não fecha. Procuro a premissa, testo a causa e, se a
+            evidência me contradiz, reviso minha conclusão. Depois, trato a correção como
+            parte do sistema, não como remendo isolado.
+          </p>
+        </div>
+        <img class="perfil-foto" src="https://github.com/1pedroosilva.png?size=320"
+             width="160" height="160" alt="Foto de perfil de Pedro Oliveira no GitHub">
+      </div>
+    </section>
+
+    <section id="hipoteses">
+      <p class="marker"><b>01</b> &nbsp;antes de concluir</p>
+      <nav class="navsec" aria-label="Navegação entre seções"></nav>
+      <h2>Não confundo padrão com causa</h2>
+      <p class="lede">
+        Quando uma explicação parece plausível, testo se ela sustenta o que observei.
+        Mudo uma variável por vez, comparo com o estado inicial e reverto a mudança antes
+        do teste seguinte.
+      </p>
+      <p>
+        Na investigação das skills, os testes refutaram três explicações que eu havia tratado
+        como requisitos. Corrigi a documentação para refletir o que os testes mostraram. O
+        <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/protocolo_teste_empirico.md" target="_blank" rel="noopener noreferrer">protocolo</a>
+        e as <a href="https://github.com/1pedroosilva/databricks-genie-skills/blob/main/docs/lessons_learned.md" target="_blank" rel="noopener noreferrer">lições registradas</a>
+        permitem conferir o processo.
+      </p>
+    </section>
+
+    <section id="falhas">
+      <p class="marker"><b>02</b> &nbsp;antes de implementar</p>
+      <nav class="navsec" aria-label="Navegação entre seções"></nav>
+      <h2>Desenho a falha junto com a implementação</h2>
+      <p class="lede">
+        Antes de implementar, defino o que precisa ser verdadeiro para avançar e o que não
+        pode se perder quando uma verificação falha.
+      </p>
+      <p>
+        No pipeline, uma falha preserva os dados existentes e registra o motivo. Se os anos
+        processados são independentes, a falha de um não precisa interromper os demais. Os
+        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/tecnica/guardrails.md" target="_blank" rel="noopener noreferrer">guardrails</a>
+        mostram como esse critério virou código.
+      </p>
+    </section>
+
+    <section id="escolhas">
+      <p class="marker"><b>03</b> &nbsp;ao escolher uma arquitetura</p>
+      <nav class="navsec" aria-label="Navegação entre seções"></nav>
+      <h2>Escolho pelo que a separação protege</h2>
+      <p class="lede">
+        Não trato isolamento como um fim em si mesmo. Comparo o que ele protege com o custo
+        de manter cópias antes de escolher a arquitetura.
+      </p>
+      <p>
+        Para os dados públicos e imutáveis da CVM, mantenho uma landing zone compartilhada entre
+        ambientes. Cópias idênticas aumentariam o armazenamento e o tempo de download sem oferecer
+        isolamento útil. Também registro o limite dessa escolha: a integração não testa o download,
+        e os pipelines leem o volume sem alterá-lo. A
+        <a href="https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_documentacao/evolucao_projeto.md" target="_blank" rel="noopener noreferrer">decisão e sua justificativa</a>
+        estão no histórico do projeto.
+      </p>
+    </section>
+
+    <section id="sistema">
+      <p class="marker"><b>04</b> &nbsp;depois de corrigir</p>
+      <nav class="navsec" aria-label="Navegação entre seções"></nav>
+      <h2>Verifico se a correção muda o resultado</h2>
+      <p class="lede">
+        Quando um erro se repete, não me basta corrigir a saída daquela conversa. Transformo
+        o aprendizado em uma instrução versionada e verifico seu efeito em outra tarefa.
+      </p>
+      <p>
+        Comparo o trabalho com e sem as skills e registro os acertos e os pontos cegos das duas
+        condições. Uma instrução bem escrita, por si só, não prova melhoria. A
+        <a href="/avaliacao/">avaliação</a> e as <a href="https://github.com/1pedroosilva/genie-skills-eval" target="_blank" rel="noopener noreferrer">sessões registradas</a>
+        permitem conferir o resultado.
+      </p>
+    </section>
+
+    <footer>
+      <p class="redes">
+        <a href="https://www.linkedin.com/in/1pedroosilva/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://github.com/1pedroosilva" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.24-.02-2.25-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22 0 1.61-.02 2.9-.02 3.29 0 .32.22.7.83.58A12 12 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+        <a href="mailto:1pedro.osilva@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm10 9.13L2.4 6.5H2v.28l10 6.9 10-6.9V6.5h-.4L12 13.13zM2 8.6V18h20V8.6l-10 6.9-10-6.9z"/></svg></a>
+      </p>
+      <p class="nota">São Paulo, Brasil.</p>
+    </footer>
+  </main>
+</div>
+
+<script src="/assets/base.js"></script>
+</body>
+</html>
