@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:04:27Z",
+  "updated_at": "2026-12-01T00:59:56Z",
   "window_days": 120,
   "repositories": [
     {
@@ -875,6 +875,24 @@
           "date": "2026-11-30T02:04:27Z",
           "message": "docs: Atualiza documentação da frente DRA",
           "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/6da6248ec7210b15d0e7d6f0ad92f08f066d2a80"
+        },
+        {
+          "sha": "6099cf70e58074e08c0c8c6862a659c47726d639",
+          "date": "2026-12-01T00:41:46Z",
+          "message": "fix(silver): Desempate das demonstrações passou a considerar a versão CVM",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/6099cf70e58074e08c0c8c6862a659c47726d639"
+        },
+        {
+          "sha": "95f6a9606a5f833f39a23b516d16e81729380899",
+          "date": "2026-12-01T00:42:00Z",
+          "message": "chore(dab): Remove campo tags do painel de observabilidade",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/95f6a9606a5f833f39a23b516d16e81729380899"
+        },
+        {
+          "sha": "752a79e0a821b6928262faab6f100451d5fc4439",
+          "date": "2026-12-01T00:59:56Z",
+          "message": "feat(exploracao): Adiciona EDA transversal de contagem de registros do pipeline",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/752a79e0a821b6928262faab6f100451d5fc4439"
         }
       ]
     },
