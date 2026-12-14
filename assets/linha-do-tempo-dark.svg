@@ -4,135 +4,124 @@
 <style>.m{font-family:JetBrains Mono,ui-monospace,monospace;font-size:11px;fill:#8B9891}.r{font-family:JetBrains Mono,ui-monospace,monospace;font-size:11px;fill:#DCE3DE}.g{stroke:#2C3633;stroke-width:1}.a{stroke:#79C4B0;fill:#79C4B0}</style>
 <rect width="1100" height="370" fill="#151B19"/>
 <line class="g" x1="148" y1="40" x2="1004" y2="40"/>
-<line class="g" x1="162.6" y1="40" x2="162.6" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="162.6" y="32" text-anchor="middle">10 ago</text>
-<line class="g" x1="265.1" y1="40" x2="265.1" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="265.1" y="32" text-anchor="middle">24 ago</text>
-<line class="g" x1="367.5" y1="40" x2="367.5" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="367.5" y="32" text-anchor="middle">7 set</text>
-<line class="g" x1="469.9" y1="40" x2="469.9" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="469.9" y="32" text-anchor="middle">21 set</text>
-<line class="g" x1="572.3" y1="40" x2="572.3" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="572.3" y="32" text-anchor="middle">5 out</text>
-<line class="g" x1="674.8" y1="40" x2="674.8" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="674.8" y="32" text-anchor="middle">19 out</text>
-<line class="g" x1="777.2" y1="40" x2="777.2" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="777.2" y="32" text-anchor="middle">2 nov</text>
-<line class="g" x1="879.6" y1="40" x2="879.6" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="879.6" y="32" text-anchor="middle">16 nov</text>
-<line class="g" x1="982.1" y1="40" x2="982.1" y2="358" stroke-dasharray="3 4"/>
-<text class="m" x="982.1" y="32" text-anchor="middle">30 nov</text>
+<line class="g" x1="155.0" y1="40" x2="155.0" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="155.0" y="32" text-anchor="middle">17 ago</text>
+<line class="g" x1="253.2" y1="40" x2="253.2" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="253.2" y="32" text-anchor="middle">31 ago</text>
+<line class="g" x1="351.5" y1="40" x2="351.5" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="351.5" y="32" text-anchor="middle">14 set</text>
+<line class="g" x1="449.7" y1="40" x2="449.7" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="449.7" y="32" text-anchor="middle">28 set</text>
+<line class="g" x1="547.9" y1="40" x2="547.9" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="547.9" y="32" text-anchor="middle">12 out</text>
+<line class="g" x1="646.2" y1="40" x2="646.2" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="646.2" y="32" text-anchor="middle">26 out</text>
+<line class="g" x1="744.4" y1="40" x2="744.4" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="744.4" y="32" text-anchor="middle">9 nov</text>
+<line class="g" x1="842.6" y1="40" x2="842.6" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="842.6" y="32" text-anchor="middle">23 nov</text>
+<line class="g" x1="940.9" y1="40" x2="940.9" y2="358" stroke-dasharray="3 4"/>
+<text class="m" x="940.9" y="32" text-anchor="middle">7 dez</text>
 <text class="r" x="138" y="97" text-anchor="end">pipeline cvm</text>
-<line class="a" x1="148.0" y1="93" x2="989.4" y2="93" stroke-width="1.5" stroke-linecap="round"/>
-<circle class="a" cx="148.0" cy="93" r="2.5" aria-label="2026-08-08: 1 commit"/>
-<circle class="a" cx="199.2" cy="93" r="3.0" aria-label="2026-08-15: 2 commits"/>
-<circle class="a" cx="206.5" cy="93" r="3.0" aria-label="2026-08-16: 2 commits"/>
-<circle class="a" cx="221.2" cy="93" r="3.4" aria-label="2026-08-18: 3 commits"/>
-<circle class="a" cx="228.5" cy="93" r="2.5" aria-label="2026-08-19: 1 commit"/>
-<circle class="a" cx="235.8" cy="93" r="3.9" aria-label="2026-08-20: 4 commits"/>
-<circle class="a" cx="257.7" cy="93" r="4.8" aria-label="2026-08-23: 6 commits"/>
-<circle class="a" cx="265.1" cy="93" r="4.3" aria-label="2026-08-24: 5 commits"/>
-<circle class="a" cx="272.4" cy="93" r="3.9" aria-label="2026-08-25: 4 commits"/>
-<circle class="a" cx="440.6" cy="93" r="3.0" aria-label="2026-09-17: 2 commits"/>
-<circle class="a" cx="455.3" cy="93" r="2.5" aria-label="2026-09-19: 1 commit"/>
-<circle class="a" cx="462.6" cy="93" r="5.5" aria-label="2026-09-20: 14 commits"/>
-<circle class="a" cx="477.2" cy="93" r="3.0" aria-label="2026-09-22: 2 commits"/>
-<circle class="a" cx="484.5" cy="93" r="5.5" aria-label="2026-09-23: 21 commits"/>
-<circle class="a" cx="506.5" cy="93" r="3.0" aria-label="2026-09-26: 2 commits"/>
-<circle class="a" cx="513.8" cy="93" r="3.0" aria-label="2026-09-27: 2 commits"/>
-<circle class="a" cx="521.1" cy="93" r="4.3" aria-label="2026-09-28: 5 commits"/>
-<circle class="a" cx="528.4" cy="93" r="5.5" aria-label="2026-09-29: 9 commits"/>
-<circle class="a" cx="543.1" cy="93" r="4.8" aria-label="2026-10-01: 6 commits"/>
-<circle class="a" cx="550.4" cy="93" r="5.5" aria-label="2026-10-02: 12 commits"/>
-<circle class="a" cx="557.7" cy="93" r="5.5" aria-label="2026-10-03: 10 commits"/>
-<circle class="a" cx="565.0" cy="93" r="4.8" aria-label="2026-10-04: 6 commits"/>
-<circle class="a" cx="572.3" cy="93" r="3.4" aria-label="2026-10-05: 3 commits"/>
-<circle class="a" cx="579.7" cy="93" r="3.0" aria-label="2026-10-06: 2 commits"/>
-<circle class="a" cx="594.3" cy="93" r="2.5" aria-label="2026-10-08: 1 commit"/>
-<circle class="a" cx="623.6" cy="93" r="3.0" aria-label="2026-10-12: 2 commits"/>
-<circle class="a" cx="777.2" cy="93" r="2.5" aria-label="2026-11-02: 1 commit"/>
-<circle class="a" cx="843.0" cy="93" r="3.0" aria-label="2026-11-11: 2 commits"/>
-<circle class="a" cx="872.3" cy="93" r="3.4" aria-label="2026-11-15: 3 commits"/>
-<circle class="a" cx="974.7" cy="93" r="4.3" aria-label="2026-11-29: 5 commits"/>
-<circle class="a" cx="982.1" cy="93" r="4.8" aria-label="2026-11-30: 6 commits"/>
-<circle class="a" cx="989.4" cy="93" r="3.4" aria-label="2026-12-01: 3 commits"/>
-<text class="m" x="999.4" y="97" text-anchor="start">148 commits</text>
+<line class="a" x1="148.0" y1="93" x2="990.0" y2="93" stroke-width="1.5" stroke-linecap="round"/>
+<circle class="a" cx="148.0" cy="93" r="3.0" aria-label="2026-08-16: 2 commits"/>
+<circle class="a" cx="162.0" cy="93" r="3.4" aria-label="2026-08-18: 3 commits"/>
+<circle class="a" cx="169.0" cy="93" r="2.5" aria-label="2026-08-19: 1 commit"/>
+<circle class="a" cx="176.1" cy="93" r="3.9" aria-label="2026-08-20: 4 commits"/>
+<circle class="a" cx="197.1" cy="93" r="4.8" aria-label="2026-08-23: 6 commits"/>
+<circle class="a" cx="204.1" cy="93" r="4.3" aria-label="2026-08-24: 5 commits"/>
+<circle class="a" cx="211.1" cy="93" r="3.9" aria-label="2026-08-25: 4 commits"/>
+<circle class="a" cx="372.5" cy="93" r="3.0" aria-label="2026-09-17: 2 commits"/>
+<circle class="a" cx="386.6" cy="93" r="2.5" aria-label="2026-09-19: 1 commit"/>
+<circle class="a" cx="393.6" cy="93" r="5.5" aria-label="2026-09-20: 14 commits"/>
+<circle class="a" cx="407.6" cy="93" r="3.0" aria-label="2026-09-22: 2 commits"/>
+<circle class="a" cx="414.6" cy="93" r="5.5" aria-label="2026-09-23: 21 commits"/>
+<circle class="a" cx="435.7" cy="93" r="3.0" aria-label="2026-09-26: 2 commits"/>
+<circle class="a" cx="442.7" cy="93" r="3.0" aria-label="2026-09-27: 2 commits"/>
+<circle class="a" cx="449.7" cy="93" r="4.3" aria-label="2026-09-28: 5 commits"/>
+<circle class="a" cx="456.7" cy="93" r="5.5" aria-label="2026-09-29: 9 commits"/>
+<circle class="a" cx="470.8" cy="93" r="4.8" aria-label="2026-10-01: 6 commits"/>
+<circle class="a" cx="477.8" cy="93" r="5.5" aria-label="2026-10-02: 12 commits"/>
+<circle class="a" cx="484.8" cy="93" r="5.5" aria-label="2026-10-03: 10 commits"/>
+<circle class="a" cx="491.8" cy="93" r="4.8" aria-label="2026-10-04: 6 commits"/>
+<circle class="a" cx="498.8" cy="93" r="3.4" aria-label="2026-10-05: 3 commits"/>
+<circle class="a" cx="505.8" cy="93" r="3.0" aria-label="2026-10-06: 2 commits"/>
+<circle class="a" cx="519.9" cy="93" r="2.5" aria-label="2026-10-08: 1 commit"/>
+<circle class="a" cx="547.9" cy="93" r="3.0" aria-label="2026-10-12: 2 commits"/>
+<circle class="a" cx="695.3" cy="93" r="2.5" aria-label="2026-11-02: 1 commit"/>
+<circle class="a" cx="758.4" cy="93" r="3.0" aria-label="2026-11-11: 2 commits"/>
+<circle class="a" cx="786.5" cy="93" r="3.4" aria-label="2026-11-15: 3 commits"/>
+<circle class="a" cx="884.7" cy="93" r="4.3" aria-label="2026-11-29: 5 commits"/>
+<circle class="a" cx="891.7" cy="93" r="4.8" aria-label="2026-11-30: 6 commits"/>
+<circle class="a" cx="898.8" cy="93" r="3.4" aria-label="2026-12-01: 3 commits"/>
+<circle class="a" cx="990.0" cy="93" r="3.9" aria-label="2026-12-14: 4 commits"/>
+<text class="m" x="1000.0" y="97" text-anchor="start">149 commits</text>
 <line class="g" x1="0" y1="142" x2="1100" y2="142"/>
 <text class="r" x="138" y="199" text-anchor="end">skills</text>
-<line class="a" x1="177.3" y1="195" x2="843.0" y2="195" stroke-width="1.5" stroke-linecap="round"/>
-<circle class="a" cx="177.3" cy="195" r="2.5" aria-label="2026-08-12: 1 commit"/>
-<circle class="a" cx="199.2" cy="195" r="3.4" aria-label="2026-08-15: 3 commits"/>
-<circle class="a" cx="206.5" cy="195" r="5.5" aria-label="2026-08-16: 11 commits"/>
-<circle class="a" cx="235.8" cy="195" r="2.5" aria-label="2026-08-20: 1 commit"/>
-<circle class="a" cx="243.1" cy="195" r="2.5" aria-label="2026-08-21: 1 commit"/>
-<circle class="a" cx="257.7" cy="195" r="3.0" aria-label="2026-08-23: 2 commits"/>
-<circle class="a" cx="294.3" cy="195" r="5.5" aria-label="2026-08-28: 9 commits"/>
-<circle class="a" cx="309.0" cy="195" r="3.9" aria-label="2026-08-30: 4 commits"/>
-<circle class="a" cx="316.3" cy="195" r="2.5" aria-label="2026-08-31: 1 commit"/>
-<circle class="a" cx="352.9" cy="195" r="3.4" aria-label="2026-09-05: 3 commits"/>
-<circle class="a" cx="360.2" cy="195" r="2.5" aria-label="2026-09-06: 1 commit"/>
-<circle class="a" cx="411.4" cy="195" r="3.0" aria-label="2026-09-13: 2 commits"/>
-<circle class="a" cx="462.6" cy="195" r="3.0" aria-label="2026-09-20: 2 commits"/>
-<circle class="a" cx="550.4" cy="195" r="4.8" aria-label="2026-10-02: 6 commits"/>
-<circle class="a" cx="843.0" cy="195" r="5.5" aria-label="2026-11-11: 8 commits"/>
-<text class="m" x="853.0" y="199" text-anchor="start">55 commits</text>
+<line class="a" x1="148.0" y1="195" x2="758.4" y2="195" stroke-width="1.5" stroke-linecap="round"/>
+<circle class="a" cx="148.0" cy="195" r="5.5" aria-label="2026-08-16: 11 commits"/>
+<circle class="a" cx="176.1" cy="195" r="2.5" aria-label="2026-08-20: 1 commit"/>
+<circle class="a" cx="183.1" cy="195" r="2.5" aria-label="2026-08-21: 1 commit"/>
+<circle class="a" cx="197.1" cy="195" r="3.0" aria-label="2026-08-23: 2 commits"/>
+<circle class="a" cx="232.2" cy="195" r="5.5" aria-label="2026-08-28: 9 commits"/>
+<circle class="a" cx="246.2" cy="195" r="3.9" aria-label="2026-08-30: 4 commits"/>
+<circle class="a" cx="253.2" cy="195" r="2.5" aria-label="2026-08-31: 1 commit"/>
+<circle class="a" cx="288.3" cy="195" r="3.4" aria-label="2026-09-05: 3 commits"/>
+<circle class="a" cx="295.3" cy="195" r="2.5" aria-label="2026-09-06: 1 commit"/>
+<circle class="a" cx="344.5" cy="195" r="3.0" aria-label="2026-09-13: 2 commits"/>
+<circle class="a" cx="393.6" cy="195" r="3.0" aria-label="2026-09-20: 2 commits"/>
+<circle class="a" cx="477.8" cy="195" r="4.8" aria-label="2026-10-02: 6 commits"/>
+<circle class="a" cx="758.4" cy="195" r="5.5" aria-label="2026-11-11: 8 commits"/>
+<text class="m" x="768.4" y="199" text-anchor="start">51 commits</text>
 <line class="g" x1="0" y1="244" x2="1100" y2="244"/>
 <text class="r" x="138" y="301" text-anchor="end">avaliação</text>
-<line class="a" x1="360.2" y1="297" x2="550.4" y2="297" stroke-width="1.5" stroke-linecap="round"/>
-<circle class="a" cx="360.2" cy="297" r="5.5" aria-label="2026-09-06: 15 commits"/>
-<circle class="a" cx="367.5" cy="297" r="5.5" aria-label="2026-09-07: 14 commits"/>
-<circle class="a" cx="374.8" cy="297" r="3.9" aria-label="2026-09-08: 4 commits"/>
-<circle class="a" cx="396.8" cy="297" r="3.4" aria-label="2026-09-11: 3 commits"/>
-<circle class="a" cx="404.1" cy="297" r="3.9" aria-label="2026-09-12: 4 commits"/>
-<circle class="a" cx="411.4" cy="297" r="5.5" aria-label="2026-09-13: 10 commits"/>
-<circle class="a" cx="433.3" cy="297" r="3.9" aria-label="2026-09-16: 4 commits"/>
-<circle class="a" cx="440.6" cy="297" r="2.5" aria-label="2026-09-17: 1 commit"/>
-<circle class="a" cx="455.3" cy="297" r="3.9" aria-label="2026-09-19: 4 commits"/>
-<circle class="a" cx="462.6" cy="297" r="5.5" aria-label="2026-09-20: 8 commits"/>
-<circle class="a" cx="535.8" cy="297" r="2.5" aria-label="2026-09-30: 1 commit"/>
-<circle class="a" cx="550.4" cy="297" r="4.8" aria-label="2026-10-02: 6 commits"/>
-<text class="m" x="560.4" y="301" text-anchor="start">74 commits</text>
-<line x1="148.0" y1="89" x2="148.0" y2="73.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="148.0" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="148.0" y="60.0" text-anchor="middle" style="fill:#79C4B0">primeiro commit,</text>
-<text class="m" x="148.0" y="73.0" text-anchor="middle" style="fill:#79C4B0">bronze e silver</text>
-<line x1="228.5" y1="97" x2="228.5" y2="118.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="228.5" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="228.5" y="130.0" text-anchor="middle" style="fill:#79C4B0">bundles, Ruff e</text>
-<text class="m" x="228.5" y="143.0" text-anchor="middle" style="fill:#79C4B0">pytest no CI</text>
-<line x1="462.6" y1="89" x2="462.6" y2="73.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="462.6" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="462.6" y="60.0" text-anchor="middle" style="fill:#79C4B0">invariante da Bronze,</text>
-<text class="m" x="462.6" y="73.0" text-anchor="middle" style="fill:#79C4B0">escala monetária</text>
-<line x1="843.0" y1="97" x2="843.0" y2="118.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="843.0" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="843.0" y="130.0" text-anchor="middle" style="fill:#79C4B0">DFC entra no</text>
-<text class="m" x="843.0" y="143.0" text-anchor="middle" style="fill:#79C4B0">pipeline</text>
-<line x1="199.2" y1="191" x2="199.2" y2="175.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="199.2" cy="195" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="199.2" y="162.0" text-anchor="middle" style="fill:#79C4B0">skills extraídas</text>
-<text class="m" x="199.2" y="175.0" text-anchor="middle" style="fill:#79C4B0">do pipeline</text>
-<line x1="206.5" y1="199" x2="206.5" y2="220.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="206.5" cy="195" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="206.5" y="232.0" text-anchor="middle" style="fill:#79C4B0">3 hipóteses:</text>
-<text class="m" x="206.5" y="245.0" text-anchor="middle" style="fill:#79C4B0">3 refutadas</text>
-<line x1="360.2" y1="199" x2="360.2" y2="220.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="360.2" cy="195" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="360.2" y="232.0" text-anchor="middle" style="fill:#79C4B0">versão avaliada</text>
-<text class="m" x="360.2" y="245.0" text-anchor="middle" style="fill:#79C4B0">congelada</text>
-<line x1="352.9" y1="293" x2="352.9" y2="277.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="352.9" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="352.9" y="264.0" text-anchor="middle" style="fill:#79C4B0">12 sessões</text>
-<text class="m" x="352.9" y="277.0" text-anchor="middle" style="fill:#79C4B0">com skills</text>
-<line x1="374.8" y1="301" x2="374.8" y2="322.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="374.8" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="374.8" y="334.0" text-anchor="middle" style="fill:#79C4B0">12 sessões</text>
-<text class="m" x="374.8" y="347.0" text-anchor="middle" style="fill:#79C4B0">sem skills</text>
-<line x1="455.3" y1="301" x2="455.3" y2="322.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
-<circle cx="455.3" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
-<text class="m" x="455.3" y="334.0" text-anchor="middle" style="fill:#79C4B0">achados</text>
-<text class="m" x="455.3" y="347.0" text-anchor="middle" style="fill:#79C4B0">publicados</text>
+<line class="a" x1="295.3" y1="297" x2="477.8" y2="297" stroke-width="1.5" stroke-linecap="round"/>
+<circle class="a" cx="295.3" cy="297" r="5.5" aria-label="2026-09-06: 15 commits"/>
+<circle class="a" cx="302.4" cy="297" r="5.5" aria-label="2026-09-07: 14 commits"/>
+<circle class="a" cx="309.4" cy="297" r="3.9" aria-label="2026-09-08: 4 commits"/>
+<circle class="a" cx="330.4" cy="297" r="3.4" aria-label="2026-09-11: 3 commits"/>
+<circle class="a" cx="337.4" cy="297" r="3.9" aria-label="2026-09-12: 4 commits"/>
+<circle class="a" cx="344.5" cy="297" r="5.5" aria-label="2026-09-13: 10 commits"/>
+<circle class="a" cx="365.5" cy="297" r="3.9" aria-label="2026-09-16: 4 commits"/>
+<circle class="a" cx="372.5" cy="297" r="2.5" aria-label="2026-09-17: 1 commit"/>
+<circle class="a" cx="386.6" cy="297" r="3.9" aria-label="2026-09-19: 4 commits"/>
+<circle class="a" cx="393.6" cy="297" r="5.5" aria-label="2026-09-20: 8 commits"/>
+<circle class="a" cx="463.7" cy="297" r="2.5" aria-label="2026-09-30: 1 commit"/>
+<circle class="a" cx="477.8" cy="297" r="4.8" aria-label="2026-10-02: 6 commits"/>
+<text class="m" x="487.8" y="301" text-anchor="start">74 commits</text>
+<line x1="169.0" y1="97" x2="169.0" y2="118.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="169.0" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="169.0" y="130.0" text-anchor="middle" style="fill:#79C4B0">bundles, Ruff e</text>
+<text class="m" x="169.0" y="143.0" text-anchor="middle" style="fill:#79C4B0">pytest no CI</text>
+<line x1="393.6" y1="89" x2="393.6" y2="73.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="393.6" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="393.6" y="60.0" text-anchor="middle" style="fill:#79C4B0">invariante da Bronze,</text>
+<text class="m" x="393.6" y="73.0" text-anchor="middle" style="fill:#79C4B0">escala monetária</text>
+<line x1="758.4" y1="97" x2="758.4" y2="118.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="758.4" cy="93" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="758.4" y="130.0" text-anchor="middle" style="fill:#79C4B0">DFC entra no</text>
+<text class="m" x="758.4" y="143.0" text-anchor="middle" style="fill:#79C4B0">pipeline</text>
+<line x1="148.0" y1="199" x2="148.0" y2="220.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="148.0" cy="195" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="148.0" y="232.0" text-anchor="middle" style="fill:#79C4B0">3 hipóteses:</text>
+<text class="m" x="148.0" y="245.0" text-anchor="middle" style="fill:#79C4B0">3 refutadas</text>
+<line x1="295.3" y1="199" x2="295.3" y2="220.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="295.3" cy="195" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="295.3" y="232.0" text-anchor="middle" style="fill:#79C4B0">versão avaliada</text>
+<text class="m" x="295.3" y="245.0" text-anchor="middle" style="fill:#79C4B0">congelada</text>
+<line x1="288.3" y1="293" x2="288.3" y2="277.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="288.3" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="288.3" y="264.0" text-anchor="middle" style="fill:#79C4B0">12 sessões</text>
+<text class="m" x="288.3" y="277.0" text-anchor="middle" style="fill:#79C4B0">com skills</text>
+<line x1="309.4" y1="301" x2="309.4" y2="322.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="309.4" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="309.4" y="334.0" text-anchor="middle" style="fill:#79C4B0">12 sessões</text>
+<text class="m" x="309.4" y="347.0" text-anchor="middle" style="fill:#79C4B0">sem skills</text>
+<line x1="386.6" y1="301" x2="386.6" y2="322.0" stroke="#79C4B0" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="386.6" cy="297" r="5" fill="#151B19" stroke="#79C4B0" stroke-width="1.5"/>
+<text class="m" x="386.6" y="334.0" text-anchor="middle" style="fill:#79C4B0">achados</text>
+<text class="m" x="386.6" y="347.0" text-anchor="middle" style="fill:#79C4B0">publicados</text>
 <line class="g" x1="148" y1="358" x2="1004" y2="358"/>
-<text class="m" x="148.0" y="369" text-anchor="middle">8 ago</text>
-<text class="m" x="989.4" y="369" text-anchor="middle">1 dez</text>
+<text class="m" x="148.0" y="369" text-anchor="middle">16 ago</text>
+<text class="m" x="990.0" y="369" text-anchor="middle">14 dez</text>
 </svg>

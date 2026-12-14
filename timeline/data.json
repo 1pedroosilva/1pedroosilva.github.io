@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:59:56Z",
+  "updated_at": "2026-12-14T02:45:05Z",
   "window_days": 120,
   "repositories": [
     {
@@ -893,6 +893,30 @@
           "date": "2026-12-01T00:59:56Z",
           "message": "feat(exploracao): Adiciona EDA transversal de contagem de registros do pipeline",
           "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/752a79e0a821b6928262faab6f100451d5fc4439"
+        },
+        {
+          "sha": "931bb85460778b6d2f46748eeaad027da4279228",
+          "date": "2026-12-14T02:43:55Z",
+          "message": "feat(dmpl): Adiciona frente DMPL (bronze, silver, EDA, testes e comentários UC)",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/931bb85460778b6d2f46748eeaad027da4279228"
+        },
+        {
+          "sha": "9e193ed463e8efa3e7ad5bebec483dba9aca502e",
+          "date": "2026-12-14T02:44:27Z",
+          "message": "feat(apoio): Orquestra DMPL/099 nos jobs e adiciona drift-check de schema no DDL",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/9e193ed463e8efa3e7ad5bebec483dba9aca502e"
+        },
+        {
+          "sha": "f7f494d88f2f266096cfd10e57816610f4249702",
+          "date": "2026-12-14T02:44:38Z",
+          "message": "chore(silver): Padroniza DBTITLEs por célula na 206",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/f7f494d88f2f266096cfd10e57816610f4249702"
+        },
+        {
+          "sha": "dc2d6a4421a5d098ae7d068ea8e22440efda5a78",
+          "date": "2026-12-14T02:45:05Z",
+          "message": "docs: Documenta frente DMPL e orquestração com drift-check",
+          "url": "https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/commit/dc2d6a4421a5d098ae7d068ea8e22440efda5a78"
         }
       ]
     },
