@@ -139,11 +139,11 @@
         Toda companhia aberta entrega à CVM, a Comissão de Valores Mobiliários, as demonstrações
         financeiras do exercício anterior, uma vez por ano. A CVM reúne essas entregas em pacotes
         anuais e os disponibiliza para download direto, sem cadastro. Hoje o pipeline processa
-        seis desses pacotes.
+        sete desses pacotes.
       </p>
 
       <div class="nums">
-        <div><b>6</b><span>demonstrações</span></div>
+        <div><b>7</b><span>demonstrações</span></div>
         <div><b>~700</b><span>companhias por ano</span></div>
         <div><b>6</b><span>exercícios, 2021 a 2026</span></div>
         <div><b>~9,7 mi</b><span>registros na bronze</span></div>
@@ -206,10 +206,17 @@
             Silver <b>206_dra_dfp</b>, 33.925 registros, 23 colunas.</p>
           </div>
         </details>
+        <details>
+          <summary><h4>DMPL · demonstração das mutações do patrimônio líquido</h4></summary>
+          <div class="dbody">
+            <p>Variações no patrimônio líquido no período, discriminadas por componente: capital,
+            reservas, lucros acumulados e ajustes de avaliação patrimonial. Mostra como cada
+            componente se moveu entre o início e o fim do exercício.</p>
+            <p class="tech-note">Bronze <b>107_dmpl_dfp</b>.<br>
+            Silver <b>207_dmpl_dfp</b>.</p>
+          </div>
+        </details>
       </div>
-
-      <p class="tech-note">A CVM publica uma sétima demonstração, a <b>DMPL</b> (mutações do
-      patrimônio líquido). A estrutura modular a acomoda sem mudança de arquitetura.</p>
 
       <div class="temas"><em>termos</em><span>demonstrações financeiras</span><span>fluxo e posição</span><span>DDL</span></div>
     </section>
@@ -313,8 +320,8 @@
       </div>
 
       <div class="nums">
-        <div><b>19</b><span>tabelas Delta</span></div>
-        <div><b>15</b><span>notebooks</span></div>
+        <div><b>21</b><span>tabelas Delta</span></div>
+        <div><b>18</b><span>notebooks</span></div>
         <div><b>24</b><span>colunas na silver</span></div>
         <div><b>3</b><span>jobs agendados</span></div>
       </div>
@@ -415,13 +422,13 @@
               completo: dá para comparar a versão de março com a de julho.</p>
               <div class="code">
                 <div class="file">02_silver/<b>201_cvm_dfp_dre.py</b></div>
-<pre>window_spec = Window.partitionBy(
-    <span class="st">"CNPJ_CIA"</span>, <span class="st">"DT_REFER"</span>, <span class="st">"CD_CONTA"</span>, <span class="st">"ORDEM_EXERC"</span>
-).orderBy(col(<span class="st">"_versao_ingestao"</span>).desc())
-
-df_versao_atual = df_bronze \
-    .withColumn(<span class="st">"_row_num"</span>, row_number().over(window_spec)) \
-    .filter(col(<span class="st">"_row_num"</span>) == 1)</pre>
+<pre><span class="cm"># ingestão mais recente (_versao_ingestao DESC) e,</span>
+<span class="cm"># dentro dela, submissão CVM mais recente (VERSAO DESC)</span>
+df_versao_atual = deduplicar_por_versao(
+    df_bronze,
+    colunas_particao=[<span class="st">"CNPJ_CIA"</span>, <span class="st">"DT_REFER"</span>, <span class="st">"CD_CONTA"</span>, <span class="st">"ORDEM_EXERC"</span>],
+    coluna_versao=[<span class="st">"_versao_ingestao"</span>, col(<span class="st">"VERSAO"</span>).cast(IntegerType())]
+)</pre>
               </div>
             </div>
           </details>
@@ -510,7 +517,7 @@ df_versao_atual = df_bronze \
 
       <div class="acc">
         <details class="first">
-          <summary><h4>quatro tabelas de observabilidade</h4></summary>
+          <summary><h4>seis tabelas de observabilidade</h4></summary>
           <div class="dbody">
             <p>Cada execução deixa registro em tabela, e não em log que rola para fora da tela.
             Assim, perguntas como quantos registros vieram naquela noite ou em que ponto a rotina
@@ -520,10 +527,13 @@ df_versao_atual = df_bronze \
               <div class="row"><div class="k">execuções</div><div class="v">Cada execução de notebook, com job, run, task, duração e contagem de registros.</div></div>
               <div class="row"><div class="k">guardrails</div><div class="v">Cada verificação, com o tipo, o resultado (aprovada, falhou ou alerta) e os detalhes.</div></div>
               <div class="row"><div class="k">jobs</div><div class="v">Cada run de job, com início gravado pela primeira task e fim pela última. O status só piora: uma vez erro, sempre erro.</div></div>
+              <div class="row"><div class="k">tasks</div><div class="v">Espelho incremental de <code>system.lakeflow</code> via MERGE, com watermark implícito.</div></div>
+              <div class="row"><div class="k">runs</div><div class="v">Espelho incremental de <code>system.lakeflow</code> via MERGE, com watermark implícito.</div></div>
             </div>
             <p class="tech-note"><b>controle_ingestao</b>, <b>observabilidade_execucoes</b>,
-            <b>observabilidade_guardrails</b> e <b>observabilidade_runs</b>, esta última
-            atualizada por <b>MERGE</b> idempotente.</p>
+            <b>observabilidade_guardrails</b>, <b>observabilidade_jobs</b>,
+            <b>observabilidade_tasks</b> e <b>observabilidade_runs</b>, estas duas últimas
+            atualizadas por <b>MERGE</b> idempotente.</p>
           </div>
         </details>
         <details>
@@ -576,10 +586,10 @@ count_tabela   = spark.table(...).count()  <span class="cm"># 4. pós-gravação
         <div class="tabpanel" role="tabpanel" data-tabpanel="semanal" hidden>
           <h4>Pipeline semanal</h4>
           <p class="one">toda segunda-feira, às 7h</p>
-          <p>Processa bronze e silver das seis demonstrações em trilhos paralelos. DRE, BPA, BPP,
-          DFC, DVA e DRA rodam ao mesmo tempo, e cada par bronze e silver é uma cadeia
+          <p>Processa bronze e silver das sete demonstrações em trilhos paralelos. DRE, BPA, BPP,
+          DFC, DVA, DRA e DMPL rodam ao mesmo tempo, e cada par bronze e silver é uma cadeia
           independente: se uma demonstração falha, as outras seguem.</p>
-          <p class="tech-note">Treze tasks, execução paralela, timeout de duas horas.</p>
+          <p class="tech-note">Dezesseis tasks, execução paralela, timeout de duas horas.</p>
           <div class="temas"><em>termos</em><span>orquestração de jobs</span><span>paralelismo</span></div>
         </div>
         <div class="tabpanel" role="tabpanel" data-tabpanel="testes" hidden>
@@ -598,8 +608,8 @@ count_tabela   = spark.table(...).count()  <span class="cm"># 4. pós-gravação
         <details class="first">
           <summary><h4>como o pipeline decide o que processar</h4></summary>
           <div class="dbody">
-            <p>Antes de processar, o pipeline consolida o que está pendente nas seis tabelas de
-            destino, três da bronze e três da silver, cruzando com a tabela de controle. O resultado
+            <p>Antes de processar, o pipeline consolida o que está pendente nas quatorze tabelas de
+            destino, sete da bronze e sete da silver, cruzando com a tabela de controle. O resultado
             é a lista de anos a processar, limitada aos exercícios mais recentes.</p>
             <p>Quem roda pode sobrescrever essa decisão, nesta ordem de prioridade: parâmetro do
             notebook, variável de ambiente, detecção automática e, por último, o ano atual. Uma
@@ -667,6 +677,12 @@ count_tabela   = spark.table(...).count()  <span class="cm"># 4. pós-gravação
         do repositório, inclusive as que desfizeram uma escolha anterior, marcadas em terracota.
       </p>
       <ul class="tl">
+        <li>
+          <details>
+            <summary><span class="d">14 dez</span><h4>Adicionei a sétima demonstração: a DMPL</h4></summary>
+            <div class="dbody"><p class="tech-note">Bronze <b>107_dmpl_dfp</b> e silver <b>207_dmpl_dfp</b>.</p></div>
+          </details>
+        </li>
         <li>
           <details>
             <summary><span class="d">29 nov</span><h4>Adicionei a sexta demonstração: a DRA</h4></summary>
@@ -756,7 +772,6 @@ count_tabela   = spark.table(...).count()  <span class="cm"># 4. pós-gravação
       <div class="rows">
         <div class="row"><div class="k">em construção</div><div class="v">Camada gold: métricas de negócio, indicadores por companhia e rankings setoriais. É o primeiro item da fila.</div></div>
         <div class="row"><div class="k">na fila</div><div class="v">Visualização dos dados da gold, em Genie Spaces ou em qualquer ferramenta de BI sobre o Unity Catalog.</div></div>
-        <div class="row"><div class="k">na fila</div><div class="v">Mais uma demonstração: mutações do patrimônio líquido (DMPL).</div></div>
       </div>
 
       <p class="go">

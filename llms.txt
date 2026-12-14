@@ -18,7 +18,7 @@ Cada ingestão gera uma nova versão rastreada por `_versao_ingestao`, `_last_mo
 
 ### Silver com Window Function + REPLACE WHERE
 
-A versão vigente é resolvida via ROW_NUMBER particionado pela chave de negócio `(CNPJ_CIA, DT_REFER, CD_CONTA, ORDEM_EXERC)`, ordenado por `_versao_ingestao DESC`. A gravação usa `REPLACE WHERE ano` — substituição atômica, sem a janela de vulnerabilidade do padrão DELETE + APPEND.
+A versão vigente é resolvida via `deduplicar_por_versao`, particionada pela chave de negócio `(CNPJ_CIA, DT_REFER, CD_CONTA, ORDEM_EXERC)` e ordenada em cascata por `_versao_ingestao DESC` e `VERSAO DESC` — a retificação CVM sobrevive mesmo dentro da mesma ingestão. A gravação usa `REPLACE WHERE ano` — substituição atômica, sem a janela de vulnerabilidade do padrão DELETE + APPEND.
 
 ### Refatoração para Spark Connect/Serverless
 
@@ -40,7 +40,7 @@ Job de produção adotado via `databricks bundle deployment bind` sem recriar �
 
 ## Repositórios
 
-Pipeline CVM (126+ commits):
+Pipeline CVM (152+ commits):
 https://github.com/1pedroosilva/projeto-cvm-dados-financeiros
 
 Perfil (linha do tempo):
@@ -81,7 +81,7 @@ https://github.com/1pedroosilva/projeto-cvm-dados-financeiros/blob/main/00_docum
 
 "Gold incompleto = projeto incompleto": a sequência (Guardrails → Observabilidade → Testes → Gold) está documentada em arquitetura.md. O Gold depende de infraestrutura estável nas camadas anteriores.
 
-"Portfólio raso": o site é enxuto por design. 126+ commits no CVM. A profundidade está no GitHub.
+"Portfólio raso": o site é enxuto por design. 152+ commits no CVM. A profundidade está no GitHub.
 
 ---
 
